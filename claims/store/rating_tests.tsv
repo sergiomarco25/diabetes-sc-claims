@@ -1,0 +1,485 @@
+claim_id	dataset	role	template_used	outcome	z	zo	n_case	n_ref	n_tests	cohort	flag	weight	d	se_d	conv
+bandesh2026-C01	lawlor2017	replication	composition_clr	direction_only	-0.2719	0.2719	3.0	5.0	1.0	IIDP (JAX)		0.087	0.1986	0.732	two-group
+bandesh2026-C01	wang2023	replication	composition_clr	direction_only	-0.6985	0.6985	6.0	6.0	1.0	HPAP and others		0.1371	0.4033	0.5832	two-group
+bandesh2026-C01	segerstolpe2016	replication	composition_clr	direction_only	-1.3676	1.3676	4.0	6.0	1.0	Nordic Network / Uppsala		0.1023	0.8828	0.675	two-group
+bandesh2026-C01	camunassoler2020	replication	composition_clr	direction_only	-0.2454	0.2454	6.0	22.0	1.0	Alberta IsletCore		0.2196	0.113	0.4608	two-group
+bandesh2026-C01	fang2019	replication	composition_clr	direction_only	-0.1196	0.1196	3.0	6.0	1.0	fang2019		0.0932	0.0846	0.7074	two-group
+bandesh2026-C01	bandesh2026	source	composition_clr	reproduced	-2.5833	2.5833	17.0	17.0	1.0	IIDP / Prodo		0.3609	0.8861	0.3594	two-group
+bandesh2026-C02	wang2023	replication	composition_clr	not_reproduced	0.3126	-0.3126	6.0	8.0	1.0	HPAP and others		0.3886	-0.1688	0.541	two-group
+bandesh2026-C02	bandesh2026	source	composition_clr	direction_only	-1.8458	1.8458	17.0	14.0	1.0	IIDP / Prodo		0.6114	0.6662	0.3707	two-group
+bandesh2026-C03	lawlor2017	replication	composition_clr	not_reproduced	0.0	-0.0	3.0	5.0	1.0	IIDP (JAX)		0.0968	-0.0	0.7303	two-group
+bandesh2026-C03	segerstolpe2016	replication	composition_clr	direction_only	0.5108	0.5108	4.0	6.0	1.0	Nordic Network / Uppsala		0.1224	0.3297	0.6497	two-group
+bandesh2026-C03	bandesh2026	source	composition_clr	direction_only	0.62	0.62	17.0	17.0	1.0	IIDP / Prodo		0.4366	0.2127	0.344	two-group
+bandesh2026-C03	camunassoler2020	replication	composition_clr	direction_only	0.3546	0.3546	6.0	22.0	1.0	Alberta IsletCore		0.243	0.1633	0.4611	two-group
+bandesh2026-C03	fang2019	replication	composition_clr	direction_only	0.6013	0.6013	3.0	6.0	1.0	fang2019		0.1013	0.4252	0.7142	two-group
+bandesh2026-C04	bandesh2026	source	composition_clr	direction_only	0.9725	0.9725	17.0	14.0	1.0	IIDP / Prodo		1.0	0.351	0.3636	two-group
+bandesh2026-C05	lawlor2017	replication	composition_clr	reproduced	-0.5659	-0.5659	3.0	5.0	1.0	IIDP (JAX)		0.096	-0.4133	0.7376	two-group
+bandesh2026-C05	segerstolpe2016	replication	composition_clr	reproduced	-0.1076	-0.1076	4.0	6.0	1.0	Nordic Network / Uppsala		0.1252	-0.0695	0.6457	two-group
+bandesh2026-C05	bandesh2026	source	composition_clr	reproduced	-1.5155	-1.5155	17.0	17.0	1.0	IIDP / Prodo		0.4292	-0.5198	0.3487	two-group
+bandesh2026-C05	camunassoler2020	replication	composition_clr	reproduced	-0.464	-0.464	6.0	22.0	1.0	Alberta IsletCore		0.2452	-0.2137	0.4615	two-group
+bandesh2026-C05	fang2019	replication	composition_clr	reproduced	0.0	0.0	3.0	6.0	1.0	fang2019		0.1044	0.0	0.7071	two-group
+bandesh2026-C06	lawlor2017	replication	composition_clr	reproduced	-1.4652	-1.4652	3.0	5.0	1.0	IIDP (JAX)		0.1038	-1.0701	0.7778	two-group
+bandesh2026-C06	segerstolpe2016	replication	composition_clr	reproduced	0.5108	0.5108	4.0	6.0	1.0	Nordic Network / Uppsala		0.143	0.3297	0.6497	two-group
+bandesh2026-C06	bandesh2026	source	composition_clr	reproduced	1.3089	1.3089	17.0	17.0	1.0	IIDP / Prodo		0.3807	0.4489	0.3473	two-group
+bandesh2026-C06	camunassoler2020	replication	composition_clr	reproduced	-1.0173	-1.0173	6.0	22.0	1.0	Alberta IsletCore		0.2495	-0.4685	0.4648	two-group
+bandesh2026-C06	fang2019	replication	composition_clr	reproduced	0.1196	0.1196	3.0	6.0	1.0	fang2019		0.1231	0.0846	0.7074	two-group
+bandesh2026-C09	lawlor2017	replication	state_genes_shift	direction_only	0.2719	0.2719	3.0	5.0	1.0	IIDP (JAX)		0.0945	0.1986	0.732	two-group
+bandesh2026-C09	wang2023	replication	state_genes_shift	not_reproduced	-0.5407	-0.5407	6.0	6.0	1.0	HPAP and others		0.15	-0.3121	0.5809	two-group
+bandesh2026-C09	segerstolpe2016	replication	state_genes_shift	not_reproduced	-0.93	-0.93	4.0	6.0	1.0	Nordic Network / Uppsala		0.1164	-0.6003	0.6593	two-group
+bandesh2026-C09	bandesh2026	source	state_genes_shift	direction_only	0.5167	0.5167	17.0	17.0	1.0	IIDP / Prodo		0.4285	0.1772	0.3437	two-group
+bandesh2026-C09	camunassoler2020	replication	state_genes_shift	direction_only	1.5286	1.5286	3.0	11.0	1.0	Alberta IsletCore		0.1101	0.9956	0.678	two-group
+bandesh2026-C09	fang2019	replication	state_genes_shift	direction_only	0.3661	0.3661	3.0	6.0	1.0	fang2019		0.1005	0.2589	0.7097	two-group
+bandesh2026-C10	lawlor2017	replication	state_genes_shift	direction_only	1.4652	1.4652	3.0	5.0	1.0	IIDP (JAX)		0.0952	1.0701	0.7778	two-group
+bandesh2026-C10	wang2023	replication	state_genes_shift	direction_only	1.5061	1.5061	6.0	6.0	1.0	HPAP and others		0.1578	0.8696	0.604	two-group
+bandesh2026-C10	segerstolpe2016	replication	state_genes_shift	reproduced	2.5927	2.5927	4.0	6.0	1.0	Nordic Network / Uppsala		0.1034	1.6736	0.7461	two-group
+bandesh2026-C10	bandesh2026	source	state_genes_shift	reproduced	3.7888	3.7888	17.0	17.0	1.0	IIDP / Prodo		0.404	1.2995	0.3775	two-group
+bandesh2026-C10	camunassoler2020	replication	state_genes_shift	not_reproduced	0.0	-0.0	3.0	11.0	1.0	Alberta IsletCore		0.1357	-0.0	0.6513	two-group
+bandesh2026-C10	fang2019	replication	state_genes_shift	direction_only	1.383	1.383	3.0	6.0	1.0	fang2019		0.1041	0.9779	0.7437	two-group
+bandesh2026-C11	wang2023	replication	state_genes_shift	not_reproduced	-0.4371	-0.4371	6.0	8.0	1.0	HPAP and others		0.4658	-0.2361	0.5419	two-group
+bandesh2026-C11	bandesh2026	source	state_genes_shift	reproduced	3.3145	3.3145	17.0	14.0	1.0	IIDP / Prodo		0.5342	1.1962	0.3916	two-group
+bandesh2026-C15	lawlor2017	replication	state_existence	direction_only	2.1492	2.1492	8.0	0.0	1.0	IIDP (JAX)		0.092			
+bandesh2026-C15	wang2023	replication	state_existence	direction_only	2.8189	2.8189	20.0	0.0	1.0	HPAP and others		0.1454			
+bandesh2026-C15	segerstolpe2016	replication	state_existence	direction_only	1.5479	1.5479	10.0	0.0	1.0	Nordic Network / Uppsala		0.1028			
+bandesh2026-C15	camunassoler2020	replication	state_existence	direction_only	3.8277	3.8277	31.0	0.0	1.0	Alberta IsletCore		0.181			
+bandesh2026-C15	bandesh2026	source	state_existence	direction_only	4.1214	4.1214	48.0	0.0	1.0	IIDP / Prodo		0.2253			
+bandesh2026-C15	fang2019	replication	state_existence	direction_only	4.6566	4.6566	9.0	0.0	1.0	fang2019		0.0975			
+bandesh2026-C15	fasolino2022	replication	state_existence	direction_only	4.6747	4.6747	23.0	0.0	1.0	HPAP		0.1559			
+bandesh2026-C16	lawlor2017	replication	state_existence	direction_only	5.8533	5.8533	8.0	0.0	1.0	IIDP (JAX)		0.092			
+bandesh2026-C16	wang2023	replication	state_existence	direction_only	40.6498	40.6498	20.0	0.0	1.0	HPAP and others		0.1454			
+bandesh2026-C16	segerstolpe2016	replication	state_existence	direction_only	1.4106	1.4106	10.0	0.0	1.0	Nordic Network / Uppsala		0.1028			
+bandesh2026-C16	camunassoler2020	replication	state_existence	direction_only	10.5232	10.5232	31.0	0.0	1.0	Alberta IsletCore		0.181			
+bandesh2026-C16	bandesh2026	source	state_existence	direction_only	5.9545	5.9545	48.0	0.0	1.0	IIDP / Prodo		0.2253			
+bandesh2026-C16	fang2019	replication	state_existence	direction_only	5.2817	5.2817	9.0	0.0	1.0	fang2019		0.0975			
+bandesh2026-C16	fasolino2022	replication	state_existence	reproduced	6.8448	6.8448	23.0	0.0	1.0	HPAP		0.1559			
+bandesh2026-C21	lawlor2017	replication	de_genes	reproduced	2.1002	2.1002	3.0	5.0	1.0	IIDP (JAX)		0.0951	1.5337	0.8248	two-group
+bandesh2026-C21	wang2023	replication	de_genes	reproduced	3.0667	3.0667	6.0	6.0	1.0	HPAP and others		0.1394	1.7705	0.6811	two-group
+bandesh2026-C21	segerstolpe2016	replication	de_genes	reproduced	2.3446	2.3446	4.0	6.0	1.0	Nordic Network / Uppsala		0.1218	1.5134	0.7288	two-group
+bandesh2026-C21	camunassoler2020	replication	de_genes	reproduced	2.0699	2.0699	3.0	11.0	1.0	Alberta IsletCore		0.1322	1.3482	0.6994	two-group
+bandesh2026-C21	bandesh2026	source	de_genes	reproduced	4.9254	4.9254	17.0	17.0	1.0	IIDP / Prodo		0.4053	1.6894	0.3995	two-group
+bandesh2026-C21	fang2019	replication	de_genes	reproduced	1.9808	1.9808	3.0	6.0	1.0	fang2019		0.1062	1.4006	0.7804	two-group
+bandesh2026-C22	lawlor2017	replication	de_genes	direction_only	0.8544	0.8544	3.0	5.0	1.0	IIDP (JAX)		0.1081	0.624	0.7468	two-group
+bandesh2026-C22	wang2023	replication	de_genes	reproduced	2.4287	2.4287	6.0	6.0	1.0	HPAP and others		0.1452	1.4022	0.6444	two-group
+bandesh2026-C22	segerstolpe2016	replication	de_genes	direction_only	1.1332	1.1332	4.0	6.0	1.0	Nordic Network / Uppsala		0.1359	0.7315	0.6659	two-group
+bandesh2026-C22	camunassoler2020	replication	de_genes	direction_only	1.7065	1.7065	3.0	11.0	1.0	Alberta IsletCore		0.1287	1.1115	0.6844	two-group
+bandesh2026-C22	bandesh2026	source	de_genes	reproduced	4.9254	4.9254	17.0	17.0	1.0	IIDP / Prodo		0.3777	1.6894	0.3995	two-group
+bandesh2026-C22	fang2019	replication	de_genes	direction_only	1.6684	1.6684	3.0	6.0	1.0	fang2019		0.1044	1.1797	0.7598	two-group
+bandesh2026-C23	lawlor2017	replication	de_genes	reproduced	2.1002	2.1002	3.0	5.0	1.0	IIDP (JAX)		0.0822	1.5337	0.8248	two-group
+bandesh2026-C23	wang2023	replication	de_genes	reproduced	2.2266	2.2266	6.0	6.0	1.0	HPAP and others		0.139	1.2855	0.6342	two-group
+bandesh2026-C23	segerstolpe2016	replication	de_genes	reproduced	2.0738	2.0738	4.0	6.0	1.0	Nordic Network / Uppsala		0.1104	1.3387	0.7115	two-group
+bandesh2026-C23	camunassoler2020	replication	de_genes	not_reproduced	0.2934	0.2934	3.0	11.0	1.0	Alberta IsletCore		0.1314	0.1911	0.6523	two-group
+bandesh2026-C23	bandesh2026	source	de_genes	reproduced	2.8244	2.8244	17.0	17.0	1.0	IIDP / Prodo		0.4253	0.9688	0.3626	two-group
+bandesh2026-C23	fang2019	replication	de_genes	not_reproduced	-0.1196	-0.1196	3.0	6.0	1.0	fang2019		0.1117	-0.0846	0.7074	two-group
+bandesh2026-C26	lawlor2017	replication	geneset_shift	direction_only	1.4652	1.4652	3.0	5.0	1.0	IIDP (JAX)		0.1039	1.0701	0.7778	two-group
+bandesh2026-C26	wang2023	replication	geneset_shift	reproduced	3.0667	3.0667	6.0	6.0	1.0	HPAP and others		0.1354	1.7705	0.6811	two-group
+bandesh2026-C26	segerstolpe2016	replication	geneset_shift	reproduced	2.0738	2.0738	4.0	6.0	1.0	Nordic Network / Uppsala		0.1241	1.3387	0.7115	two-group
+bandesh2026-C26	camunassoler2020	replication	geneset_shift	direction_only	1.2126	1.2126	3.0	11.0	1.0	Alberta IsletCore		0.1407	0.7898	0.6682	two-group
+bandesh2026-C26	bandesh2026	source	geneset_shift	reproduced	4.8221	4.8221	17.0	17.0	1.0	IIDP / Prodo		0.398	1.654	0.3973	two-group
+bandesh2026-C26	fang2019	replication	geneset_shift	reproduced	2.2602	2.2602	3.0	6.0	1.0	fang2019		0.0979	1.5982	0.8012	two-group
+bandesh2026-C27	lawlor2017	replication	geneset_shift	direction_only	1.4652	1.4652	3.0	5.0	1.0	IIDP (JAX)		0.109	1.0701	0.7778	two-group
+bandesh2026-C27	wang2023	replication	geneset_shift	reproduced	3.0667	3.0667	6.0	6.0	1.0	HPAP and others		0.1379	1.7705	0.6811	two-group
+bandesh2026-C27	segerstolpe2016	replication	geneset_shift	direction_only	0.5108	0.5108	4.0	6.0	1.0	Nordic Network / Uppsala		0.1497	0.3297	0.6497	two-group
+bandesh2026-C27	camunassoler2020	replication	geneset_shift	direction_only	0.4408	0.4408	3.0	11.0	1.0	Alberta IsletCore		0.1482	0.2871	0.6536	two-group
+bandesh2026-C27	bandesh2026	source	geneset_shift	reproduced	4.6154	4.6154	17.0	17.0	1.0	IIDP / Prodo		0.3308	1.5831	0.3931	two-group
+bandesh2026-C27	fang2019	replication	geneset_shift	direction_only	0.8761	0.8761	3.0	6.0	1.0	fang2019		0.1244	0.6195	0.722	two-group
+bandesh2026-C28	lawlor2017	replication	de_genes	direction_only	1.9796	1.9796	3.0	5.0	1.0	IIDP (JAX)		0.2102	1.4457	0.8148	two-group
+bandesh2026-C28	segerstolpe2016	replication	de_genes	direction_only	0.4342	0.4342	4.0	6.0	1.0	Nordic Network / Uppsala		0.2464	0.2802	0.6485	two-group
+bandesh2026-C28	camunassoler2020	replication	de_genes	not_reproduced	-2.0444	-2.0444	3.0	11.0	1.0	Alberta IsletCore		0.2352	-1.3316	0.6983	two-group
+bandesh2026-C28	bandesh2026	source	de_genes	reproduced	3.3804	3.3804	17.0	17.0	1.0	IIDP / Prodo		0.3082	1.1595	0.3707	two-group
+bandesh2026-C29	lawlor2017	replication	de_genes	direction_only	1.8027	1.8027	3.0	5.0	1.0	IIDP (JAX)		0.0913	1.3165	0.801	two-group
+bandesh2026-C29	wang2023	replication	de_genes	reproduced	2.0423	2.0423	6.0	6.0	1.0	HPAP and others		0.1498	1.1791	0.6255	two-group
+bandesh2026-C29	segerstolpe2016	replication	de_genes	direction_only	1.3676	1.3676	4.0	6.0	1.0	Nordic Network / Uppsala		0.1286	0.8828	0.675	two-group
+bandesh2026-C29	camunassoler2020	replication	de_genes	direction_only	1.7065	1.7065	3.0	11.0	1.0	Alberta IsletCore		0.1251	1.1115	0.6844	two-group
+bandesh2026-C29	bandesh2026	source	de_genes	reproduced	4.3743	4.3743	17.0	17.0	1.0	IIDP / Prodo		0.3888	1.5004	0.3883	two-group
+bandesh2026-C29	fang2019	replication	de_genes	not_reproduced	-0.3661	-0.3661	3.0	6.0	1.0	fang2019		0.1163	-0.2589	0.7097	two-group
+bandesh2026-C30	lawlor2017	replication	de_genes	reproduced	2.0995	2.0995	3.0	5.0	1.0	IIDP (JAX)		0.0873	1.5333	0.8248	two-group
+bandesh2026-C30	wang2023	replication	de_genes	reproduced	2.0423	2.0423	6.0	6.0	1.0	HPAP and others		0.1519	1.1791	0.6255	two-group
+bandesh2026-C30	segerstolpe2016	replication	de_genes	direction_only	1.1332	1.1332	4.0	6.0	1.0	Nordic Network / Uppsala		0.134	0.7315	0.6659	two-group
+bandesh2026-C30	camunassoler2020	replication	de_genes	direction_only	1.0555	1.0555	3.0	11.0	1.0	Alberta IsletCore		0.1347	0.6875	0.6642	two-group
+bandesh2026-C30	bandesh2026	source	de_genes	reproduced	4.891	4.891	17.0	17.0	1.0	IIDP / Prodo		0.3736	1.6776	0.3988	two-group
+bandesh2026-C30	fang2019	replication	de_genes	direction_only	0.2463	0.2463	3.0	6.0	1.0	fang2019		0.1184	0.1742	0.7083	two-group
+bandesh2026-C31	lawlor2017	replication	de_genes	direction_only	1.1503	1.1503	3.0	5.0	1.0	IIDP (JAX)		0.1061	0.8401	0.7599	two-group
+bandesh2026-C31	wang2023	replication	de_genes	direction_only	1.8457	1.8457	6.0	6.0	1.0	HPAP and others		0.161	1.0656	0.617	two-group
+bandesh2026-C31	segerstolpe2016	replication	de_genes	direction_only	1.8339	1.8339	4.0	6.0	1.0	Nordic Network / Uppsala		0.1259	1.1838	0.6977	two-group
+bandesh2026-C31	camunassoler2020	replication	de_genes	direction_only	1.8776	1.8776	3.0	11.0	1.0	Alberta IsletCore		0.1283	1.2229	0.6911	two-group
+bandesh2026-C31	bandesh2026	source	de_genes	reproduced	4.5465	4.5465	17.0	17.0	1.0	IIDP / Prodo		0.3995	1.5595	0.3917	two-group
+bandesh2026-C31	fang2019	replication	de_genes	direction_only	3.1417	3.1417	3.0	6.0	1.0	fang2019		0.0792	2.2215	0.8799	two-group
+bandesh2026-C32	lawlor2017	replication	de_genes	reproduced	2.1002	2.1002	3.0	5.0	1.0	IIDP (JAX)		0.0896	1.5337	0.8248	two-group
+bandesh2026-C32	wang2023	replication	de_genes	reproduced	2.8531	2.8531	6.0	6.0	1.0	HPAP and others		0.1366	1.6473	0.6681	two-group
+bandesh2026-C32	segerstolpe2016	replication	de_genes	direction_only	1.8339	1.8339	4.0	6.0	1.0	Nordic Network / Uppsala		0.1253	1.1838	0.6977	two-group
+bandesh2026-C32	camunassoler2020	replication	de_genes	direction_only	1.0555	1.0555	3.0	11.0	1.0	Alberta IsletCore		0.1383	0.6875	0.6642	two-group
+bandesh2026-C32	bandesh2026	source	de_genes	reproduced	4.581	4.581	17.0	17.0	1.0	IIDP / Prodo		0.3962	1.5713	0.3924	two-group
+bandesh2026-C32	fang2019	replication	de_genes	direction_only	1.1219	1.1219	3.0	6.0	1.0	fang2019		0.114	0.7933	0.7314	two-group
+bandesh2026-C33	lawlor2017	replication	de_genes	not_reproduced	-2.895	-2.895	3.0	5.0	1.0	IIDP (JAX)		0.1301	-2.1142	0.9015	two-group
+bandesh2026-C33	wang2023	replication	de_genes	direction_only	1.5297	1.5297	6.0	6.0	1.0	HPAP and others		0.1747	0.8832	0.6048	two-group
+bandesh2026-C33	segerstolpe2016	replication	de_genes	not_reproduced	-0.0775	-0.0775	4.0	6.0	1.0	Nordic Network / Uppsala		0.1681	-0.05	0.6456	two-group
+bandesh2026-C33	camunassoler2020	replication	de_genes	direction_only	0.1484	0.1484	3.0	11.0	1.0	Alberta IsletCore		0.1672	0.0967	0.6516	two-group
+bandesh2026-C33	bandesh2026	source	de_genes	reproduced	4.5916	4.5916	17.0	17.0	1.0	IIDP / Prodo		0.2086	1.5749	0.3926	two-group
+bandesh2026-C33	fang2019	replication	de_genes	direction_only	1.5508	1.5508	3.0	6.0	1.0	fang2019		0.1513	1.0966	0.7529	two-group
+bandesh2026-C34	lawlor2017	replication	de_genes	direction_only	2.036	2.036	3.0	5.0	1.0	IIDP (JAX)		0.1972	1.4869	0.8195	two-group
+bandesh2026-C34	bandesh2026	source	de_genes	reproduced	5.2274	5.2274	17.0	17.0	1.0	IIDP / Prodo		0.8028	1.793	0.4061	two-group
+bandesh2026-C35	lawlor2017	replication	de_genes	direction_only	1.9259	1.9259	3.0	5.0	1.0	IIDP (JAX)		0.0923	1.4065	0.8105	two-group
+bandesh2026-C35	wang2023	replication	de_genes	direction_only	2.4992	2.4992	6.0	6.0	1.0	HPAP and others		0.1443	1.4429	0.6481	two-group
+bandesh2026-C35	segerstolpe2016	replication	de_genes	direction_only	0.8597	0.8597	4.0	6.0	1.0	Nordic Network / Uppsala		0.1403	0.5549	0.6573	two-group
+bandesh2026-C35	camunassoler2020	replication	de_genes	direction_only	0.968	0.968	3.0	11.0	1.0	Alberta IsletCore		0.1382	0.6305	0.6621	two-group
+bandesh2026-C35	bandesh2026	source	de_genes	reproduced	4.8152	4.8152	17.0	17.0	1.0	IIDP / Prodo		0.3842	1.6516	0.3972	two-group
+bandesh2026-C35	fang2019	replication	de_genes	direction_only	1.911	1.911	3.0	6.0	1.0	fang2019		0.1008	1.3513	0.7755	two-group
+bandesh2026-C36	lawlor2017	replication	de_genes	direction_only	1.9437	1.9437	3.0	5.0	1.0	IIDP (JAX)		0.1245	1.4195	0.8119	two-group
+bandesh2026-C36	wang2023	replication	de_genes	not_reproduced	-0.2246	-0.2246	6.0	6.0	1.0	HPAP and others		0.2063	-0.1297	0.578	two-group
+bandesh2026-C36	segerstolpe2016	replication	de_genes	direction_only	1.0726	1.0726	4.0	6.0	1.0	Nordic Network / Uppsala		0.1697	0.6924	0.6638	two-group
+bandesh2026-C36	camunassoler2020	replication	de_genes	direction_only	1.0223	1.0223	3.0	11.0	1.0	Alberta IsletCore		0.1699	0.6659	0.6634	two-group
+bandesh2026-C36	bandesh2026	source	de_genes	reproduced	4.2407	4.2407	17.0	17.0	1.0	IIDP / Prodo		0.3296	1.4546	0.3857	two-group
+bandesh2026-C37	lawlor2017	replication	de_genes	not_reproduced	0.0	-0.0	3.0	5.0	1.0	IIDP (JAX)		0.1354	-0.0	0.7303	two-group
+bandesh2026-C37	wang2023	replication	de_genes	reproduced	3.0667	3.0667	6.0	6.0	1.0	HPAP and others		0.1489	1.7705	0.6811	two-group
+bandesh2026-C37	segerstolpe2016	replication	de_genes	not_reproduced	-0.303	-0.303	4.0	6.0	1.0	Nordic Network / Uppsala		0.1593	-0.1956	0.647	two-group
+bandesh2026-C37	camunassoler2020	replication	de_genes	direction_only	0.4408	0.4408	3.0	11.0	1.0	Alberta IsletCore		0.1572	0.2871	0.6536	two-group
+bandesh2026-C37	bandesh2026	source	de_genes	reproduced	3.3755	3.3755	17.0	17.0	1.0	IIDP / Prodo		0.2806	1.1578	0.3706	two-group
+bandesh2026-C37	fang2019	replication	de_genes	reproduced	2.2602	2.2602	3.0	6.0	1.0	fang2019		0.1186	1.5982	0.8012	two-group
+bandesh2026-C44	bandesh2026	source	state_genes_shift	contradicted	-4.6957	-4.6957	48.0	0.0	1.0	IIDP / Prodo		1.0	-1.8435	0.3968	correlation
+camunassoler2020-C05	lawlor2017	replication	state_existence	not_reproduced	-0.6088	-0.6088	8.0	0.0	1.0	IIDP (JAX)		0.092			
+camunassoler2020-C05	wang2023	replication	state_existence	direction_only	1.5162	1.5162	20.0	0.0	1.0	HPAP and others		0.1454			
+camunassoler2020-C05	segerstolpe2016	replication	state_existence	not_reproduced	-1.1676	-1.1676	10.0	0.0	1.0	Nordic Network / Uppsala		0.1028			
+camunassoler2020-C05	bandesh2026	replication	state_existence	not_reproduced	-1.8436	-1.8436	48.0	0.0	1.0	IIDP / Prodo		0.2253			
+camunassoler2020-C05	camunassoler2020	source	state_existence	direction_only	0.3562	0.3562	31.0	0.0	1.0	Alberta IsletCore		0.181			
+camunassoler2020-C05	fasolino2022	replication	state_existence	not_reproduced	-0.9659	-0.9659	23.0	0.0	1.0	HPAP		0.1559			
+camunassoler2020-C05	fang2019	replication	state_existence	not_reproduced	-2.1515	-2.1515	9.0	0.0	1.0	fang2019		0.0975			
+camunassoler2020-C11	lawlor2017	replication	de_genes	direction_only	0.472	0.472	3.0	5.0	1.0	IIDP (JAX)		0.1022	0.3447	0.7354	two-group
+camunassoler2020-C11	wang2023	replication	de_genes	direction_only	1.9304	1.9304	6.0	6.0	1.0	HPAP and others		0.1435	1.1145	0.6206	two-group
+camunassoler2020-C11	segerstolpe2016	replication	de_genes	direction_only	0.3497	0.3497	4.0	6.0	1.0	Nordic Network / Uppsala		0.1319	0.2257	0.6475	two-group
+camunassoler2020-C11	bandesh2026	replication	de_genes	reproduced	3.1335	3.1335	17.0	17.0	1.0	IIDP / Prodo		0.4106	1.0748	0.3669	two-group
+camunassoler2020-C11	camunassoler2020	source	de_genes	direction_only	1.2721	1.2721	3.0	11.0	1.0	Alberta IsletCore		0.1232	0.8286	0.6699	two-group
+camunassoler2020-C11	fang2019	replication	de_genes	direction_only	2.109	2.109	3.0	6.0	1.0	fang2019		0.0886	1.4913	0.7897	two-group
+camunassoler2020-C12	lawlor2017	replication	de_genes	direction_only	0.5659	0.5659	3.0	5.0	1.0	IIDP (JAX)		0.0927	0.4133	0.7376	two-group
+camunassoler2020-C12	wang2023	replication	de_genes	not_reproduced	-0.5407	-0.5407	6.0	6.0	1.0	HPAP and others		0.1495	-0.3121	0.5809	two-group
+camunassoler2020-C12	segerstolpe2016	replication	de_genes	direction_only	1.1332	1.1332	4.0	6.0	1.0	Nordic Network / Uppsala		0.1138	0.7315	0.6659	two-group
+camunassoler2020-C12	bandesh2026	replication	de_genes	direction_only	0.7578	0.7578	17.0	17.0	1.0	IIDP / Prodo		0.4252	0.2599	0.3444	two-group
+camunassoler2020-C12	camunassoler2020	source	de_genes	not_reproduced	-0.4408	-0.4408	3.0	11.0	1.0	Alberta IsletCore		0.1181	-0.2871	0.6536	two-group
+camunassoler2020-C12	fang2019	replication	de_genes	not_reproduced	-0.1196	-0.1196	3.0	6.0	1.0	fang2019		0.1008	-0.0846	0.7074	two-group
+camunassoler2020-C16	lawlor2017	replication	state_existence	direction_only	0.9702	0.9702	8.0	0.0	1.0	IIDP (JAX)		0.1065			
+camunassoler2020-C16	segerstolpe2016	replication	state_existence	not_reproduced	-0.0565	-0.0565	10.0	0.0	1.0	Nordic Network / Uppsala		0.1191			
+camunassoler2020-C16	bandesh2026	replication	state_existence	not_reproduced	-0.1882	-0.1882	48.0	0.0	1.0	IIDP / Prodo		0.2608			
+camunassoler2020-C16	camunassoler2020	source	state_existence	direction_only	1.8028	1.8028	33.0	0.0	1.0	Alberta IsletCore		0.2163			
+camunassoler2020-C16	fasolino2022	replication	state_existence	not_reproduced	-0.0226	-0.0226	24.0	0.0	1.0	HPAP		0.1844			
+camunassoler2020-C16	fang2019	replication	state_existence	direction_only	0.2735	0.2735	9.0	0.0	1.0	fang2019		0.1129			
+camunassoler2020-C17	camunassoler2020	source	composition_clr	reproduced	2.922	2.922	3.0	22.0	1.0	Alberta IsletCore		0.4691	1.7983	0.6659	two-group
+camunassoler2020-C17	fasolino2022	replication	composition_clr	direction_only	0.4383	0.4383	5.0	11.0	1.0	HPAP		0.5309	0.2364	0.541	two-group
+camunassoler2020-C18	camunassoler2020	source	composition_clr	reproduced	3.1315	3.1315	3.0	22.0	1.0	Alberta IsletCore		0.4336	1.9273	0.6731	two-group
+camunassoler2020-C18	fasolino2022	replication	composition_clr	direction_only	1.6968	1.6968	5.0	11.0	1.0	HPAP		0.5664	0.9152	0.5631	two-group
+camunassoler2020-C19	fasolino2022	replication	de_genes	not_reproduced	-0.7454	-0.7454	3.0	11.0	1.0	HPAP		1.0	-0.4855	0.6578	two-group
+camunassoler2020-C20	fasolino2022	replication	de_genes	direction_only	1.5286	1.5286	3.0	11.0	1.0	HPAP		1.0	0.9956	0.678	two-group
+camunassoler2020-C21	fasolino2022	replication	de_genes	direction_only	0.8573	0.8573	3.0	11.0	1.0	HPAP		1.0	0.5584	0.6598	two-group
+camunassoler2020-C22	fasolino2022	replication	de_genes	not_reproduced	-1.4569	-1.4569	5.0	11.0	1.0	HPAP		1.0	-0.7858	0.557	two-group
+camunassoler2020-C23	fasolino2022	replication	de_genes	direction_only	0.8566	0.8566	5.0	11.0	1.0	HPAP		1.0	0.462	0.5455	two-group
+elgamal2023-C01	camunassoler2020	replication	composition_clr	reproduced	-2.922	2.922	3.0	22.0	1.0	Alberta IsletCore		0.4684	1.7983	0.6659	two-group
+elgamal2023-C01	fasolino2022	replication	composition_clr	reproduced	-3.3152	3.3152	5.0	11.0	1.0	HPAP		0.5316	1.7881	0.6252	two-group
+elgamal2023-C02	lawlor2017	replication	composition_clr	reproduced	-0.2719	-0.2719	3.0	5.0	1.0	IIDP (JAX)		0.087	-0.1986	0.732	two-group
+elgamal2023-C02	wang2023	replication	composition_clr	reproduced	-0.6985	-0.6985	6.0	6.0	1.0	HPAP and others		0.1371	-0.4033	0.5832	two-group
+elgamal2023-C02	segerstolpe2016	replication	composition_clr	reproduced	-1.3676	-1.3676	4.0	6.0	1.0	Nordic Network / Uppsala		0.1023	-0.8828	0.675	two-group
+elgamal2023-C02	camunassoler2020	replication	composition_clr	reproduced	-0.2454	-0.2454	6.0	22.0	1.0	Alberta IsletCore		0.2196	-0.113	0.4608	two-group
+elgamal2023-C02	bandesh2026	replication	composition_clr	contradicted	-2.5833	-2.5833	17.0	17.0	1.0	IIDP / Prodo		0.3609	-0.8861	0.3594	two-group
+elgamal2023-C02	fang2019	replication	composition_clr	reproduced	-0.1196	-0.1196	3.0	6.0	1.0	fang2019		0.0932	-0.0846	0.7074	two-group
+elgamal2023-C03	fasolino2022	replication	composition_clr	reproduced	1.2646	1.2646	8.0	11.0	1.0	HPAP		1.0	0.5876	0.4743	two-group
+elgamal2023-C04	camunassoler2020	replication	composition_clr	not_reproduced	-1.2644	-1.2644	3.0	22.0	1.0	Alberta IsletCore		0.4312	-0.7782	0.6252	two-group
+elgamal2023-C04	fasolino2022	replication	composition_clr	not_reproduced	-0.7706	-0.7706	5.0	11.0	1.0	HPAP		0.5688	-0.4156	0.5443	two-group
+elgamal2023-C05	lawlor2017	replication	composition_clr	not_reproduced	0.0	-0.0	3.0	5.0	1.0	IIDP (JAX)		0.0968	-0.0	0.7303	two-group
+elgamal2023-C05	segerstolpe2016	replication	composition_clr	direction_only	0.5108	0.5108	4.0	6.0	1.0	Nordic Network / Uppsala		0.1224	0.3297	0.6497	two-group
+elgamal2023-C05	camunassoler2020	replication	composition_clr	direction_only	0.3546	0.3546	6.0	22.0	1.0	Alberta IsletCore		0.243	0.1633	0.4611	two-group
+elgamal2023-C05	bandesh2026	replication	composition_clr	direction_only	0.62	0.62	17.0	17.0	1.0	IIDP / Prodo		0.4366	0.2127	0.344	two-group
+elgamal2023-C05	fang2019	replication	composition_clr	direction_only	0.6013	0.6013	3.0	6.0	1.0	fang2019		0.1013	0.4252	0.7142	two-group
+elgamal2023-C06	lawlor2017	replication	state_existence	direction_only	1.7878	1.7878	8.0	0.0	1.0	IIDP (JAX)		0.092			
+elgamal2023-C06	wang2023	replication	state_existence	direction_only	6.9471	6.9471	20.0	0.0	1.0	HPAP and others		0.1454			
+elgamal2023-C06	segerstolpe2016	replication	state_existence	reproduced	2.7174	2.7174	10.0	0.0	1.0	Nordic Network / Uppsala		0.1028			
+elgamal2023-C06	camunassoler2020	replication	state_existence	direction_only	3.5396	3.5396	31.0	0.0	1.0	Alberta IsletCore		0.181			
+elgamal2023-C06	bandesh2026	replication	state_existence	direction_only	1.9616	1.9616	48.0	0.0	1.0	IIDP / Prodo		0.2253			
+elgamal2023-C06	fasolino2022	replication	state_existence	direction_only	3.9588	3.9588	23.0	0.0	1.0	HPAP		0.1559			
+elgamal2023-C06	fang2019	replication	state_existence	direction_only	8.6378	8.6378	9.0	0.0	1.0	fang2019		0.0975			
+elgamal2023-C12	fasolino2022	replication	de_genes	reproduced	2.7765	2.7765	3.0	11.0	1.0	HPAP		1.0	1.8085	0.7356	two-group
+elgamal2023-C15	fasolino2022	replication	de_genes	reproduced	2.543	2.543	3.0	11.0	1.0	HPAP		1.0	1.6564	0.7227	two-group
+elgamal2023-C17	fasolino2022	replication	de_genes	not_reproduced	-0.0403	-0.0403	8.0	11.0	1.0	HPAP		1.0	-0.0187	0.4647	two-group
+elgamal2023-C20	lawlor2017	replication	de_genes	not_reproduced	0.0	-0.0	3.0	5.0	1.0	IIDP (JAX)		0.1149	-0.0	0.7303	two-group
+elgamal2023-C20	wang2023	replication	de_genes	reproduced	3.0667	3.0667	6.0	6.0	1.0	HPAP and others		0.1319	1.7705	0.6811	two-group
+elgamal2023-C20	segerstolpe2016	replication	de_genes	direction_only	1.1332	1.1332	4.0	6.0	1.0	Nordic Network / Uppsala		0.1379	0.7315	0.6659	two-group
+elgamal2023-C20	camunassoler2020	replication	de_genes	direction_only	1.7065	1.7065	3.0	11.0	1.0	Alberta IsletCore		0.1306	1.1115	0.6844	two-group
+elgamal2023-C20	bandesh2026	replication	de_genes	reproduced	4.6843	4.6843	17.0	17.0	1.0	IIDP / Prodo		0.3858	1.6067	0.3945	two-group
+elgamal2023-C20	fang2019	replication	de_genes	direction_only	2.0801	2.0801	3.0	6.0	1.0	fang2019		0.0989	1.4709	0.7875	two-group
+fasolino2022-C01	camunassoler2020	replication	composition_clr	reproduced	-2.922	2.922	3.0	22.0	1.0	Alberta IsletCore		0.4684	1.7983	0.6659	two-group
+fasolino2022-C01	fasolino2022	source	composition_clr	reproduced	-3.3152	3.3152	5.0	11.0	1.0	HPAP		0.5316	1.7881	0.6252	two-group
+fasolino2022-C02	camunassoler2020	replication	composition_clr	direction_only	0.8447	0.8447	3.0	22.0	1.0	Alberta IsletCore		0.4342	0.5199	0.6198	two-group
+fasolino2022-C02	fasolino2022	source	composition_clr	direction_only	0.6594	0.6594	5.0	11.0	1.0	HPAP		0.5658	0.3557	0.543	two-group
+fasolino2022-C03	camunassoler2020	replication	composition_clr	reproduced	3.1315	3.1315	3.0	22.0	1.0	Alberta IsletCore		0.4336	1.9273	0.6731	two-group
+fasolino2022-C03	fasolino2022	source	composition_clr	direction_only	1.6968	1.6968	5.0	11.0	1.0	HPAP		0.5664	0.9152	0.5631	two-group
+fasolino2022-C12	fasolino2022	source	geneset_shift	not_reproduced	-2.1522	-2.1522	3.0	11.0	1.0	HPAP		1.0	-1.4018	0.7032	two-group
+fasolino2022-C13	fasolino2022	source	geneset_shift	not_reproduced	-1.4921	-1.4921	8.0	11.0	1.0	HPAP		1.0	-0.6933	0.4781	two-group
+fasolino2022-C14	fasolino2022	source	de_genes	direction_only	0.6757	0.6757	8.0	11.0	1.0	HPAP		1.0	0.314	0.4674	two-group
+fasolino2022-C30	fasolino2022	source	state_genes_shift	direction_only	0.5485	0.5485	5.0	11.0	1.0	HPAP		1.0	0.2959	0.5419	two-group
+fasolino2022-C33	fasolino2022	source	de_genes	direction_only	1.315	1.315	5.0	11.0	1.0	HPAP		1.0	0.7092	0.5537	two-group
+fasolino2022-C34	fasolino2022	source	de_genes	reproduced	2.2047	2.2047	5.0	11.0	1.0	HPAP		1.0	1.1891	0.5789	two-group
+hrovatin2023-C01	mia_nod	replication	state_existence	direction_only	5.182	5.182	9.0	0.0	1.0	mia_nod		1.0			
+hrovatin2023-C02	mia_dbdb	replication	state_existence	direction_only	1.3191	1.3191	8.0	0.0	1.0	mia_dbdb		0.2166			
+hrovatin2023-C02	mia_nod	replication	state_existence	not_reproduced	-4.9914	-4.9914	9.0	0.0	1.0	mia_nod		0.2298			
+hrovatin2023-C02	mia_stz	replication	state_existence	not_reproduced	-0.1852	-0.1852	7.0	0.0	1.0	mia_stz		0.2026			
+hrovatin2023-C02	hfd2026	replication	state_existence	reproduced	6.1669	6.1669	21.0	0.0	1.0	hfd2026		0.351			
+hrovatin2023-C05	mia_dbdb	replication	state_existence	not_reproduced	-0.1077	-0.1077	8.0	0.0	1.0	mia_dbdb		0.1658			
+hrovatin2023-C05	mia_nod	replication	state_existence	not_reproduced	-0.1121	-0.1121	9.0	0.0	1.0	mia_nod		0.1759			
+hrovatin2023-C05	mia_stz	replication	state_existence	not_reproduced	-1.1198	-1.1198	7.0	0.0	1.0	mia_stz		0.1551			
+hrovatin2023-C05	chen2020stz	replication	state_existence	direction_only	1.1702	1.1702	16.0	0.0	1.0	chen2020stz		0.2345			
+hrovatin2023-C05	hfd2026	replication	state_existence	direction_only	6.0275	6.0275	21.0	0.0	1.0	hfd2026		0.2687			
+hrovatin2023-C15	mia_nod	replication	de_genes	direction_only	1.643	1.643	6.0	3.0	1.0	mia_nod		1.0	1.1617	0.7583	two-group
+hrovatin2023-C22	fasolino2022	replication	de_genes	reproduced	4.8055	4.8055	3.0	11.0	1.0	HPAP		1.0	3.0	0.8635	two-group
+hrovatin2023-C42	mia_nod	replication	geneset_shift	direction_only	1.6684	1.6684	6.0	3.0	1.0	mia_nod		1.0	1.1797	0.7598	two-group
+hrovatin2023-C43	mia_nod	replication	geneset_shift	direction_only	1.6684	1.6684	6.0	3.0	1.0	mia_nod		1.0	1.1797	0.7598	two-group
+hrovatin2023-C45	mia_nod	replication	geneset_shift	reproduced	2.2602	2.2602	6.0	3.0	1.0	mia_nod		1.0	1.5982	0.8012	two-group
+hrovatin2023-C48	mia_nod	replication	de_genes	reproduced	2.2602	2.2602	6.0	3.0	1.0	mia_nod		1.0	1.5982	0.8012	two-group
+hrovatin2023-C52	mia_nod	replication	de_genes	direction_only	1.3323	1.3323	6.0	3.0	1.0	mia_nod		1.0	0.9421	0.7412	two-group
+lawlor2017-C01	segerstolpe2016	replication	state_existence	direction_only	1.4084	1.4084	10.0	0.0	1.0	Nordic Network / Uppsala		0.1028			
+lawlor2017-C01	wang2023	replication	state_existence	direction_only	4.613	4.613	20.0	0.0	1.0	HPAP and others		0.1454			
+lawlor2017-C01	camunassoler2020	replication	state_existence	direction_only	0.9149	0.9149	31.0	0.0	1.0	Alberta IsletCore		0.181			
+lawlor2017-C01	lawlor2017	source	state_existence	direction_only	0.8101	0.8101	8.0	0.0	1.0	IIDP (JAX)		0.092			
+lawlor2017-C01	bandesh2026	replication	state_existence	not_reproduced	-0.1699	-0.1699	48.0	0.0	1.0	IIDP / Prodo		0.2253			
+lawlor2017-C01	fasolino2022	replication	state_existence	direction_only	0.323	0.323	23.0	0.0	1.0	HPAP		0.1559			
+lawlor2017-C01	fang2019	replication	state_existence	direction_only	3.0378	3.0378	9.0	0.0	1.0	fang2019		0.0975			
+lawlor2017-C02	segerstolpe2016	replication	state_existence	direction_only	1.8692	1.8692	10.0	0.0	1.0	Nordic Network / Uppsala		0.1191			
+lawlor2017-C02	camunassoler2020	replication	state_existence	direction_only	4.0864	4.0864	33.0	0.0	1.0	Alberta IsletCore		0.2163			
+lawlor2017-C02	lawlor2017	source	state_existence	direction_only	0.9573	0.9573	8.0	0.0	1.0	IIDP (JAX)		0.1065			
+lawlor2017-C02	bandesh2026	replication	state_existence	direction_only	2.7381	2.7381	48.0	0.0	1.0	IIDP / Prodo		0.2608			
+lawlor2017-C02	fasolino2022	replication	state_existence	direction_only	0.8071	0.8071	24.0	0.0	1.0	HPAP		0.1844			
+lawlor2017-C02	fang2019	replication	state_existence	direction_only	2.6993	2.6993	9.0	0.0	1.0	fang2019		0.1129			
+lawlor2017-C03	bandesh2026	replication	state_existence	direction_only	4.3248	4.3248	48.0	0.0	1.0	IIDP / Prodo		0.4673			
+lawlor2017-C03	fasolino2022	replication	state_existence	direction_only	2.598	2.598	24.0	0.0	1.0	HPAP		0.3304			
+lawlor2017-C03	fang2019	replication	state_existence	direction_only	1.6605	1.6605	9.0	0.0	1.0	fang2019		0.2023			
+lawlor2017-C04	bandesh2026	replication	state_existence	direction_only	1.0781	1.0781	48.0	0.0	1.0	IIDP / Prodo		0.4673			
+lawlor2017-C04	fasolino2022	replication	state_existence	direction_only	1.9159	1.9159	24.0	0.0	1.0	HPAP		0.3304			
+lawlor2017-C04	fang2019	replication	state_existence	direction_only	0.5305	0.5305	9.0	0.0	1.0	fang2019		0.2023			
+lawlor2017-C09	segerstolpe2016	replication	state_existence	direction_only	0.4691	0.4691	10.0	0.0	1.0	Nordic Network / Uppsala		0.1028			
+lawlor2017-C09	wang2023	replication	state_existence	direction_only	7.2578	7.2578	20.0	0.0	1.0	HPAP and others		0.1454			
+lawlor2017-C09	camunassoler2020	replication	state_existence	direction_only	3.6304	3.6304	31.0	0.0	1.0	Alberta IsletCore		0.181			
+lawlor2017-C09	lawlor2017	source	state_existence	direction_only	2.7756	2.7756	8.0	0.0	1.0	IIDP (JAX)		0.092			
+lawlor2017-C09	bandesh2026	replication	state_existence	direction_only	5.5749	5.5749	48.0	0.0	1.0	IIDP / Prodo		0.2253			
+lawlor2017-C09	fasolino2022	replication	state_existence	direction_only	4.7332	4.7332	23.0	0.0	1.0	HPAP		0.1559			
+lawlor2017-C09	fang2019	replication	state_existence	direction_only	3.4444	3.4444	9.0	0.0	1.0	fang2019		0.0975			
+lawlor2017-C14	fang2019	replication	state_existence	direction_only	3.3872	3.3872	9.0	0.0	1.0	fang2019		0.0975			
+lawlor2017-C14	segerstolpe2016	replication	state_existence	not_reproduced	-0.8812	-0.8812	10.0	0.0	1.0	Nordic Network / Uppsala		0.1028			
+lawlor2017-C14	wang2023	replication	state_existence	direction_only	2.5363	2.5363	20.0	0.0	1.0	HPAP and others		0.1454			
+lawlor2017-C14	camunassoler2020	replication	state_existence	direction_only	6.3976	6.3976	31.0	0.0	1.0	Alberta IsletCore		0.181			
+lawlor2017-C14	lawlor2017	source	state_existence	not_reproduced	-0.3635	-0.3635	8.0	0.0	1.0	IIDP (JAX)		0.092			
+lawlor2017-C14	bandesh2026	replication	state_existence	direction_only	0.0422	0.0422	48.0	0.0	1.0	IIDP / Prodo		0.2253			
+lawlor2017-C14	fasolino2022	replication	state_existence	not_reproduced	-3.1972	-3.1972	23.0	0.0	1.0	HPAP		0.1559			
+lawlor2017-C17	fang2019	replication	composition_clr	reproduced	-0.1196	-0.1196	3.0	6.0	1.0	fang2019		0.0932	-0.0846	0.7074	two-group
+lawlor2017-C17	segerstolpe2016	replication	composition_clr	reproduced	-1.3676	-1.3676	4.0	6.0	1.0	Nordic Network / Uppsala		0.1023	-0.8828	0.675	two-group
+lawlor2017-C17	wang2023	replication	composition_clr	reproduced	-0.6985	-0.6985	6.0	6.0	1.0	HPAP and others		0.1371	-0.4033	0.5832	two-group
+lawlor2017-C17	camunassoler2020	replication	composition_clr	reproduced	-0.2454	-0.2454	6.0	22.0	1.0	Alberta IsletCore		0.2196	-0.113	0.4608	two-group
+lawlor2017-C17	lawlor2017	source	composition_clr	reproduced	-0.2719	-0.2719	3.0	5.0	1.0	IIDP (JAX)		0.087	-0.1986	0.732	two-group
+lawlor2017-C17	bandesh2026	replication	composition_clr	contradicted	-2.5833	-2.5833	17.0	17.0	1.0	IIDP / Prodo		0.3609	-0.8861	0.3594	two-group
+lawlor2017-C19	fang2019	replication	de_genes	reproduced	-2.5236	-2.5236	3.0	6.0	1.0	fang2019		0.1217	-1.7845	0.8227	two-group
+lawlor2017-C19	segerstolpe2016	replication	de_genes	reproduced	0.1092	0.1092	4.0	6.0	1.0	Nordic Network / Uppsala		0.1612	0.0705	0.6457	two-group
+lawlor2017-C19	wang2023	replication	de_genes	reproduced	-1.6794	-1.6794	6.0	6.0	1.0	HPAP and others		0.1707	-0.9696	0.6103	two-group
+lawlor2017-C19	camunassoler2020	replication	de_genes	reproduced	0.4408	0.4408	3.0	11.0	1.0	Alberta IsletCore		0.1592	0.2871	0.6536	two-group
+lawlor2017-C19	lawlor2017	source	de_genes	reproduced	1.4652	1.4652	3.0	5.0	1.0	IIDP (JAX)		0.1306	1.0701	0.7778	two-group
+lawlor2017-C19	bandesh2026	replication	de_genes	reproduced	1.0333	1.0333	17.0	17.0	1.0	IIDP / Prodo		0.2565	0.3544	0.3457	two-group
+lawlor2017-C20	fang2019	replication	de_genes	direction_only	0.8761	0.8761	3.0	6.0	1.0	fang2019		0.1034	0.6195	0.722	two-group
+lawlor2017-C20	segerstolpe2016	replication	de_genes	direction_only	1.1332	1.1332	4.0	6.0	1.0	Nordic Network / Uppsala		0.1216	0.7315	0.6659	two-group
+lawlor2017-C20	wang2023	replication	de_genes	direction_only	1.5061	1.5061	6.0	6.0	1.0	HPAP and others		0.1478	0.8696	0.604	two-group
+lawlor2017-C20	camunassoler2020	replication	de_genes	not_reproduced	-0.1451	-0.1451	3.0	11.0	1.0	Alberta IsletCore		0.127	-0.0945	0.6516	two-group
+lawlor2017-C20	lawlor2017	source	de_genes	direction_only	1.8027	1.8027	3.0	5.0	1.0	IIDP (JAX)		0.084	1.3165	0.801	two-group
+lawlor2017-C20	bandesh2026	replication	de_genes	reproduced	2.6177	2.6177	17.0	17.0	1.0	IIDP / Prodo		0.4163	0.8979	0.3599	two-group
+lawlor2017-C21	fang2019	replication	de_genes	direction_only	0.1369	0.1369	3.0	6.0	1.0	fang2019		0.1239	0.0968	0.7075	two-group
+lawlor2017-C21	segerstolpe2016	replication	de_genes	direction_only	0.2254	0.2254	4.0	6.0	1.0	Nordic Network / Uppsala		0.1435	0.1455	0.6463	two-group
+lawlor2017-C21	wang2023	replication	de_genes	not_reproduced	-0.8826	-0.8826	6.0	6.0	1.0	HPAP and others		0.1669	-0.5096	0.5866	two-group
+lawlor2017-C21	camunassoler2020	replication	de_genes	direction_only	2.2034	2.2034	3.0	11.0	1.0	Alberta IsletCore		0.1245	1.4351	0.7055	two-group
+lawlor2017-C21	lawlor2017	source	de_genes	direction_only	1.4409	1.4409	3.0	5.0	1.0	IIDP (JAX)		0.1061	1.0523	0.7762	two-group
+lawlor2017-C21	bandesh2026	replication	de_genes	not_reproduced	-0.3445	-0.3445	17.0	17.0	1.0	IIDP / Prodo		0.335	-0.1182	0.3433	two-group
+lawlor2017-C22	fang2019	replication	de_genes	direction_only	2.9578	2.9578	3.0	6.0	1.0	fang2019		0.1472	2.0915	0.862	two-group
+lawlor2017-C22	segerstolpe2016	replication	de_genes	direction_only	1.586	1.586	4.0	6.0	1.0	Nordic Network / Uppsala		0.1853	1.0238	0.6849	two-group
+lawlor2017-C22	camunassoler2020	replication	de_genes	direction_only	0.5604	0.5604	5.0	18.0	1.0	Alberta IsletCore		0.2316	0.2833	0.5072	two-group
+lawlor2017-C22	lawlor2017	source	de_genes	direction_only	1.7808	1.7808	3.0	5.0	1.0	IIDP (JAX)		0.1596	1.3005	0.7994	two-group
+lawlor2017-C22	bandesh2026	replication	de_genes	not_reproduced	-1.1436	-1.1436	17.0	17.0	1.0	IIDP / Prodo		0.2764	-0.3923	0.3463	two-group
+lawlor2017-C23	segerstolpe2016	replication	de_genes	not_reproduced	-2.1991	-2.1991	4.0	6.0	1.0	Nordic Network / Uppsala		0.1728	-1.4195	0.7193	two-group
+lawlor2017-C23	camunassoler2020	replication	de_genes	not_reproduced	-1.5448	-1.5448	5.0	18.0	1.0	Alberta IsletCore		0.2285	-0.7809	0.5185	two-group
+lawlor2017-C23	lawlor2017	source	de_genes	direction_only	2.554	2.554	3.0	5.0	1.0	IIDP (JAX)		0.1406	1.8652	0.8665	two-group
+lawlor2017-C23	bandesh2026	replication	de_genes	not_reproduced	-0.2072	-0.2072	17.0	17.0	1.0	IIDP / Prodo		0.2843	-0.0711	0.3431	two-group
+lawlor2017-C23	fang2019	replication	de_genes	not_reproduced	-0.6491	-0.6491	3.0	6.0	1.0	fang2019		0.1738	-0.459	0.7153	two-group
+lawlor2017-C24	bandesh2026	replication	de_genes	direction_only	0.6331	0.6331	17.0	17.0	1.0	IIDP / Prodo		1.0	0.2171	0.344	two-group
+lawlor2017-C25	bandesh2026	replication	de_genes	direction_only	0.5967	0.5967	17.0	17.0	1.0	IIDP / Prodo		1.0	0.2047	0.3439	two-group
+patil2024-C01	camunassoler2020	replication	composition_clr	reproduced	-2.922	2.922	3.0	22.0	1.0	Alberta IsletCore		0.4684	1.7983	0.6659	two-group
+patil2024-C01	fasolino2022	replication	composition_clr	reproduced	-3.3152	3.3152	5.0	11.0	1.0	HPAP		0.5316	1.7881	0.6252	two-group
+patil2024-C02	camunassoler2020	replication	composition_clr	reproduced	3.1315	3.1315	3.0	22.0	1.0	Alberta IsletCore		0.4336	1.9273	0.6731	two-group
+patil2024-C02	fasolino2022	replication	composition_clr	direction_only	1.6968	1.6968	5.0	11.0	1.0	HPAP		0.5664	0.9152	0.5631	two-group
+patil2024-C03	camunassoler2020	replication	composition_clr	reproduced	0.8447	0.8447	3.0	22.0	1.0	Alberta IsletCore		0.4342	0.5199	0.6198	two-group
+patil2024-C03	fasolino2022	replication	composition_clr	reproduced	0.6594	0.6594	5.0	11.0	1.0	HPAP		0.5658	0.3557	0.543	two-group
+patil2024-C04	camunassoler2020	replication	composition_clr	reproduced	-1.2644	-1.2644	3.0	22.0	1.0	Alberta IsletCore		0.4312	-0.7782	0.6252	two-group
+patil2024-C04	fasolino2022	replication	composition_clr	reproduced	-0.7706	-0.7706	5.0	11.0	1.0	HPAP		0.5688	-0.4156	0.5443	two-group
+patil2024-C10	fasolino2022	replication	geneset_shift	reproduced	2.7765	2.7765	3.0	11.0	1.0	HPAP		1.0	1.8085	0.7356	two-group
+patil2024-C11	fasolino2022	replication	de_genes	reproduced	2.7765	2.7765	3.0	11.0	1.0	HPAP		1.0	1.8085	0.7356	two-group
+patil2024-C12	fasolino2022	replication	de_genes	reproduced	2.2047	2.2047	5.0	11.0	1.0	HPAP		1.0	1.1891	0.5789	two-group
+patil2024-C14	fasolino2022	replication	geneset_shift	not_reproduced	-1.0978	-1.0978	8.0	11.0	1.0	HPAP		1.0	-0.5101	0.472	two-group
+patil2024-C15	camunassoler2020	replication	geneset_shift	direction_only	0.834	0.834	3.0	20.0	1.0	Alberta IsletCore		0.4668	0.5164	0.6238	two-group
+patil2024-C15	fasolino2022	replication	geneset_shift	reproduced	2.341	2.341	5.0	11.0	1.0	HPAP		0.5332	1.2627	0.5837	two-group
+patil2024-C19	camunassoler2020	replication	de_genes	not_reproduced	1.5753	1.5753	3.0	20.0	1.0	Alberta IsletCore		0.4991	0.9753	0.6356	two-group
+patil2024-C19	fasolino2022	replication	de_genes	reproduced	3.5043	3.5043	5.0	11.0	1.0	HPAP		0.5009	1.8901	0.6345	two-group
+patil2024-C20	fasolino2022	replication	de_genes	direction_only	3.0145	3.0145	5.0	11.0	1.0	HPAP		1.0	1.6259	0.6112	two-group
+patil2024-C21	fasolino2022	replication	de_genes	not_reproduced	-1.2281	-1.2281	8.0	11.0	1.0	HPAP		1.0	-0.5706	0.4738	two-group
+segerstolpe2016-C01	lawlor2017	replication	de_genes	direction_only	1.976	1.976	3.0	5.0	1.0	IIDP (JAX)		0.1162	1.443	0.8145	two-group
+segerstolpe2016-C01	wang2023	replication	de_genes	direction_only	2.7284	2.7284	6.0	6.0	1.0	HPAP and others		0.1572	1.5753	0.6609	two-group
+segerstolpe2016-C01	camunassoler2020	replication	de_genes	not_reproduced	-0.7738	-0.7738	3.0	11.0	1.0	Alberta IsletCore		0.158	-0.504	0.6583	two-group
+segerstolpe2016-C01	segerstolpe2016	source	de_genes	direction_only	1.262	1.262	4.0	6.0	1.0	Nordic Network / Uppsala		0.154	0.8146	0.6707	two-group
+segerstolpe2016-C01	bandesh2026	replication	de_genes	direction_only	2.2115	2.2115	17.0	17.0	1.0	IIDP / Prodo		0.3039	0.7585	0.3551	two-group
+segerstolpe2016-C01	fang2019	replication	de_genes	direction_only	2.73	2.73	3.0	6.0	1.0	fang2019		0.1107	1.9304	0.8408	two-group
+segerstolpe2016-C02	lawlor2017	replication	de_genes	direction_only	0.867	0.867	3.0	5.0	1.0	IIDP (JAX)		0.1001	0.6332	0.7473	two-group
+segerstolpe2016-C02	wang2023	replication	de_genes	direction_only	0.6317	0.6317	6.0	6.0	1.0	HPAP and others		0.1649	0.3647	0.5821	two-group
+segerstolpe2016-C02	camunassoler2020	replication	de_genes	direction_only	2.1425	2.1425	3.0	11.0	1.0	Alberta IsletCore		0.1132	1.3955	0.7027	two-group
+segerstolpe2016-C02	segerstolpe2016	source	de_genes	direction_only	1.9108	1.9108	4.0	6.0	1.0	Nordic Network / Uppsala		0.1134	1.2334	0.7019	two-group
+segerstolpe2016-C02	bandesh2026	replication	de_genes	reproduced	3.4573	3.4573	17.0	17.0	1.0	IIDP / Prodo		0.4041	1.1858	0.3719	two-group
+segerstolpe2016-C02	fang2019	replication	de_genes	direction_only	1.1442	1.1442	3.0	6.0	1.0	fang2019		0.1042	0.8091	0.7324	two-group
+segerstolpe2016-C03	lawlor2017	replication	de_genes	not_reproduced	0.0	-0.0	3.0	5.0	1.0	IIDP (JAX)		0.1116	-0.0	0.7303	two-group
+segerstolpe2016-C03	wang2023	replication	de_genes	direction_only	1.8457	1.8457	6.0	6.0	1.0	HPAP and others		0.1542	1.0656	0.617	two-group
+segerstolpe2016-C03	camunassoler2020	replication	de_genes	direction_only	0.1451	0.1451	3.0	11.0	1.0	Alberta IsletCore		0.139	0.0945	0.6516	two-group
+segerstolpe2016-C03	segerstolpe2016	source	de_genes	reproduced	2.3446	2.3446	4.0	6.0	1.0	Nordic Network / Uppsala		0.112	1.5134	0.7288	two-group
+segerstolpe2016-C03	bandesh2026	replication	de_genes	reproduced	3.9954	3.9954	17.0	17.0	1.0	IIDP / Prodo		0.3755	1.3704	0.3811	two-group
+segerstolpe2016-C03	fang2019	replication	de_genes	direction_only	1.383	1.383	3.0	6.0	1.0	fang2019		0.1077	0.9779	0.7437	two-group
+segerstolpe2016-C04	lawlor2017	replication	de_genes	direction_only	0.1297	0.1297	3.0	5.0	1.0	IIDP (JAX)		0.1089	0.0947	0.7307	two-group
+segerstolpe2016-C04	camunassoler2020	replication	de_genes	not_reproduced	-0.231	-0.231	5.0	18.0	1.0	Alberta IsletCore		0.2242	-0.1168	0.5058	two-group
+segerstolpe2016-C04	segerstolpe2016	source	de_genes	direction_only	2.329	2.329	4.0	6.0	1.0	Nordic Network / Uppsala		0.1098	1.5033	0.7278	two-group
+segerstolpe2016-C04	bandesh2026	replication	de_genes	direction_only	2.0527	2.0527	17.0	17.0	1.0	IIDP / Prodo		0.4471	0.7041	0.3535	two-group
+segerstolpe2016-C04	fang2019	replication	de_genes	direction_only	1.0143	1.0143	3.0	6.0	1.0	fang2019		0.11	0.7172	0.727	two-group
+segerstolpe2016-C07	lawlor2017	replication	composition_clr	direction_only	-0.2719	0.2719	3.0	5.0	1.0	IIDP (JAX)		0.087	0.1986	0.732	two-group
+segerstolpe2016-C07	wang2023	replication	composition_clr	direction_only	-0.6985	0.6985	6.0	6.0	1.0	HPAP and others		0.1371	0.4033	0.5832	two-group
+segerstolpe2016-C07	camunassoler2020	replication	composition_clr	direction_only	-0.2454	0.2454	6.0	22.0	1.0	Alberta IsletCore		0.2196	0.113	0.4608	two-group
+segerstolpe2016-C07	segerstolpe2016	source	composition_clr	direction_only	-1.3676	1.3676	4.0	6.0	1.0	Nordic Network / Uppsala		0.1023	0.8828	0.675	two-group
+segerstolpe2016-C07	bandesh2026	replication	composition_clr	reproduced	-2.5833	2.5833	17.0	17.0	1.0	IIDP / Prodo		0.3609	0.8861	0.3594	two-group
+segerstolpe2016-C07	fang2019	replication	composition_clr	direction_only	-0.1196	0.1196	3.0	6.0	1.0	fang2019		0.0932	0.0846	0.7074	two-group
+segerstolpe2016-C08	fang2019	replication	state_existence	direction_only	3.3798	3.3798	9.0	0.0	1.0	fang2019		0.1129			
+segerstolpe2016-C08	lawlor2017	replication	state_existence	direction_only	2.1051	2.1051	8.0	0.0	1.0	IIDP (JAX)		0.1065			
+segerstolpe2016-C08	camunassoler2020	replication	state_existence	direction_only	4.072	4.072	33.0	0.0	1.0	Alberta IsletCore		0.2163			
+segerstolpe2016-C08	segerstolpe2016	source	state_existence	direction_only	3.1428	3.1428	10.0	0.0	1.0	Nordic Network / Uppsala		0.1191			
+segerstolpe2016-C08	bandesh2026	replication	state_existence	direction_only	3.2344	3.2344	48.0	0.0	1.0	IIDP / Prodo		0.2608			
+segerstolpe2016-C08	fasolino2022	replication	state_existence	direction_only	2.6285	2.6285	24.0	0.0	1.0	HPAP		0.1844			
+segerstolpe2016-C10	fang2019	replication	state_existence	direction_only	6.3746	6.3746	9.0	0.0	1.0	fang2019		0.0975			
+segerstolpe2016-C10	lawlor2017	replication	state_existence	direction_only	1.1595	1.1595	8.0	0.0	1.0	IIDP (JAX)		0.092			
+segerstolpe2016-C10	wang2023	replication	state_existence	direction_only	9.0248	9.0248	20.0	0.0	1.0	HPAP and others		0.1454			
+segerstolpe2016-C10	camunassoler2020	replication	state_existence	direction_only	4.3031	4.3031	31.0	0.0	1.0	Alberta IsletCore		0.181			
+segerstolpe2016-C10	segerstolpe2016	source	state_existence	direction_only	1.9075	1.9075	10.0	0.0	1.0	Nordic Network / Uppsala		0.1028			
+segerstolpe2016-C10	bandesh2026	replication	state_existence	direction_only	0.2891	0.2891	48.0	0.0	1.0	IIDP / Prodo		0.2253			
+segerstolpe2016-C10	fasolino2022	replication	state_existence	direction_only	3.4626	3.4626	23.0	0.0	1.0	HPAP		0.1559			
+segerstolpe2016-C11	fang2019	replication	state_existence	direction_only	0.7812	0.7812	9.0	0.0	1.0	fang2019		0.2023			
+segerstolpe2016-C11	bandesh2026	replication	state_existence	direction_only	1.8797	1.8797	48.0	0.0	1.0	IIDP / Prodo		0.4673			
+segerstolpe2016-C11	fasolino2022	replication	state_existence	direction_only	1.9108	1.9108	24.0	0.0	1.0	HPAP		0.3304			
+segerstolpe2016-C14	fang2019	replication	state_existence	direction_only	1.1612	1.1612	9.0	0.0	1.0	fang2019		0.2023			
+segerstolpe2016-C14	bandesh2026	replication	state_existence	direction_only	1.1521	1.1521	48.0	0.0	1.0	IIDP / Prodo		0.4673			
+segerstolpe2016-C14	fasolino2022	replication	state_existence	direction_only	3.7201	3.7201	24.0	0.0	1.0	HPAP		0.3304			
+segerstolpe2016-C18	fang2019	replication	state_existence	direction_only	2.7007	2.7007	9.0	0.0	1.0	fang2019		0.2023			
+segerstolpe2016-C18	bandesh2026	replication	state_existence	direction_only	1.8489	1.8489	48.0	0.0	1.0	IIDP / Prodo		0.4673			
+segerstolpe2016-C18	fasolino2022	replication	state_existence	direction_only	2.804	2.804	24.0	0.0	1.0	HPAP		0.3304			
+segerstolpe2016-C20	fang2019	replication	state_existence	direction_only	6.8792	6.8792	9.0	0.0	1.0	fang2019		0.2023			
+segerstolpe2016-C20	bandesh2026	replication	state_existence	reproduced	10.4321	10.4321	48.0	0.0	1.0	IIDP / Prodo		0.4673			
+segerstolpe2016-C20	fasolino2022	replication	state_existence	reproduced	8.2934	8.2934	24.0	0.0	1.0	HPAP		0.3304			
+segerstolpe2016-C21	bandesh2026	replication	state_existence	direction_only	5.172	5.172	48.0	0.0	1.0	IIDP / Prodo		0.5858			
+segerstolpe2016-C21	fasolino2022	replication	state_existence	reproduced	12.2172	12.2172	24.0	0.0	1.0	HPAP		0.4142			
+segerstolpe2016-C22	bandesh2026	replication	state_existence	direction_only	11.4328	11.4328	38.0	0.0	1.0	IIDP / Prodo		1.0			
+segerstolpe2016-C23	lawlor2017	replication	state_existence	direction_only	24.8778	24.8778	8.0	0.0	1.0	IIDP (JAX)		0.241			
+segerstolpe2016-C23	camunassoler2020	replication	state_existence	direction_only	9.7655	9.7655	33.0	0.0	1.0	Alberta IsletCore		0.4895			
+segerstolpe2016-C23	segerstolpe2016	source	state_existence	direction_only	64.8027	64.8027	10.0	0.0	1.0	Nordic Network / Uppsala		0.2695			
+segerstolpe2016-C24	lawlor2017	replication	state_existence	direction_only	3.4728	3.4728	8.0	0.0	1.0	IIDP (JAX)		0.092			
+segerstolpe2016-C24	wang2023	replication	state_existence	direction_only	13.2631	13.2631	20.0	0.0	1.0	HPAP and others		0.1454			
+segerstolpe2016-C24	camunassoler2020	replication	state_existence	reproduced	5.6454	5.6454	31.0	0.0	1.0	Alberta IsletCore		0.181			
+segerstolpe2016-C24	segerstolpe2016	source	state_existence	reproduced	2.9746	2.9746	10.0	0.0	1.0	Nordic Network / Uppsala		0.1028			
+segerstolpe2016-C24	bandesh2026	replication	state_existence	reproduced	4.8275	4.8275	48.0	0.0	1.0	IIDP / Prodo		0.2253			
+segerstolpe2016-C24	fasolino2022	replication	state_existence	direction_only	6.1555	6.1555	23.0	0.0	1.0	HPAP		0.1559			
+segerstolpe2016-C24	fang2019	replication	state_existence	reproduced	6.882	6.882	9.0	0.0	1.0	fang2019		0.0975			
+segerstolpe2016-C25	bandesh2026	replication	state_existence	reproduced	2.9055	2.9055	48.0	0.0	1.0	IIDP / Prodo		0.5858			
+segerstolpe2016-C25	fasolino2022	replication	state_existence	reproduced	2.4338	2.4338	24.0	0.0	1.0	HPAP		0.4142			
+segerstolpe2016-C26	camunassoler2020	replication	state_genes_shift	not_reproduced	-0.2992	-0.2992	23.0	0.0	1.0	Alberta IsletCore		0.338	-0.125	0.4272	correlation
+segerstolpe2016-C26	segerstolpe2016	source	state_genes_shift	not_reproduced	-0.4482	-0.4482	9.0	0.0	1.0	Nordic Network / Uppsala		0.1501	-0.3022	0.7151	correlation
+segerstolpe2016-C26	bandesh2026	replication	state_genes_shift	direction_only	2.0521	2.0521	48.0	0.0	1.0	IIDP / Prodo		0.512	0.6202	0.3054	correlation
+segerstolpe2016-C27	wang2023	replication	state_genes_shift	direction_only	0.2241	0.2241	20.0	0.0	1.0	HPAP and others		0.2093	0.1003	0.4594	correlation
+segerstolpe2016-C27	camunassoler2020	replication	state_genes_shift	direction_only	2.1734	2.1734	24.0	0.0	1.0	Alberta IsletCore		0.204	0.99	0.4653	correlation
+segerstolpe2016-C27	segerstolpe2016	source	state_genes_shift	direction_only	0.0404	0.0404	9.0	0.0	1.0	Nordic Network / Uppsala		0.0883	0.027	0.7072	correlation
+segerstolpe2016-C27	bandesh2026	replication	state_genes_shift	direction_only	1.3842	1.3842	48.0	0.0	1.0	IIDP / Prodo		0.4983	0.4078	0.2977	correlation
+segerstolpe2016-C28	camunassoler2020	replication	state_genes_shift	not_reproduced	-0.4174	-0.4174	23.0	0.0	1.0	Alberta IsletCore		0.2904	-0.1748	0.428	correlation
+segerstolpe2016-C28	segerstolpe2016	source	state_genes_shift	direction_only	0.2143	0.2143	9.0	0.0	1.0	Nordic Network / Uppsala		0.1059	0.1432	0.7089	correlation
+segerstolpe2016-C28	bandesh2026	replication	state_genes_shift	direction_only	1.2831	1.2831	48.0	0.0	1.0	IIDP / Prodo		0.6037	0.3769	0.2969	correlation
+segerstolpe2016-C29	camunassoler2020	replication	state_genes_shift	direction_only	0.7006	0.7006	23.0	0.0	1.0	Alberta IsletCore		0.2827	0.2953	0.431	correlation
+segerstolpe2016-C29	segerstolpe2016	source	state_genes_shift	direction_only	0.369	0.369	9.0	0.0	1.0	Nordic Network / Uppsala		0.1034	0.2478	0.7125	correlation
+segerstolpe2016-C29	bandesh2026	replication	state_genes_shift	not_reproduced	-0.4928	-0.4928	48.0	0.0	1.0	IIDP / Prodo		0.6139	-0.1426	0.2925	correlation
+wang2016-C07	lawlor2017	replication	de_genes	not_reproduced	0.0	-0.0	3.0	5.0	1.0	IIDP (JAX)		0.1006	-0.0	0.7303	two-group
+wang2016-C07	segerstolpe2016	replication	de_genes	direction_only	0.93	0.93	4.0	6.0	1.0	Nordic Network / Uppsala		0.1234	0.6003	0.6593	two-group
+wang2016-C07	wang2023	replication	de_genes	direction_only	1.5061	1.5061	6.0	6.0	1.0	HPAP and others		0.147	0.8696	0.604	two-group
+wang2016-C07	camunassoler2020	replication	de_genes	not_reproduced	-0.2934	-0.2934	3.0	11.0	1.0	Alberta IsletCore		0.126	-0.1911	0.6523	two-group
+wang2016-C07	bandesh2026	replication	de_genes	reproduced	2.9966	2.9966	17.0	17.0	1.0	IIDP / Prodo		0.4027	1.0278	0.3649	two-group
+wang2016-C07	fang2019	replication	de_genes	direction_only	1.1219	1.1219	3.0	6.0	1.0	fang2019		0.1003	0.7933	0.7314	two-group
+wang2016-C08	lawlor2017	replication	state_existence	direction_only	0.8036	0.8036	8.0	0.0	1.0	IIDP (JAX)		0.092			
+wang2016-C08	segerstolpe2016	replication	state_existence	direction_only	4.2627	4.2627	10.0	0.0	1.0	Nordic Network / Uppsala		0.1028			
+wang2016-C08	wang2023	replication	state_existence	direction_only	9.4857	9.4857	20.0	0.0	1.0	HPAP and others		0.1454			
+wang2016-C08	camunassoler2020	replication	state_existence	direction_only	8.6779	8.6779	31.0	0.0	1.0	Alberta IsletCore		0.181			
+wang2016-C08	bandesh2026	replication	state_existence	direction_only	5.0264	5.0264	48.0	0.0	1.0	IIDP / Prodo		0.2253			
+wang2016-C08	fasolino2022	replication	state_existence	reproduced	3.9666	3.9666	23.0	0.0	1.0	HPAP		0.1559			
+wang2016-C08	fang2019	replication	state_existence	direction_only	1.5619	1.5619	9.0	0.0	1.0	fang2019		0.0975			
+wang2023-C01	lawlor2017	replication	composition_clr	direction_only	-0.2719	0.2719	3.0	5.0	1.0	IIDP (JAX)		0.087	0.1986	0.732	two-group
+wang2023-C01	segerstolpe2016	replication	composition_clr	direction_only	-1.3676	1.3676	4.0	6.0	1.0	Nordic Network / Uppsala		0.1023	0.8828	0.675	two-group
+wang2023-C01	camunassoler2020	replication	composition_clr	direction_only	-0.2454	0.2454	6.0	22.0	1.0	Alberta IsletCore		0.2196	0.113	0.4608	two-group
+wang2023-C01	wang2023	source	composition_clr	direction_only	-0.6985	0.6985	6.0	6.0	1.0	HPAP and others		0.1371	0.4033	0.5832	two-group
+wang2023-C01	bandesh2026	replication	composition_clr	reproduced	-2.5833	2.5833	17.0	17.0	1.0	IIDP / Prodo		0.3609	0.8861	0.3594	two-group
+wang2023-C01	fang2019	replication	composition_clr	direction_only	-0.1196	0.1196	3.0	6.0	1.0	fang2019		0.0932	0.0846	0.7074	two-group
+wang2023-C02	lawlor2017	replication	composition_clr	not_reproduced	0.0	-0.0	3.0	5.0	1.0	IIDP (JAX)		0.0968	-0.0	0.7303	two-group
+wang2023-C02	segerstolpe2016	replication	composition_clr	direction_only	0.5108	0.5108	4.0	6.0	1.0	Nordic Network / Uppsala		0.1224	0.3297	0.6497	two-group
+wang2023-C02	camunassoler2020	replication	composition_clr	direction_only	0.3546	0.3546	6.0	22.0	1.0	Alberta IsletCore		0.243	0.1633	0.4611	two-group
+wang2023-C02	bandesh2026	replication	composition_clr	direction_only	0.62	0.62	17.0	17.0	1.0	IIDP / Prodo		0.4366	0.2127	0.344	two-group
+wang2023-C02	fang2019	replication	composition_clr	direction_only	0.6013	0.6013	3.0	6.0	1.0	fang2019		0.1013	0.4252	0.7142	two-group
+wang2023-C03	lawlor2017	replication	composition_clr	reproduced	-0.5659	-0.5659	3.0	5.0	1.0	IIDP (JAX)		0.096	-0.4133	0.7376	two-group
+wang2023-C03	segerstolpe2016	replication	composition_clr	reproduced	-0.1076	-0.1076	4.0	6.0	1.0	Nordic Network / Uppsala		0.1252	-0.0695	0.6457	two-group
+wang2023-C03	camunassoler2020	replication	composition_clr	reproduced	-0.464	-0.464	6.0	22.0	1.0	Alberta IsletCore		0.2452	-0.2137	0.4615	two-group
+wang2023-C03	bandesh2026	replication	composition_clr	reproduced	-1.5155	-1.5155	17.0	17.0	1.0	IIDP / Prodo		0.4292	-0.5198	0.3487	two-group
+wang2023-C03	fang2019	replication	composition_clr	reproduced	0.0	0.0	3.0	6.0	1.0	fang2019		0.1044	0.0	0.7071	two-group
+wang2023-C17	lawlor2017	replication	state_existence	not_reproduced	-0.7019	-0.7019	8.0	0.0	1.0	IIDP (JAX)		0.092			
+wang2023-C17	segerstolpe2016	replication	state_existence	not_reproduced	-1.3705	-1.3705	10.0	0.0	1.0	Nordic Network / Uppsala		0.1028			
+wang2023-C17	camunassoler2020	replication	state_existence	direction_only	0.7473	0.7473	31.0	0.0	1.0	Alberta IsletCore		0.181			
+wang2023-C17	wang2023	source	state_existence	not_reproduced	-4.2039	-4.2039	20.0	0.0	1.0	HPAP and others		0.1454			
+wang2023-C17	bandesh2026	replication	state_existence	not_reproduced	-2.8731	-2.8731	48.0	0.0	1.0	IIDP / Prodo		0.2253			
+wang2023-C17	fasolino2022	replication	state_existence	not_reproduced	-4.1871	-4.1871	23.0	0.0	1.0	HPAP		0.1559			
+wang2023-C17	fang2019	replication	state_existence	not_reproduced	-2.5892	-2.5892	9.0	0.0	1.0	fang2019		0.0975			
+wang2023-C19	lawlor2017	replication	state_existence	direction_only	0.3107	0.3107	8.0	0.0	1.0	IIDP (JAX)		0.092			
+wang2023-C19	segerstolpe2016	replication	state_existence	not_reproduced	-0.6966	-0.6966	10.0	0.0	1.0	Nordic Network / Uppsala		0.1028			
+wang2023-C19	camunassoler2020	replication	state_existence	direction_only	0.292	0.292	31.0	0.0	1.0	Alberta IsletCore		0.181			
+wang2023-C19	wang2023	source	state_existence	direction_only	3.8847	3.8847	20.0	0.0	1.0	HPAP and others		0.1454			
+wang2023-C19	bandesh2026	replication	state_existence	direction_only	3.414	3.414	48.0	0.0	1.0	IIDP / Prodo		0.2253			
+wang2023-C19	fasolino2022	replication	state_existence	direction_only	1.9322	1.9322	23.0	0.0	1.0	HPAP		0.1559			
+wang2023-C19	fang2019	replication	state_existence	not_reproduced	-0.8685	-0.8685	9.0	0.0	1.0	fang2019		0.0975			
+wang2023-C24	lawlor2017	replication	state_existence	not_reproduced	-0.3704	-0.3704	8.0	0.0	1.0	IIDP (JAX)		0.092			
+wang2023-C24	segerstolpe2016	replication	state_existence	not_reproduced	-0.2322	-0.2322	10.0	0.0	1.0	Nordic Network / Uppsala		0.1028			
+wang2023-C24	camunassoler2020	replication	state_existence	direction_only	0.1651	0.1651	31.0	0.0	1.0	Alberta IsletCore		0.181			
+wang2023-C24	wang2023	source	state_existence	direction_only	3.2767	3.2767	20.0	0.0	1.0	HPAP and others		0.1454			
+wang2023-C24	bandesh2026	replication	state_existence	direction_only	2.1131	2.1131	48.0	0.0	1.0	IIDP / Prodo		0.2253			
+wang2023-C24	fasolino2022	replication	state_existence	direction_only	0.0849	0.0849	23.0	0.0	1.0	HPAP		0.1559			
+wang2023-C24	fang2019	replication	state_existence	not_reproduced	-0.6379	-0.6379	9.0	0.0	1.0	fang2019		0.0975			
+wang2023-C25	lawlor2017	replication	state_existence	direction_only	2.559	2.559	8.0	0.0	1.0	IIDP (JAX)		0.092			
+wang2023-C25	segerstolpe2016	replication	state_existence	direction_only	2.7569	2.7569	10.0	0.0	1.0	Nordic Network / Uppsala		0.1028			
+wang2023-C25	camunassoler2020	replication	state_existence	direction_only	6.9316	6.9316	31.0	0.0	1.0	Alberta IsletCore		0.181			
+wang2023-C25	wang2023	source	state_existence	direction_only	11.0523	11.0523	20.0	0.0	1.0	HPAP and others		0.1454			
+wang2023-C25	bandesh2026	replication	state_existence	direction_only	2.0163	2.0163	48.0	0.0	1.0	IIDP / Prodo		0.2253			
+wang2023-C25	fasolino2022	replication	state_existence	direction_only	1.9342	1.9342	23.0	0.0	1.0	HPAP		0.1559			
+wang2023-C25	fang2019	replication	state_existence	direction_only	0.2998	0.2998	9.0	0.0	1.0	fang2019		0.0975			
+wang2023-C29	lawlor2017	replication	de_genes	not_reproduced	0.0	0.0	3.0	5.0	1.0	IIDP (JAX)		0.0947	0.0	0.7303	two-group
+wang2023-C29	segerstolpe2016	replication	de_genes	not_reproduced	1.5792	1.5792	4.0	6.0	1.0	Nordic Network / Uppsala		0.1078	1.0194	0.6846	two-group
+wang2023-C29	camunassoler2020	replication	de_genes	not_reproduced	-0.9	-0.9	3.0	11.0	1.0	Alberta IsletCore		0.1157	-0.5862	0.6607	two-group
+wang2023-C29	wang2023	source	de_genes	not_reproduced	0.0788	0.0788	6.0	6.0	1.0	HPAP and others		0.1515	0.0455	0.5774	two-group
+wang2023-C29	bandesh2026	replication	de_genes	not_reproduced	0.2067	0.2067	17.0	17.0	1.0	IIDP / Prodo		0.4292	0.0709	0.3431	two-group
+wang2023-C29	fang2019	replication	de_genes	not_reproduced	0.1196	0.1196	3.0	6.0	1.0	fang2019		0.101	0.0846	0.7074	two-group
+wang2023-C30	lawlor2017	replication	de_genes	direction_only	1.4652	1.4652	3.0	5.0	1.0	IIDP (JAX)		0.133	1.0701	0.7778	two-group
+wang2023-C30	segerstolpe2016	replication	de_genes	direction_only	0.7124	0.7124	4.0	6.0	1.0	Nordic Network / Uppsala		0.1606	0.4599	0.6536	two-group
+wang2023-C30	camunassoler2020	replication	de_genes	not_reproduced	-0.2934	-0.2934	3.0	11.0	1.0	Alberta IsletCore		0.1609	-0.1911	0.6523	two-group
+wang2023-C30	wang2023	source	de_genes	reproduced	3.0667	3.0667	6.0	6.0	1.0	HPAP and others		0.154	1.7705	0.6811	two-group
+wang2023-C30	bandesh2026	replication	de_genes	not_reproduced	-0.5855	-0.5855	17.0	17.0	1.0	IIDP / Prodo		0.2515	-0.2008	0.3439	two-group
+wang2023-C30	fang2019	replication	de_genes	not_reproduced	-1.383	-1.383	3.0	6.0	1.0	fang2019		0.14	-0.9779	0.7437	two-group
+wang2023-C31	lawlor2017	replication	de_genes	not_reproduced	0.0	-0.0	3.0	5.0	1.0	IIDP (JAX)		0.1172	-0.0	0.7303	two-group
+wang2023-C31	segerstolpe2016	replication	de_genes	direction_only	0.7124	0.7124	4.0	6.0	1.0	Nordic Network / Uppsala		0.1431	0.4599	0.6536	two-group
+wang2023-C31	camunassoler2020	replication	de_genes	direction_only	1.3711	1.3711	3.0	11.0	1.0	Alberta IsletCore		0.1359	0.8931	0.6729	two-group
+wang2023-C31	wang2023	source	de_genes	reproduced	2.8531	2.8531	6.0	6.0	1.0	HPAP and others		0.1376	1.6473	0.6681	two-group
+wang2023-C31	bandesh2026	replication	de_genes	reproduced	4.1677	4.1677	17.0	17.0	1.0	IIDP / Prodo		0.343	1.4295	0.3843	two-group
+wang2023-C31	fang2019	replication	de_genes	direction_only	0.4364	0.4364	3.0	6.0	1.0	fang2019		0.1231	0.3086	0.7108	two-group
+wang2023-C32	lawlor2017	replication	de_genes	direction_only	0.5659	0.5659	3.0	5.0	1.0	IIDP (JAX)		0.1366	0.4133	0.7376	two-group
+wang2023-C32	segerstolpe2016	replication	de_genes	direction_only	1.3676	1.3676	4.0	6.0	1.0	Nordic Network / Uppsala		0.1526	0.8828	0.675	two-group
+wang2023-C32	camunassoler2020	replication	de_genes	direction_only	0.4408	0.4408	3.0	11.0	1.0	Alberta IsletCore		0.1585	0.2871	0.6536	two-group
+wang2023-C32	wang2023	source	de_genes	reproduced	3.0667	3.0667	6.0	6.0	1.0	HPAP and others		0.1509	1.7705	0.6811	two-group
+wang2023-C32	bandesh2026	replication	de_genes	reproduced	3.031	3.031	17.0	17.0	1.0	IIDP / Prodo		0.2663	1.0396	0.3654	two-group
+wang2023-C32	fang2019	replication	de_genes	not_reproduced	-1.383	-1.383	3.0	6.0	1.0	fang2019		0.1351	-0.9779	0.7437	two-group
+zakharov2020-C30	hfd2026	replication	state_existence	reproduced	9.9142	9.9142	21.0	0.0	1.0	hfd2026		1.0			
+zakharov2020-C31	hfd2026	replication	state_existence	direction_only	11.0103	11.0103	21.0	0.0	1.0	hfd2026		1.0			
+zakharov2020-C36	hfd2026	replication	state_existence	direction_only	18.4599	18.4599	21.0	0.0	1.0	hfd2026		1.0			

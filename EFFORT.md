@@ -20,8 +20,25 @@
 - Cell classes: Beta, Alpha, Delta, PP, Epsilon, Acinar, Ductal, Stellate, Endothelial, Pericytes, Schwann and immune
   classes; polyhormonal and proliferating labels are not mapped (mixed); hormone transcripts are ambient in islet
   droplets, so marker-called endocrine clusters need a non-hormone marker detected (config/harmonise.toml).
+- Camunas-Soler 2020 donors labelled "elevated HbA1c" (no diagnosis) and "T2Dreversed" are `other`, kept out of every
+  contrast; only its labelled prediabetic donors enter prediabetes contrasts.
+- Wang 2023 (multiome): only the authors' beta-cell nuclei carry a label (beta_1/beta_2); the other ~99,000 nuclei are
+  Unknown and drop out, so this dataset tests beta-cell claims only. Marker agreement on its beta nuclei is low (0.28):
+  the islet marker set was chosen for whole cells, and the nuclear transcripts differ. To review: marker-clustered
+  classes for the unlabelled nuclei.
+- melton2025 (HPAP-based T1D atlas) is left out until its donor-to-disease table (Table S1) is obtained by hand; T1D
+  evidence is therefore Fasolino 2022 (5 T1D, 8 AAb+, 11 controls) and 3 cryopreserved T1D donors of Camunas-Soler.
+- PMC refused scripted supplement downloads (segerstolpe2016 hung at 0 bytes); not worked around. Springer-hosted
+  supplements (Bandesh 2026, Hrovatin 2023) were downloaded from the publisher.
+- hrovatin2023-C56 pools T1D and T2D models: not_available (claims/contrast_overrides.tsv).
+- Signatures: Bandesh 2026 Dataset EV7 beta cells, FDR<0.05 and FC>=1.5 (316 up, 195 down, as the paper reports);
+  other papers' gene claims use the genes named in the claims for now.
 
 ## Steps
 | Date | Step | Wall time | Code | What changed |
 |---|---|---|---|---|
 | 2026-12-16 | 1 Scope: `oktopy new` (0.7.0) in a venv on the spatial_agent env (the lung field's rapids env is gone), R from mast_rev | 30 min (two host restarts) | 0 | config/schema.toml, contrasts.toml, harmonise.toml, project.toml; src/dbclaims/build/_common.py, _geo.py (from lung) |
+| 2026-12-16 | 2-3 Papers, datasets, claims: 12 papers, 364 claims (agents, two papers each), 12 datasets downloaded | ~3 h (host restarts killed agents twice) | 0 | inventory/, claims/*.yaml, contexts.toml rules (0 claims without a contrast) |
+| 2026-12-16 | 5 Loaders and harmonisation (batch jobs) | ~3 h | ~900 lines (12 loaders) | src/dbclaims/build/; 12 harmonised datasets |
+| 2026-12-16 | 6 Signatures: Bandesh 2026 EV7 | 15 min | 45 lines | claims/signatures/bandesh2026.tsv (511 genes) |
+| 2026-12-16 | 7 Pipeline: pseudobulk to atlas (`scripts/run_pipeline.sh`, jobs dsc_pipe1, dsc_pipe2) | 2 h 25 min, then 47 min from contexts-data | 0 | The store step failed: camunassoler2020, wang2023, lawlor2017 and segerstolpe2016 wrote modality/region/cell_type as YAML lists; flattened to the house form "A; B" (contexts changed in spacing only) and re-run from contexts-data. 364 claims, 12 datasets, 4082 claim x dataset tests, reports/atlas.html. No claims/vocab/ yet (as in AD and lung): every claim logs "not in vocabulary" and the store has no ontology ids |

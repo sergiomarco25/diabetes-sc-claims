@@ -1,74 +1,74 @@
 claim_id	paper	dataset	regions	cell_classes	cell_state	contrast	direction	claim_type	test_template	status	comparison_text	null_claim
-bandesh2026-C01	bandesh2026	bandesh2026		Beta		T2D_vs_control	down	composition	composition_donor	no dataset	T2D vs non-diabetic	False
-bandesh2026-C02	bandesh2026	bandesh2026		Beta		T2D_vs_preT2D	down	composition	composition_donor	no dataset	T2D vs prediabetic	False
-bandesh2026-C03	bandesh2026	bandesh2026		Alpha		T2D_vs_control	up	composition	composition_donor	no dataset	T2D vs non-diabetic	False
-bandesh2026-C04	bandesh2026	bandesh2026		Alpha		T2D_vs_preT2D	up	composition	composition_donor	no dataset	T2D vs prediabetic	False
-bandesh2026-C05	bandesh2026	bandesh2026		Delta		T2D_vs_control	NA	composition	composition_donor	no dataset	T2D vs non-diabetic	True
-bandesh2026-C06	bandesh2026	bandesh2026		PP		T2D_vs_control	NA	composition	composition_donor	no dataset	T2D vs non-diabetic	True
-bandesh2026-C07	bandesh2026	bandesh2026		Beta		hba1c	associated_neg	clinical_association	pathology_correlation	no dataset	along HbA1c (continuous; beta proportion decreases as HbA1c rises)	False
-bandesh2026-C08	bandesh2026	bandesh2026		Alpha		hba1c	associated_pos	clinical_association	pathology_correlation	no dataset	along HbA1c (continuous; alpha proportion increases as HbA1c rises)	False
-bandesh2026-C09	bandesh2026	bandesh2026		Beta	beta cluster 1 (insulin secretion)	T2D_vs_control	down	composition	composition_donor	no dataset	T2D vs non-diabetic	False
-bandesh2026-C10	bandesh2026	bandesh2026		Beta	beta cluster 7 (cellular senescence)	T2D_vs_control	up	composition	composition_donor	no dataset	T2D vs non-diabetic	False
-bandesh2026-C11	bandesh2026	bandesh2026		Beta	beta cluster 7 (cellular senescence)	T2D_vs_preT2D	up	composition	composition_donor	no dataset	T2D vs prediabetic	False
-bandesh2026-C12	bandesh2026	bandesh2026		Beta	beta clusters 2-6 and 8	T2D_vs_control	NA	composition	composition_donor	no dataset	T2D vs non-diabetic	True
-bandesh2026-C13	bandesh2026	bandesh2026		Alpha	alpha subclusters (7 putative)	T2D_vs_control	NA	composition	composition_donor	no dataset	T2D vs non-diabetic	True
-bandesh2026-C14	bandesh2026	bandesh2026		Delta	delta subclusters	T2D_vs_control	NA	composition	composition_donor	no dataset	T2D vs non-diabetic	True
-bandesh2026-C15	bandesh2026	bandesh2026		Beta	beta cluster 7 (cellular senescence)	within	exists	state_existence	state_signature	no dataset	within cells / between clusters	False
-bandesh2026-C16	bandesh2026	bandesh2026		Beta	beta cluster 1 (insulin secretion)	within	exists	state_existence	state_signature	no dataset	within cells / between clusters	False
-bandesh2026-C17	bandesh2026	bandesh2026		Beta	beta cluster 6 (ER stress)	within	exists	state_existence	state_signature	no dataset	within cells / between clusters	False
-bandesh2026-C18	bandesh2026	bandesh2026		Beta	beta cluster 2 (hypoxia)	within	exists	state_existence	state_signature	no dataset	within cells / between clusters	False
-bandesh2026-C19	bandesh2026	bandesh2026		Beta	beta cluster 5 (CD63-high)	within	exists	state_existence	state_signature	no dataset	within cells / between clusters	False
-bandesh2026-C20	bandesh2026	bandesh2026		Beta		T2D_vs_control	NA	de_gene	not_testable	no dataset	T2D vs non-diabetic	False
-bandesh2026-C21	bandesh2026	bandesh2026		Beta		T2D_vs_control	up	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C22	bandesh2026	bandesh2026		Beta		T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C23	bandesh2026	bandesh2026		Beta		T2D_vs_control	NA	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C24	bandesh2026	bandesh2026		Beta		T2D_vs_control	up	de_pathway	geneset_shift	no dataset	T2D vs non-diabetic	False
-bandesh2026-C25	bandesh2026	bandesh2026		Beta		T2D_vs_control	down	de_pathway	geneset_shift	no dataset	T2D vs non-diabetic	False
-bandesh2026-C26	bandesh2026	bandesh2026		Beta		T2D_vs_control	up	de_pathway	geneset_shift	no dataset	T2D vs non-diabetic	False
-bandesh2026-C27	bandesh2026	bandesh2026		Beta		T2D_vs_control	down	de_pathway	geneset_shift	no dataset	T2D vs non-diabetic	False
-bandesh2026-C28	bandesh2026	bandesh2026		Beta		T2D_vs_control	up	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C29	bandesh2026	bandesh2026		Beta		T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C30	bandesh2026	bandesh2026		Beta		T2D_vs_control	up	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C31	bandesh2026	bandesh2026		Beta		T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C32	bandesh2026	bandesh2026		Beta		T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C33	bandesh2026	bandesh2026		Beta		T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C34	bandesh2026	bandesh2026		Beta		T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C35	bandesh2026	bandesh2026		Beta		T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C36	bandesh2026	bandesh2026		Beta		T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C37	bandesh2026	bandesh2026		Beta		T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C38	bandesh2026	bandesh2026		Beta	WGCNA black module	T2D_vs_control	up	de_pathway	geneset_shift	no dataset	T2D vs non-diabetic	False
-bandesh2026-C39	bandesh2026	bandesh2026		Beta	WGCNA gray60 module	T2D_vs_control	down	de_pathway	geneset_shift	no dataset	T2D vs non-diabetic	False
-bandesh2026-C40	bandesh2026	bandesh2026		Beta		preT2D_vs_control	NA	de_gene	de_pseudobulk	no dataset	prediabetic vs non-diabetic	False
-bandesh2026-C41	bandesh2026	bandesh2026		Alpha		T2D_vs_control	NA	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C42	bandesh2026	bandesh2026		Delta		T2D_vs_control	NA	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C43	bandesh2026	bandesh2026		PP		T2D_vs_control	NA	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-bandesh2026-C44	bandesh2026	bandesh2026		Beta		hba1c	associated_pos	clinical_association	pathology_correlation	no dataset	along beta-cell proportion (GRAMD2B up as beta share rises)	False
-bandesh2026-C45	bandesh2026	bandesh2026		Beta		T2D_vs_control	NA	genetic_enrichment	not_testable	no dataset	T2D vs non-diabetic	False
-bandesh2026-C46	bandesh2026	bandesh2026		Beta		not_available	up	other	not_testable	no dataset	shRNA knockdown vs non-targeting control	False
-bandesh2026-C47	bandesh2026	bandesh2026		Beta		not_available	NA	other	not_testable	no dataset	Gramd2b KO vs wild-type mice	False
-camunassoler2020-C01	camunassoler2020	camunassoler2020		Beta		within	NA	other	not_testable	no dataset	within cells / between clusters	False
-camunassoler2020-C02	camunassoler2020	camunassoler2020		Beta		within	down	other	not_testable	no dataset	within cells / between clusters	False
-camunassoler2020-C03	camunassoler2020	camunassoler2020		Beta		within	NA	other	not_testable	no dataset	within cells / between clusters	False
-camunassoler2020-C04	camunassoler2020	camunassoler2020		Beta	RBP4+ beta	within	down	other	not_testable	no dataset	within cells / between clusters	False
-camunassoler2020-C05	camunassoler2020	camunassoler2020		Beta	RBP4+ beta	within	down	state_existence	state_signature	no dataset	within cells / between clusters	False
-camunassoler2020-C06	camunassoler2020	camunassoler2020		ALL		T2D_vs_control	down	other	not_testable	no dataset	T2D vs non-diabetic	False
-camunassoler2020-C07	camunassoler2020	camunassoler2020		Beta		T2D_vs_control	down	other	not_testable	no dataset	T2D vs non-diabetic	False
-camunassoler2020-C08	camunassoler2020	camunassoler2020		Beta		T2D_vs_control	up	de_pathway	geneset_shift	no dataset	T2D vs non-diabetic	False
-camunassoler2020-C09	camunassoler2020	camunassoler2020		Beta		T2D_vs_control	down	de_pathway	geneset_shift	no dataset	T2D vs non-diabetic	False
-camunassoler2020-C10	camunassoler2020	camunassoler2020		Beta		not_available	NA	de_pathway	geneset_shift	no dataset	obese vs lean	False
-camunassoler2020-C11	camunassoler2020	camunassoler2020		Beta		T2D_vs_control	up	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-camunassoler2020-C12	camunassoler2020	camunassoler2020		Beta		T2D_vs_control	up	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-camunassoler2020-C13	camunassoler2020	camunassoler2020		Beta		not_available	NA	other	not_testable	no dataset	within T2D donors	False
-camunassoler2020-C14	camunassoler2020	camunassoler2020		Beta		not_available	NA	other	not_testable	no dataset	within T2D donors	False
-camunassoler2020-C15	camunassoler2020	camunassoler2020		Beta		T2D_vs_control	up	other	not_testable	no dataset	T2D vs non-diabetic	False
-camunassoler2020-C16	camunassoler2020	camunassoler2020		Alpha	alpha subset (maturation / ER-stress signature)	within	exists	state_existence	state_signature	no dataset	within cells / between clusters	False
-camunassoler2020-C17	camunassoler2020	camunassoler2020		PP		T1D_vs_control	up	composition	composition_donor	no dataset	T1D vs non-diabetic	False
-camunassoler2020-C18	camunassoler2020	camunassoler2020		Ductal		T1D_vs_control	up	composition	composition_donor	no dataset	T1D vs non-diabetic	False
-camunassoler2020-C19	camunassoler2020	camunassoler2020		Beta		T1D_vs_control	NA	de_gene	de_pseudobulk	no dataset	T1D vs non-diabetic	False
-camunassoler2020-C20	camunassoler2020	camunassoler2020		Beta		T1D_vs_control	down	de_gene	de_pseudobulk	no dataset	T1D vs non-diabetic	False
-camunassoler2020-C21	camunassoler2020	camunassoler2020		Beta		T1D_vs_control	up	de_gene	de_pseudobulk	no dataset	T1D vs non-diabetic	False
-camunassoler2020-C22	camunassoler2020	camunassoler2020		Alpha		T1D_vs_control	NA	de_gene	de_pseudobulk	no dataset	T1D vs non-diabetic	False
-camunassoler2020-C23	camunassoler2020	camunassoler2020		Alpha		T1D_vs_control	up	de_gene	de_pseudobulk	no dataset	T1D vs non-diabetic	False
+bandesh2026-C01	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	down	composition	composition_donor	ok	T2D vs non-diabetic	False
+bandesh2026-C02	bandesh2026	bandesh2026	islet	Beta		T2D_vs_preT2D	down	composition	composition_donor	ok	T2D vs prediabetic	False
+bandesh2026-C03	bandesh2026	bandesh2026	islet	Alpha		T2D_vs_control	up	composition	composition_donor	ok	T2D vs non-diabetic	False
+bandesh2026-C04	bandesh2026	bandesh2026	islet	Alpha		T2D_vs_preT2D	up	composition	composition_donor	ok	T2D vs prediabetic	False
+bandesh2026-C05	bandesh2026	bandesh2026	islet	Delta		T2D_vs_control	NA	composition	composition_donor	ok	T2D vs non-diabetic	True
+bandesh2026-C06	bandesh2026	bandesh2026	islet	PP		T2D_vs_control	NA	composition	composition_donor	ok	T2D vs non-diabetic	True
+bandesh2026-C07	bandesh2026	bandesh2026	islet	Beta		hba1c	associated_neg	clinical_association	pathology_correlation	ok	along HbA1c (continuous; beta proportion decreases as HbA1c rises)	False
+bandesh2026-C08	bandesh2026	bandesh2026	islet	Alpha		hba1c	associated_pos	clinical_association	pathology_correlation	ok	along HbA1c (continuous; alpha proportion increases as HbA1c rises)	False
+bandesh2026-C09	bandesh2026	bandesh2026	islet	Beta	beta cluster 1 (insulin secretion)	T2D_vs_control	down	composition	composition_donor	ok	T2D vs non-diabetic	False
+bandesh2026-C10	bandesh2026	bandesh2026	islet	Beta	beta cluster 7 (cellular senescence)	T2D_vs_control	up	composition	composition_donor	ok	T2D vs non-diabetic	False
+bandesh2026-C11	bandesh2026	bandesh2026	islet	Beta	beta cluster 7 (cellular senescence)	T2D_vs_preT2D	up	composition	composition_donor	ok	T2D vs prediabetic	False
+bandesh2026-C12	bandesh2026	bandesh2026	islet	Beta	beta clusters 2-6 and 8	T2D_vs_control	NA	composition	composition_donor	ok	T2D vs non-diabetic	True
+bandesh2026-C13	bandesh2026	bandesh2026	islet	Alpha	alpha subclusters (7 putative)	T2D_vs_control	NA	composition	composition_donor	ok	T2D vs non-diabetic	True
+bandesh2026-C14	bandesh2026	bandesh2026	islet	Delta	delta subclusters	T2D_vs_control	NA	composition	composition_donor	ok	T2D vs non-diabetic	True
+bandesh2026-C15	bandesh2026	bandesh2026	islet	Beta	beta cluster 7 (cellular senescence)	within	exists	state_existence	state_signature	ok	within cells / between clusters	False
+bandesh2026-C16	bandesh2026	bandesh2026	islet	Beta	beta cluster 1 (insulin secretion)	within	exists	state_existence	state_signature	ok	within cells / between clusters	False
+bandesh2026-C17	bandesh2026	bandesh2026	islet	Beta	beta cluster 6 (ER stress)	within	exists	state_existence	state_signature	ok	within cells / between clusters	False
+bandesh2026-C18	bandesh2026	bandesh2026	islet	Beta	beta cluster 2 (hypoxia)	within	exists	state_existence	state_signature	ok	within cells / between clusters	False
+bandesh2026-C19	bandesh2026	bandesh2026	islet	Beta	beta cluster 5 (CD63-high)	within	exists	state_existence	state_signature	ok	within cells / between clusters	False
+bandesh2026-C20	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	NA	de_gene	not_testable	not_testable	T2D vs non-diabetic	False
+bandesh2026-C21	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	up	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C22	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C23	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	NA	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C24	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	up	de_pathway	geneset_shift	ok	T2D vs non-diabetic	False
+bandesh2026-C25	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	down	de_pathway	geneset_shift	ok	T2D vs non-diabetic	False
+bandesh2026-C26	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	up	de_pathway	geneset_shift	ok	T2D vs non-diabetic	False
+bandesh2026-C27	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	down	de_pathway	geneset_shift	ok	T2D vs non-diabetic	False
+bandesh2026-C28	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	up	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C29	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C30	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	up	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C31	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C32	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C33	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C34	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C35	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C36	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C37	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C38	bandesh2026	bandesh2026	islet	Beta	WGCNA black module	T2D_vs_control	up	de_pathway	geneset_shift	ok	T2D vs non-diabetic	False
+bandesh2026-C39	bandesh2026	bandesh2026	islet	Beta	WGCNA gray60 module	T2D_vs_control	down	de_pathway	geneset_shift	ok	T2D vs non-diabetic	False
+bandesh2026-C40	bandesh2026	bandesh2026	islet	Beta		preT2D_vs_control	NA	de_gene	de_pseudobulk	ok	prediabetic vs non-diabetic	False
+bandesh2026-C41	bandesh2026	bandesh2026	islet	Alpha		T2D_vs_control	NA	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C42	bandesh2026	bandesh2026	islet	Delta		T2D_vs_control	NA	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C43	bandesh2026	bandesh2026	islet	PP		T2D_vs_control	NA	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+bandesh2026-C44	bandesh2026	bandesh2026	islet	Beta		hba1c	associated_pos	clinical_association	pathology_correlation	ok	along beta-cell proportion (GRAMD2B up as beta share rises)	False
+bandesh2026-C45	bandesh2026	bandesh2026	islet	Beta		T2D_vs_control	NA	genetic_enrichment	not_testable	not_testable	T2D vs non-diabetic	False
+bandesh2026-C46	bandesh2026	bandesh2026	islet	Beta		not_available	up	other	not_testable	not_testable	shRNA knockdown vs non-targeting control	False
+bandesh2026-C47	bandesh2026	bandesh2026	islet	Beta		not_available	NA	other	not_testable	not_testable	Gramd2b KO vs wild-type mice	False
+camunassoler2020-C01	camunassoler2020	camunassoler2020	islet	Beta		within	NA	other	not_testable	not_testable	within cells / between clusters	False
+camunassoler2020-C02	camunassoler2020	camunassoler2020	islet	Beta		within	down	other	not_testable	not_testable	within cells / between clusters	False
+camunassoler2020-C03	camunassoler2020	camunassoler2020	islet	Beta		within	NA	other	not_testable	not_testable	within cells / between clusters	False
+camunassoler2020-C04	camunassoler2020	camunassoler2020	islet	Beta	RBP4+ beta	within	down	other	not_testable	not_testable	within cells / between clusters	False
+camunassoler2020-C05	camunassoler2020	camunassoler2020	islet	Beta	RBP4+ beta	within	down	state_existence	state_signature	ok	within cells / between clusters	False
+camunassoler2020-C06	camunassoler2020	camunassoler2020	islet	ALL		T2D_vs_control	down	other	not_testable	not_testable	T2D vs non-diabetic	False
+camunassoler2020-C07	camunassoler2020	camunassoler2020	islet	Beta		T2D_vs_control	down	other	not_testable	not_testable	T2D vs non-diabetic	False
+camunassoler2020-C08	camunassoler2020	camunassoler2020	islet	Beta		T2D_vs_control	up	de_pathway	geneset_shift	ok	T2D vs non-diabetic	False
+camunassoler2020-C09	camunassoler2020	camunassoler2020	islet	Beta		T2D_vs_control	down	de_pathway	geneset_shift	ok	T2D vs non-diabetic	False
+camunassoler2020-C10	camunassoler2020	camunassoler2020	islet	Beta		not_available	NA	de_pathway	geneset_shift	not_available	obese vs lean	False
+camunassoler2020-C11	camunassoler2020	camunassoler2020	islet	Beta		T2D_vs_control	up	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+camunassoler2020-C12	camunassoler2020	camunassoler2020	islet	Beta		T2D_vs_control	up	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+camunassoler2020-C13	camunassoler2020	camunassoler2020	islet	Beta		not_available	NA	other	not_testable	not_testable	within T2D donors	False
+camunassoler2020-C14	camunassoler2020	camunassoler2020	islet	Beta		not_available	NA	other	not_testable	not_testable	within T2D donors	False
+camunassoler2020-C15	camunassoler2020	camunassoler2020	islet	Beta		T2D_vs_control	up	other	not_testable	not_testable	T2D vs non-diabetic	False
+camunassoler2020-C16	camunassoler2020	camunassoler2020	islet	Alpha	alpha subset (maturation / ER-stress signature)	within	exists	state_existence	state_signature	ok	within cells / between clusters	False
+camunassoler2020-C17	camunassoler2020	camunassoler2020	islet	PP		T1D_vs_control	up	composition	composition_donor	ok	T1D vs non-diabetic	False
+camunassoler2020-C18	camunassoler2020	camunassoler2020	islet	Ductal		T1D_vs_control	up	composition	composition_donor	ok	T1D vs non-diabetic	False
+camunassoler2020-C19	camunassoler2020	camunassoler2020	islet	Beta		T1D_vs_control	NA	de_gene	de_pseudobulk	ok	T1D vs non-diabetic	False
+camunassoler2020-C20	camunassoler2020	camunassoler2020	islet	Beta		T1D_vs_control	down	de_gene	de_pseudobulk	ok	T1D vs non-diabetic	False
+camunassoler2020-C21	camunassoler2020	camunassoler2020	islet	Beta		T1D_vs_control	up	de_gene	de_pseudobulk	ok	T1D vs non-diabetic	False
+camunassoler2020-C22	camunassoler2020	camunassoler2020	islet	Alpha		T1D_vs_control	NA	de_gene	de_pseudobulk	ok	T1D vs non-diabetic	False
+camunassoler2020-C23	camunassoler2020	camunassoler2020	islet	Alpha		T1D_vs_control	up	de_gene	de_pseudobulk	ok	T1D vs non-diabetic	False
 elgamal2023-C01	elgamal2023	elgamal2023		Beta		T1D_vs_control	down	composition	composition_donor	no dataset	T1D vs non-diabetic	False
 elgamal2023-C02	elgamal2023	elgamal2023		Beta		T2D_vs_control	NA	composition	composition_donor	no dataset	T2D vs non-diabetic	True
 elgamal2023-C03	elgamal2023	elgamal2023		Beta		AAb_vs_control	NA	composition	composition_donor	no dataset	AAb+ vs non-diabetic	True
@@ -93,44 +93,44 @@ elgamal2023-C21	elgamal2023	elgamal2023		Beta		T2D_vs_control	up	de_pathway	gene
 elgamal2023-C22	elgamal2023	elgamal2023		Beta		T2D_vs_control	down	de_pathway	geneset_shift	no dataset	T2D vs non-diabetic	False
 elgamal2023-C23	elgamal2023	elgamal2023		Beta		T2D_vs_control	associated_pos	genetic_enrichment	not_testable	no dataset	T2D vs non-diabetic	False
 elgamal2023-C24	elgamal2023	elgamal2023		Beta		T2D_vs_control	NA	de_gene	not_testable	no dataset	T2D vs non-diabetic	False
-fasolino2022-C01	fasolino2022	fasolino2022		Beta		T1D_vs_control	down	composition	composition_donor	no dataset	T1D vs non-diabetic	False
-fasolino2022-C02	fasolino2022	fasolino2022		Acinar		T1D_vs_control	up	composition	composition_donor	no dataset	T1D vs non-diabetic	False
-fasolino2022-C03	fasolino2022	fasolino2022		Ductal		T1D_vs_control	up	composition	composition_donor	no dataset	T1D vs non-diabetic	False
-fasolino2022-C04	fasolino2022	fasolino2022		Beta	Beta-2 (stress response); Beta-1	within	exists	state_existence	state_signature	no dataset	within cells / between clusters	False
-fasolino2022-C05	fasolino2022	fasolino2022		Ductal	Ductal-1	within	exists	state_existence	state_signature	no dataset	within cells / between clusters	False
-fasolino2022-C06	fasolino2022	fasolino2022		Ductal	Ductal-2	within	exists	state_existence	state_signature	no dataset	within cells / between clusters	False
-fasolino2022-C07	fasolino2022	fasolino2022		Alpha;Beta;Delta;Epsilon;PP	Hybrid	within	exists	state_existence	state_signature	no dataset	within cells / between clusters	False
-fasolino2022-C08	fasolino2022	fasolino2022		Immune (other)		within	enriched	genetic_enrichment	genetic_enrichment	no dataset	within cells / between clusters	False
-fasolino2022-C09	fasolino2022	fasolino2022		Beta		within	enriched	genetic_enrichment	genetic_enrichment	no dataset	within cells / between clusters	False
-fasolino2022-C10	fasolino2022	fasolino2022		Beta	Beta-1	T1D_vs_control	down	de_gene	de_pseudobulk	no dataset	T1D vs non-diabetic	False
-fasolino2022-C11	fasolino2022	fasolino2022		Beta	Beta-1	AAb_vs_control	down	de_gene	de_pseudobulk	no dataset	AAb+ vs non-diabetic	False
-fasolino2022-C12	fasolino2022	fasolino2022		Beta	Beta-1	T1D_vs_control	down	de_pathway	geneset_shift	no dataset	T1D vs non-diabetic	False
-fasolino2022-C13	fasolino2022	fasolino2022		Beta	Beta-1	AAb_vs_control	down	de_pathway	geneset_shift	no dataset	AAb+ vs non-diabetic	False
-fasolino2022-C14	fasolino2022	fasolino2022		Beta	Beta-1	AAb_vs_control	up	de_gene	de_pseudobulk	no dataset	AAb+ vs non-diabetic	False
-fasolino2022-C15	fasolino2022	fasolino2022		Beta	Beta-2	T1D_vs_control	down	de_pathway	geneset_shift	no dataset	T1D vs non-diabetic	False
-fasolino2022-C16	fasolino2022	fasolino2022		Beta	Beta-2	AAb_vs_control	down	de_pathway	geneset_shift	no dataset	AAb+ vs non-diabetic	False
-fasolino2022-C17	fasolino2022	fasolino2022		Ductal	Ductal-1	T1D_vs_control	up	de_gene	de_pseudobulk	no dataset	T1D vs non-diabetic	False
-fasolino2022-C18	fasolino2022	fasolino2022		Ductal	Ductal-1	AAb_vs_control	up	de_gene	de_pseudobulk	no dataset	AAb+ vs non-diabetic	False
-fasolino2022-C19	fasolino2022	fasolino2022		Ductal	Ductal-2	T1D_vs_control	up	de_gene	de_pseudobulk	no dataset	T1D vs non-diabetic	False
-fasolino2022-C20	fasolino2022	fasolino2022		Ductal	Ductal-2	AAb_vs_control	up	de_gene	de_pseudobulk	no dataset	AAb+ vs non-diabetic	False
-fasolino2022-C21	fasolino2022	fasolino2022		Ductal	Ductal-1; Ductal-2	T1D_vs_control	up	de_pathway	geneset_shift	no dataset	T1D vs non-diabetic	False
-fasolino2022-C22	fasolino2022	fasolino2022		Ductal	Ductal-1; Ductal-2	AAb_vs_control	up	de_pathway	geneset_shift	no dataset	AAb+ vs non-diabetic	False
-fasolino2022-C23	fasolino2022	fasolino2022		Beta	Beta-1; Beta-2	not_available	up	de_pathway	geneset_shift	no dataset	AAb+ vs T1D (direct comparison)	False
-fasolino2022-C24	fasolino2022	fasolino2022		Ductal	Ductal-1; Ductal-2	not_available	up	de_pathway	geneset_shift	no dataset	T1D vs AAb+ (direct comparison)	False
-fasolino2022-C25	fasolino2022	fasolino2022		Ductal	Ductal-1; Ductal-2	T1D_vs_control	up	de_pathway	geneset_shift	no dataset	T1D vs non-diabetic	False
-fasolino2022-C26	fasolino2022	fasolino2022		Ductal	Ductal-1; Ductal-2	not_available	up	de_pathway	geneset_shift	no dataset	T1D vs AAb+ (direct comparison)	False
-fasolino2022-C27	fasolino2022	fasolino2022		Beta	Beta-1	not_available	associated_pos	clinical_association	pathology_correlation	no dataset	along anti-GAD titer within GAD+ AAb+ donors (higher titer = higher expression)	False
-fasolino2022-C28	fasolino2022	fasolino2022		Beta	Beta-1	not_available	associated_pos	de_pathway	geneset_shift	no dataset	along anti-GAD titer within GAD+ AAb+ donors (higher titer = higher expression)	False
-fasolino2022-C29	fasolino2022	fasolino2022		Immune (other); Endothelial; Ductal		within	enriched	state_existence	state_signature	no dataset	within cells / between clusters	False
-fasolino2022-C30	fasolino2022	fasolino2022		Ductal	HLA-DPB1+KRT19+ MHC class II-expressing ductal cells	T1D_vs_control	up	composition	composition_donor	no dataset	T1D vs non-diabetic	False
-fasolino2022-C31	fasolino2022	fasolino2022		Ductal	Ductal-2; DC1 signature	T1D_vs_control	up	de_pathway	geneset_shift	no dataset	T1D vs non-diabetic	False
-fasolino2022-C32	fasolino2022	fasolino2022		Ductal		T1D_vs_control	NA	de_gene	de_pseudobulk	no dataset	T1D vs non-diabetic	False
-fasolino2022-C33	fasolino2022	fasolino2022		Ductal		T1D_vs_control	up	de_gene	de_pseudobulk	no dataset	T1D vs non-diabetic	False
-fasolino2022-C34	fasolino2022	fasolino2022		Ductal		T1D_vs_control	up	de_gene	de_pseudobulk	no dataset	T1D vs non-diabetic	False
-fasolino2022-C35	fasolino2022	fasolino2022		Ductal		T1D_vs_control	up	composition	not_testable	no dataset	T1D vs non-diabetic	False
-fasolino2022-C36	fasolino2022	fasolino2022		Ductal		T1D_vs_control	up	composition	not_testable	no dataset	T1D vs non-diabetic	False
-fasolino2022-C37	fasolino2022	fasolino2022		Ductal; T cells; Macrophages; Dendritic cells		within	enriched	spatial_colocalisation	spatial_neighbourhood	no dataset	within cells / between clusters	False
-fasolino2022-C38	fasolino2022	fasolino2022		Ductal; Macrophages		not_available	associated_pos	pathology_association	not_testable	no dataset	across donor groups (T1D, AAb+, control; group medians)	False
+fasolino2022-C01	fasolino2022	fasolino2022	islet	Beta		T1D_vs_control	down	composition	composition_donor	ok	T1D vs non-diabetic	False
+fasolino2022-C02	fasolino2022	fasolino2022	islet	Acinar		T1D_vs_control	up	composition	composition_donor	ok	T1D vs non-diabetic	False
+fasolino2022-C03	fasolino2022	fasolino2022	islet	Ductal		T1D_vs_control	up	composition	composition_donor	ok	T1D vs non-diabetic	False
+fasolino2022-C04	fasolino2022	fasolino2022	islet	Beta	Beta-2 (stress response); Beta-1	within	exists	state_existence	state_signature	ok	within cells / between clusters	False
+fasolino2022-C05	fasolino2022	fasolino2022	islet	Ductal	Ductal-1	within	exists	state_existence	state_signature	ok	within cells / between clusters	False
+fasolino2022-C06	fasolino2022	fasolino2022	islet	Ductal	Ductal-2	within	exists	state_existence	state_signature	ok	within cells / between clusters	False
+fasolino2022-C07	fasolino2022	fasolino2022	islet	Alpha;Beta;Delta;Epsilon;PP	Hybrid	within	exists	state_existence	state_signature	ok	within cells / between clusters	False
+fasolino2022-C08	fasolino2022	fasolino2022	islet	Immune (other)		within	enriched	genetic_enrichment	genetic_enrichment	ok	within cells / between clusters	False
+fasolino2022-C09	fasolino2022	fasolino2022	islet	Beta		within	enriched	genetic_enrichment	genetic_enrichment	ok	within cells / between clusters	False
+fasolino2022-C10	fasolino2022	fasolino2022	islet	Beta	Beta-1	T1D_vs_control	down	de_gene	de_pseudobulk	ok	T1D vs non-diabetic	False
+fasolino2022-C11	fasolino2022	fasolino2022	islet	Beta	Beta-1	AAb_vs_control	down	de_gene	de_pseudobulk	ok	AAb+ vs non-diabetic	False
+fasolino2022-C12	fasolino2022	fasolino2022	islet	Beta	Beta-1	T1D_vs_control	down	de_pathway	geneset_shift	ok	T1D vs non-diabetic	False
+fasolino2022-C13	fasolino2022	fasolino2022	islet	Beta	Beta-1	AAb_vs_control	down	de_pathway	geneset_shift	ok	AAb+ vs non-diabetic	False
+fasolino2022-C14	fasolino2022	fasolino2022	islet	Beta	Beta-1	AAb_vs_control	up	de_gene	de_pseudobulk	ok	AAb+ vs non-diabetic	False
+fasolino2022-C15	fasolino2022	fasolino2022	islet	Beta	Beta-2	T1D_vs_control	down	de_pathway	geneset_shift	ok	T1D vs non-diabetic	False
+fasolino2022-C16	fasolino2022	fasolino2022	islet	Beta	Beta-2	AAb_vs_control	down	de_pathway	geneset_shift	ok	AAb+ vs non-diabetic	False
+fasolino2022-C17	fasolino2022	fasolino2022	islet	Ductal	Ductal-1	T1D_vs_control	up	de_gene	de_pseudobulk	ok	T1D vs non-diabetic	False
+fasolino2022-C18	fasolino2022	fasolino2022	islet	Ductal	Ductal-1	AAb_vs_control	up	de_gene	de_pseudobulk	ok	AAb+ vs non-diabetic	False
+fasolino2022-C19	fasolino2022	fasolino2022	islet	Ductal	Ductal-2	T1D_vs_control	up	de_gene	de_pseudobulk	ok	T1D vs non-diabetic	False
+fasolino2022-C20	fasolino2022	fasolino2022	islet	Ductal	Ductal-2	AAb_vs_control	up	de_gene	de_pseudobulk	ok	AAb+ vs non-diabetic	False
+fasolino2022-C21	fasolino2022	fasolino2022	islet	Ductal	Ductal-1; Ductal-2	T1D_vs_control	up	de_pathway	geneset_shift	ok	T1D vs non-diabetic	False
+fasolino2022-C22	fasolino2022	fasolino2022	islet	Ductal	Ductal-1; Ductal-2	AAb_vs_control	up	de_pathway	geneset_shift	ok	AAb+ vs non-diabetic	False
+fasolino2022-C23	fasolino2022	fasolino2022	islet	Beta	Beta-1; Beta-2	not_available	up	de_pathway	geneset_shift	not_available	AAb+ vs T1D (direct comparison)	False
+fasolino2022-C24	fasolino2022	fasolino2022	islet	Ductal	Ductal-1; Ductal-2	not_available	up	de_pathway	geneset_shift	not_available	T1D vs AAb+ (direct comparison)	False
+fasolino2022-C25	fasolino2022	fasolino2022	islet	Ductal	Ductal-1; Ductal-2	T1D_vs_control	up	de_pathway	geneset_shift	ok	T1D vs non-diabetic	False
+fasolino2022-C26	fasolino2022	fasolino2022	islet	Ductal	Ductal-1; Ductal-2	not_available	up	de_pathway	geneset_shift	not_available	T1D vs AAb+ (direct comparison)	False
+fasolino2022-C27	fasolino2022	fasolino2022	islet	Beta	Beta-1	not_available	associated_pos	clinical_association	pathology_correlation	not_available	along anti-GAD titer within GAD+ AAb+ donors (higher titer = higher expression)	False
+fasolino2022-C28	fasolino2022	fasolino2022	islet	Beta	Beta-1	not_available	associated_pos	de_pathway	geneset_shift	not_available	along anti-GAD titer within GAD+ AAb+ donors (higher titer = higher expression)	False
+fasolino2022-C29	fasolino2022	fasolino2022	islet	Immune (other); Endothelial; Ductal		within	enriched	state_existence	state_signature	ok	within cells / between clusters	False
+fasolino2022-C30	fasolino2022	fasolino2022	islet	Ductal	HLA-DPB1+KRT19+ MHC class II-expressing ductal cells	T1D_vs_control	up	composition	composition_donor	ok	T1D vs non-diabetic	False
+fasolino2022-C31	fasolino2022	fasolino2022	islet	Ductal	Ductal-2; DC1 signature	T1D_vs_control	up	de_pathway	geneset_shift	ok	T1D vs non-diabetic	False
+fasolino2022-C32	fasolino2022	fasolino2022	islet	Ductal		T1D_vs_control	NA	de_gene	de_pseudobulk	ok	T1D vs non-diabetic	False
+fasolino2022-C33	fasolino2022	fasolino2022	islet	Ductal		T1D_vs_control	up	de_gene	de_pseudobulk	ok	T1D vs non-diabetic	False
+fasolino2022-C34	fasolino2022	fasolino2022	islet	Ductal		T1D_vs_control	up	de_gene	de_pseudobulk	ok	T1D vs non-diabetic	False
+fasolino2022-C35	fasolino2022	fasolino2022	islet	Ductal		T1D_vs_control	up	composition	not_testable	not_testable	T1D vs non-diabetic	False
+fasolino2022-C36	fasolino2022	fasolino2022	islet	Ductal		T1D_vs_control	up	composition	not_testable	not_testable	T1D vs non-diabetic	False
+fasolino2022-C37	fasolino2022	fasolino2022	islet	Ductal; T cells; Macrophages; Dendritic cells		within	enriched	spatial_colocalisation	spatial_neighbourhood	ok	within cells / between clusters	False
+fasolino2022-C38	fasolino2022	fasolino2022	islet	Ductal; Macrophages		not_available	associated_pos	pathology_association	not_testable	not_testable	across donor groups (T1D, AAb+, control; group medians)	False
 hrovatin2023-C01	hrovatin2023	hrovatin2023		Schwann		within	exists	state_existence	state_signature	no dataset	within cells / between clusters	False
 hrovatin2023-C02	hrovatin2023	hrovatin2023		Stellate	stellate-activated; stellate-quiescent	within	exists	state_existence	state_signature	no dataset	within cells / between clusters	False
 hrovatin2023-C03	hrovatin2023	hrovatin2023		Alpha		within	up	state_existence	state_signature	no dataset	within cells / between clusters (alpha vs other postnatal islet cell types)	False
@@ -186,38 +186,38 @@ hrovatin2023-C52	hrovatin2023	hrovatin2023		Beta		NOD_vs_control	up	de_gene	de_p
 hrovatin2023-C53	hrovatin2023	hrovatin2023		Beta		dbdb_vs_control	up	de_gene	de_pseudobulk	no dataset	db/db vs control (db/+)	False
 hrovatin2023-C54	hrovatin2023	hrovatin2023		Beta		dbdb_vs_control	up	de_gene	de_pseudobulk	no dataset	db/db vs control (db/+)	False
 hrovatin2023-C55	hrovatin2023	hrovatin2023		Beta		not_available	up	de_pathway	geneset_shift	no dataset	STZ vs control (external mouse dataset GSE137909) for db/db + mSTZ DEG groups	False
-hrovatin2023-C56	hrovatin2023	hrovatin2023		Beta		T1D_vs_control	NA	de_pathway	geneset_shift	no dataset	T1D vs non-diabetic and T2D vs non-diabetic (human beta cells, mouse DEG groups)	False
+hrovatin2023-C56	hrovatin2023	hrovatin2023		Beta		not_available	NA	de_pathway	geneset_shift	no dataset	T1D vs non-diabetic and T2D vs non-diabetic (human beta cells, mouse DEG groups)	False
 hrovatin2023-C57	hrovatin2023	hrovatin2023		Beta	D-inter.	not_available	exists	trajectory	trajectory	no dataset	along the authors' healthy to diabetic-model PAGA trajectory (NOD and db/db + mSTZ)	False
 hrovatin2023-C58	hrovatin2023	hrovatin2023		Beta	D-inter.	not_available	down	de_pathway	geneset_shift	no dataset	NOD vs control and db/db + mSTZ vs control (shared direction), healthy vs D-inter. vs diabetic	False
 hrovatin2023-C59	hrovatin2023	hrovatin2023		Beta		not_available	NA	de_gene	de_pseudobulk	no dataset	female vs male (P16 beta cells)	False
 hrovatin2023-C60	hrovatin2023	hrovatin2023		Beta		not_available	up	de_gene	de_pseudobulk	no dataset	female vs male (aged 2 y beta cells)	False
 hrovatin2023-C61	hrovatin2023	hrovatin2023		Beta	male4	not_available	up	de_pathway	geneset_shift	no dataset	male vs female (aged beta cells); activity in db/db + mSTZ vs control	False
 hrovatin2023-C62	hrovatin2023	hrovatin2023		Beta	female4	not_available	up	de_pathway	geneset_shift	no dataset	female vs male (aged beta cells)	False
-lawlor2017-C01	lawlor2017	lawlor2017		Beta		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-lawlor2017-C02	lawlor2017	lawlor2017		Alpha		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-lawlor2017-C03	lawlor2017	lawlor2017		Delta		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-lawlor2017-C04	lawlor2017	lawlor2017		PP		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-lawlor2017-C05	lawlor2017	lawlor2017		Stellate		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-lawlor2017-C06	lawlor2017	lawlor2017		Acinar		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-lawlor2017-C07	lawlor2017	lawlor2017		Ductal		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-lawlor2017-C08	lawlor2017	lawlor2017		Beta		within	up	de_pathway	geneset_shift	no dataset	beta vs other endocrine cells (ND, within cells / between cell types)	False
-lawlor2017-C09	lawlor2017	lawlor2017		Beta		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-lawlor2017-C10	lawlor2017	lawlor2017		Beta;Delta		within	exists	state_existence	state_signature	no dataset	within cells / between cell types	False
-lawlor2017-C11	lawlor2017	lawlor2017		Delta		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-lawlor2017-C12	lawlor2017	lawlor2017		Alpha;PP		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-lawlor2017-C13	lawlor2017	lawlor2017		Beta;Delta		within	exists	state_existence	state_signature	no dataset	within cells / between cell types	False
-lawlor2017-C14	lawlor2017	lawlor2017		Alpha;Beta		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-lawlor2017-C15	lawlor2017	lawlor2017		Beta;Delta		within	enriched	genetic_enrichment	genetic_enrichment	no dataset	within cells / between cell types	False
-lawlor2017-C16	lawlor2017	lawlor2017		Beta		within	NA	state_existence	state_signature	no dataset	within cells / between cell types	False
-lawlor2017-C17	lawlor2017	lawlor2017		Beta		T2D_vs_control	NA	composition	composition_donor	no dataset	T2D vs non-diabetic	True
-lawlor2017-C18	lawlor2017	lawlor2017		ALL		T2D_vs_control	NA	composition	composition_donor	no dataset	T2D vs non-diabetic	True
-lawlor2017-C19	lawlor2017	lawlor2017		Beta		T2D_vs_control	NA	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	True
-lawlor2017-C20	lawlor2017	lawlor2017		Beta		T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-lawlor2017-C21	lawlor2017	lawlor2017		Beta		T2D_vs_control	up	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-lawlor2017-C22	lawlor2017	lawlor2017		Alpha		T2D_vs_control	up	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-lawlor2017-C23	lawlor2017	lawlor2017		Alpha		T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-lawlor2017-C24	lawlor2017	lawlor2017		Delta		T2D_vs_control	up	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-lawlor2017-C25	lawlor2017	lawlor2017		Delta		T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
+lawlor2017-C01	lawlor2017	lawlor2017	islet	Beta		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+lawlor2017-C02	lawlor2017	lawlor2017	islet	Alpha		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+lawlor2017-C03	lawlor2017	lawlor2017	islet	Delta		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+lawlor2017-C04	lawlor2017	lawlor2017	islet	PP		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+lawlor2017-C05	lawlor2017	lawlor2017	islet	Stellate		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+lawlor2017-C06	lawlor2017	lawlor2017	islet	Acinar		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+lawlor2017-C07	lawlor2017	lawlor2017	islet	Ductal		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+lawlor2017-C08	lawlor2017	lawlor2017	islet	Beta		within	up	de_pathway	geneset_shift	ok	beta vs other endocrine cells (ND, within cells / between cell types)	False
+lawlor2017-C09	lawlor2017	lawlor2017	islet	Beta		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+lawlor2017-C10	lawlor2017	lawlor2017	islet	Beta; Delta		within	exists	state_existence	state_signature	ok	within cells / between cell types	False
+lawlor2017-C11	lawlor2017	lawlor2017	islet	Delta		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+lawlor2017-C12	lawlor2017	lawlor2017	islet	Alpha; PP		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+lawlor2017-C13	lawlor2017	lawlor2017	islet	Beta; Delta		within	exists	state_existence	state_signature	ok	within cells / between cell types	False
+lawlor2017-C14	lawlor2017	lawlor2017	islet	Beta; Alpha		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+lawlor2017-C15	lawlor2017	lawlor2017	islet	Beta; Delta		within	enriched	genetic_enrichment	genetic_enrichment	ok	within cells / between cell types	False
+lawlor2017-C16	lawlor2017	lawlor2017	islet	Beta		within	NA	state_existence	state_signature	ok	within cells / between cell types	False
+lawlor2017-C17	lawlor2017	lawlor2017	islet	Beta		T2D_vs_control	NA	composition	composition_donor	ok	T2D vs non-diabetic	True
+lawlor2017-C18	lawlor2017	lawlor2017	islet	ALL		T2D_vs_control	NA	composition	composition_donor	ok	T2D vs non-diabetic	True
+lawlor2017-C19	lawlor2017	lawlor2017	islet	Beta		T2D_vs_control	NA	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	True
+lawlor2017-C20	lawlor2017	lawlor2017	islet	Beta		T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+lawlor2017-C21	lawlor2017	lawlor2017	islet	Beta		T2D_vs_control	up	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+lawlor2017-C22	lawlor2017	lawlor2017	islet	Alpha		T2D_vs_control	up	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+lawlor2017-C23	lawlor2017	lawlor2017	islet	Alpha		T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+lawlor2017-C24	lawlor2017	lawlor2017	islet	Delta		T2D_vs_control	up	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+lawlor2017-C25	lawlor2017	lawlor2017	islet	Delta		T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
 patil2024-C01	patil2024	patil2024		Beta		T1D_vs_control	down	composition	composition_donor	no dataset	T1D vs non-diabetic	False
 patil2024-C02	patil2024	patil2024		Ductal		T1D_vs_control	up	composition	composition_donor	no dataset	T1D vs non-diabetic	False
 patil2024-C03	patil2024	patil2024		Acinar		T1D_vs_control	NA	composition	composition_donor	no dataset	T1D vs non-diabetic	True
@@ -239,36 +239,36 @@ patil2024-C18	patil2024	patil2024		ALL		not_available	NA	other	not_testable	no d
 patil2024-C19	patil2024	patil2024		ALL		T1D_vs_control	NA	de_gene	de_pseudobulk	no dataset	T1D vs non-diabetic	False
 patil2024-C20	patil2024	patil2024		Ductal; Immune (other); Stellate		T1D_vs_control	up	de_gene	de_pseudobulk	no dataset	T1D vs non-diabetic	False
 patil2024-C21	patil2024	patil2024		Ductal; Immune (other); Stellate		AAb_vs_control	up	de_gene	de_pseudobulk	no dataset	AAb+ vs non-diabetic	False
-segerstolpe2016-C01	segerstolpe2016	segerstolpe2016		Beta		T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-segerstolpe2016-C02	segerstolpe2016	segerstolpe2016		Beta		T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-segerstolpe2016-C03	segerstolpe2016	segerstolpe2016		Beta		T2D_vs_control	up	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-segerstolpe2016-C04	segerstolpe2016	segerstolpe2016		Alpha		T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-segerstolpe2016-C05	segerstolpe2016	segerstolpe2016		ALL		T2D_vs_control	down	de_pathway	geneset_shift	no dataset	T2D vs non-diabetic	False
-segerstolpe2016-C06	segerstolpe2016	segerstolpe2016		ALL		T2D_vs_control	up	de_pathway	geneset_shift	no dataset	T2D vs non-diabetic	False
-segerstolpe2016-C07	segerstolpe2016	segerstolpe2016		Beta		T2D_vs_control	down	composition	composition_donor	no dataset	T2D vs non-diabetic	False
-segerstolpe2016-C08	segerstolpe2016	segerstolpe2016		Alpha		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C09	segerstolpe2016	segerstolpe2016		Alpha		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C10	segerstolpe2016	segerstolpe2016		Beta		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C11	segerstolpe2016	segerstolpe2016		Delta		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C12	segerstolpe2016	segerstolpe2016		Delta		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C13	segerstolpe2016	segerstolpe2016		Delta		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C14	segerstolpe2016	segerstolpe2016		PP		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C15	segerstolpe2016	segerstolpe2016		Epsilon		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C16	segerstolpe2016	segerstolpe2016		Alpha;PP		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C17	segerstolpe2016	segerstolpe2016		Delta;Ductal		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C18	segerstolpe2016	segerstolpe2016		PP		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C19	segerstolpe2016	segerstolpe2016		Acinar;Ductal		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C20	segerstolpe2016	segerstolpe2016		Stellate		within	exists	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C21	segerstolpe2016	segerstolpe2016		Endothelial		within	exists	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C22	segerstolpe2016	segerstolpe2016		Immune (other);Mast cells		within	exists	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C23	segerstolpe2016	segerstolpe2016		Alpha	proliferating alpha cells	within	exists	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C24	segerstolpe2016	segerstolpe2016		Beta	beta cell clusters 1-5 (RBP4+FFAR4+ clusters 1 and 5; ID1+ID3+ clusters 1-3)	within	exists	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C25	segerstolpe2016	segerstolpe2016		Acinar	MHC class II+ inflammatory acinar cluster 1	within	exists	state_existence	state_signature	no dataset	within cells / between cell types	False
-segerstolpe2016-C26	segerstolpe2016	segerstolpe2016		Alpha;Beta;Delta;PP		hba1c	associated_pos	clinical_association	pathology_correlation	no dataset	along BMI (healthy male donors)	False
-segerstolpe2016-C27	segerstolpe2016	segerstolpe2016		ALL		hba1c	associated_neg	clinical_association	pathology_correlation	no dataset	along BMI (healthy male donors)	False
-segerstolpe2016-C28	segerstolpe2016	segerstolpe2016		Alpha;Beta;Delta;Ductal		hba1c	associated_pos	clinical_association	pathology_correlation	no dataset	along BMI (healthy male donors)	False
-segerstolpe2016-C29	segerstolpe2016	segerstolpe2016		Alpha;Beta;Delta;Ductal;PP		hba1c	associated_neg	clinical_association	pathology_correlation	no dataset	along BMI (healthy male donors)	False
-segerstolpe2016-C30	segerstolpe2016	segerstolpe2016		Beta;Delta		within	enriched	state_existence	state_signature	no dataset	within cells / between cell types	False
+segerstolpe2016-C01	segerstolpe2016	segerstolpe2016	islet	Beta		T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+segerstolpe2016-C02	segerstolpe2016	segerstolpe2016	islet	Beta		T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+segerstolpe2016-C03	segerstolpe2016	segerstolpe2016	islet	Beta		T2D_vs_control	up	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+segerstolpe2016-C04	segerstolpe2016	segerstolpe2016	islet	Alpha		T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+segerstolpe2016-C05	segerstolpe2016	segerstolpe2016	islet	ALL		T2D_vs_control	down	de_pathway	geneset_shift	ok	T2D vs non-diabetic	False
+segerstolpe2016-C06	segerstolpe2016	segerstolpe2016	islet	ALL		T2D_vs_control	up	de_pathway	geneset_shift	ok	T2D vs non-diabetic	False
+segerstolpe2016-C07	segerstolpe2016	segerstolpe2016	islet	Beta		T2D_vs_control	down	composition	composition_donor	ok	T2D vs non-diabetic	False
+segerstolpe2016-C08	segerstolpe2016	segerstolpe2016	islet	Alpha		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C09	segerstolpe2016	segerstolpe2016	islet	Alpha		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C10	segerstolpe2016	segerstolpe2016	islet	Beta		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C11	segerstolpe2016	segerstolpe2016	islet	Delta		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C12	segerstolpe2016	segerstolpe2016	islet	Delta		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C13	segerstolpe2016	segerstolpe2016	islet	Delta		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C14	segerstolpe2016	segerstolpe2016	islet	PP		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C15	segerstolpe2016	segerstolpe2016	islet	Epsilon		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C16	segerstolpe2016	segerstolpe2016	islet	Alpha; PP		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C17	segerstolpe2016	segerstolpe2016	islet	Delta; Ductal		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C18	segerstolpe2016	segerstolpe2016	islet	PP		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C19	segerstolpe2016	segerstolpe2016	islet	Acinar; Ductal		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C20	segerstolpe2016	segerstolpe2016	islet	Stellate		within	exists	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C21	segerstolpe2016	segerstolpe2016	islet	Endothelial		within	exists	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C22	segerstolpe2016	segerstolpe2016	islet	Mast cells; Immune (other)		within	exists	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C23	segerstolpe2016	segerstolpe2016	islet	Alpha	proliferating alpha cells	within	exists	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C24	segerstolpe2016	segerstolpe2016	islet	Beta	beta cell clusters 1-5 (RBP4+FFAR4+ clusters 1 and 5; ID1+ID3+ clusters 1-3)	within	exists	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C25	segerstolpe2016	segerstolpe2016	islet	Acinar	MHC class II+ inflammatory acinar cluster 1	within	exists	state_existence	state_signature	ok	within cells / between cell types	False
+segerstolpe2016-C26	segerstolpe2016	segerstolpe2016	islet	Alpha; Beta; Delta; PP		hba1c	associated_pos	clinical_association	pathology_correlation	ok	along BMI (healthy male donors)	False
+segerstolpe2016-C27	segerstolpe2016	segerstolpe2016	islet	ALL		hba1c	associated_neg	clinical_association	pathology_correlation	ok	along BMI (healthy male donors)	False
+segerstolpe2016-C28	segerstolpe2016	segerstolpe2016	islet	Alpha; Beta; Delta; Ductal		hba1c	associated_pos	clinical_association	pathology_correlation	ok	along BMI (healthy male donors)	False
+segerstolpe2016-C29	segerstolpe2016	segerstolpe2016	islet	Alpha; Beta; PP; Delta; Ductal		hba1c	associated_neg	clinical_association	pathology_correlation	ok	along BMI (healthy male donors)	False
+segerstolpe2016-C30	segerstolpe2016	segerstolpe2016	islet	Beta; Delta		within	enriched	state_existence	state_signature	ok	within cells / between cell types	False
 wang2016-C01	wang2016	wang2016		Beta		not_available	down	de_pathway	geneset_shift	no dataset	child vs non-diabetic adult	False
 wang2016-C02	wang2016	wang2016		Alpha		not_available	down	de_pathway	geneset_shift	no dataset	child vs non-diabetic adult	False
 wang2016-C03	wang2016	wang2016		Beta		T2D_vs_control	down	de_pathway	geneset_shift	no dataset	T2D vs non-diabetic	False
@@ -280,45 +280,45 @@ wang2016-C08	wang2016	wang2016		Beta; Alpha		within	exists	state_existence	state
 wang2016-C09	wang2016	wang2016		Alpha	replicating alpha cell (Ki67 high)	within	up	de_pathway	not_testable	no dataset	within cells / between clusters	False
 wang2016-C10	wang2016	wang2016		Alpha	replicating alpha cell (Ki67 high)	within	NA	de_gene	not_testable	no dataset	within cells / between clusters	False
 wang2016-C11	wang2016	wang2016		Alpha; Beta; Ductal	conflicted alpha/beta cells	within	exists	state_existence	not_testable	no dataset	within cells / between clusters	False
-wang2023-C01	wang2023	wang2023		Beta		T2D_vs_control	down	composition	composition_donor	no dataset	T2D vs non-diabetic	False
-wang2023-C02	wang2023	wang2023		Alpha		T2D_vs_control	up	composition	composition_donor	no dataset	T2D vs non-diabetic	False
-wang2023-C03	wang2023	wang2023		Delta;PP		T2D_vs_control	NA	composition	composition_donor	no dataset	T2D vs non-diabetic	True
-wang2023-C04	wang2023	wang2023		Beta		T2D_vs_control	up	chromatin	chromatin_da	no dataset	T2D vs non-diabetic	False
-wang2023-C05	wang2023	wang2023		Beta		T2D_vs_control	down	chromatin	chromatin_da	no dataset	T2D vs non-diabetic	False
-wang2023-C06	wang2023	wang2023		Beta		T2D_vs_control	NA	chromatin	chromatin_da	no dataset	T2D vs non-diabetic	False
-wang2023-C07	wang2023	wang2023		Beta		preT2D_vs_control	NA	chromatin	chromatin_da	no dataset	prediabetic vs non-diabetic	False
-wang2023-C08	wang2023	wang2023		Beta		preT2D_vs_control	associated_pos	chromatin	chromatin_da	no dataset	prediabetic vs non-diabetic	False
-wang2023-C09	wang2023	wang2023		Alpha;Delta;PP		T2D_vs_control	NA	chromatin	chromatin_da	no dataset	T2D vs non-diabetic	False
-wang2023-C10	wang2023	wang2023		Beta	beta-1; beta-2	within	exists	state_existence	chromatin_da	no dataset	within cells / between clusters	False
-wang2023-C11	wang2023	wang2023		Alpha;Delta		T2D_vs_control	NA	chromatin	chromatin_da	no dataset	T2D vs non-diabetic	True
-wang2023-C12	wang2023	wang2023		Beta	beta-2	T2D_vs_control	enriched	state_enrichment	composition_donor	no dataset	T2D vs non-diabetic	False
-wang2023-C13	wang2023	wang2023		Beta	beta-1	T2D_vs_control	depleted	state_enrichment	composition_donor	no dataset	T2D vs non-diabetic	False
-wang2023-C14	wang2023	wang2023		Beta	beta-2	T2D_vs_preT2D	enriched	state_enrichment	composition_donor	no dataset	T2D vs prediabetic	False
-wang2023-C15	wang2023	wang2023		Beta	beta-2	hba1c	associated_pos	clinical_association	pathology_correlation	no dataset	along HbA1c	False
-wang2023-C16	wang2023	wang2023		Beta	beta-2	hba1c	NA	clinical_association	pathology_correlation	no dataset	along BMI	False
-wang2023-C17	wang2023	wang2023		Beta	beta-2 vs beta-1	within	up	de_gene	state_signature	no dataset	within cells / between clusters	False
-wang2023-C18	wang2023	wang2023		Beta	beta-1 vs beta-2	within	up	de_gene	state_signature	no dataset	within cells / between clusters	False
-wang2023-C19	wang2023	wang2023		Beta	beta-1 vs beta-2	within	NA	de_gene	state_signature	no dataset	within cells / between clusters	False
-wang2023-C20	wang2023	wang2023		Beta	beta-1 vs beta-2	within	enriched	chromatin	chromatin_da	no dataset	within cells / between clusters	False
-wang2023-C21	wang2023	wang2023		Beta	beta-2 vs beta-1	within	enriched	chromatin	chromatin_da	no dataset	within cells / between clusters	False
-wang2023-C22	wang2023	wang2023		Beta	beta-1; beta-2	within	exists	state_existence	state_signature	no dataset	within cells / between clusters	False
-wang2023-C23	wang2023	wang2023		Beta	beta-2 vs beta-1	within	up	other	not_testable	no dataset	within cells / between clusters	False
-wang2023-C24	wang2023	wang2023		Beta	beta-1 vs beta-2	within	up	de_pathway	geneset_shift	no dataset	within cells / between clusters	False
-wang2023-C25	wang2023	wang2023		Beta	beta-2 vs beta-1	within	up	de_pathway	geneset_shift	no dataset	within cells / between clusters	False
-wang2023-C26	wang2023	wang2023		Beta	beta-1; beta-2	T2D_vs_preT2D	down	other	not_testable	no dataset	T2D vs prediabetic	False
-wang2023-C27	wang2023	wang2023		Beta	beta-1; beta-2	preT2D_vs_control	NA	other	not_testable	no dataset	prediabetic vs non-diabetic	True
-wang2023-C28	wang2023	wang2023		Beta	beta-1; beta-2	T2D_vs_control	NA	chromatin	chromatin_da	no dataset	T2D vs non-diabetic	False
-wang2023-C29	wang2023	wang2023		Beta	beta-1; beta-2	T2D_vs_control	NA	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-wang2023-C30	wang2023	wang2023		Beta	beta-1; beta-2	T2D_vs_control	down	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-wang2023-C31	wang2023	wang2023		Beta	beta-1; beta-2	T2D_vs_control	up	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-wang2023-C32	wang2023	wang2023		Beta	beta-1; beta-2	T2D_vs_control	up	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
-wang2023-C33	wang2023	wang2023		Beta	beta-1; beta-2	T2D_vs_control	NA	de_pathway	geneset_shift	no dataset	T2D vs non-diabetic	False
-wang2023-C34	wang2023	wang2023		Beta	beta-1	within	enriched	genetic_enrichment	genetic_enrichment	no dataset	within cells / between clusters	False
-wang2023-C35	wang2023	wang2023		Beta	beta-2	within	enriched	genetic_enrichment	genetic_enrichment	no dataset	within cells / between clusters	False
-wang2023-C36	wang2023	wang2023		Beta	beta-1; beta-2	T2D_vs_control	NA	genetic_enrichment	genetic_enrichment	no dataset	T2D vs non-diabetic	False
-wang2023-C37	wang2023	wang2023		Beta	beta-1	within	enriched	genetic_enrichment	genetic_enrichment	no dataset	within cells / between clusters	False
-wang2023-C38	wang2023	wang2023		Beta	beta-2	within	enriched	genetic_enrichment	genetic_enrichment	no dataset	within cells / between clusters	False
-wang2023-C39	wang2023	wang2023		Beta	beta-1	within	NA	genetic_enrichment	not_testable	no dataset	within cells / between clusters	False
+wang2023-C01	wang2023	wang2023	islet	Beta		T2D_vs_control	down	composition	composition_donor	ok	T2D vs non-diabetic	False
+wang2023-C02	wang2023	wang2023	islet	Alpha		T2D_vs_control	up	composition	composition_donor	ok	T2D vs non-diabetic	False
+wang2023-C03	wang2023	wang2023	islet	Delta; PP		T2D_vs_control	NA	composition	composition_donor	ok	T2D vs non-diabetic	True
+wang2023-C04	wang2023	wang2023	islet	Beta		T2D_vs_control	up	chromatin	chromatin_da	ok	T2D vs non-diabetic	False
+wang2023-C05	wang2023	wang2023	islet	Beta		T2D_vs_control	down	chromatin	chromatin_da	ok	T2D vs non-diabetic	False
+wang2023-C06	wang2023	wang2023	islet	Beta		T2D_vs_control	NA	chromatin	chromatin_da	ok	T2D vs non-diabetic	False
+wang2023-C07	wang2023	wang2023	islet	Beta		preT2D_vs_control	NA	chromatin	chromatin_da	ok	prediabetic vs non-diabetic	False
+wang2023-C08	wang2023	wang2023	islet	Beta		preT2D_vs_control	associated_pos	chromatin	chromatin_da	ok	prediabetic vs non-diabetic	False
+wang2023-C09	wang2023	wang2023	islet	Alpha; Delta; PP		T2D_vs_control	NA	chromatin	chromatin_da	ok	T2D vs non-diabetic	False
+wang2023-C10	wang2023	wang2023	islet	Beta	beta-1; beta-2	within	exists	state_existence	chromatin_da	ok	within cells / between clusters	False
+wang2023-C11	wang2023	wang2023	islet	Alpha; Delta		T2D_vs_control	NA	chromatin	chromatin_da	ok	T2D vs non-diabetic	True
+wang2023-C12	wang2023	wang2023	islet	Beta	beta-2	T2D_vs_control	enriched	state_enrichment	composition_donor	ok	T2D vs non-diabetic	False
+wang2023-C13	wang2023	wang2023	islet	Beta	beta-1	T2D_vs_control	depleted	state_enrichment	composition_donor	ok	T2D vs non-diabetic	False
+wang2023-C14	wang2023	wang2023	islet	Beta	beta-2	T2D_vs_preT2D	enriched	state_enrichment	composition_donor	ok	T2D vs prediabetic	False
+wang2023-C15	wang2023	wang2023	islet	Beta	beta-2	hba1c	associated_pos	clinical_association	pathology_correlation	ok	along HbA1c	False
+wang2023-C16	wang2023	wang2023	islet	Beta	beta-2	hba1c	NA	clinical_association	pathology_correlation	ok	along BMI	False
+wang2023-C17	wang2023	wang2023	islet	Beta	beta-2 vs beta-1	within	up	de_gene	state_signature	ok	within cells / between clusters	False
+wang2023-C18	wang2023	wang2023	islet	Beta	beta-1 vs beta-2	within	up	de_gene	state_signature	ok	within cells / between clusters	False
+wang2023-C19	wang2023	wang2023	islet	Beta	beta-1 vs beta-2	within	NA	de_gene	state_signature	ok	within cells / between clusters	False
+wang2023-C20	wang2023	wang2023	islet	Beta	beta-1 vs beta-2	within	enriched	chromatin	chromatin_da	ok	within cells / between clusters	False
+wang2023-C21	wang2023	wang2023	islet	Beta	beta-2 vs beta-1	within	enriched	chromatin	chromatin_da	ok	within cells / between clusters	False
+wang2023-C22	wang2023	wang2023	islet	Beta	beta-1; beta-2	within	exists	state_existence	state_signature	ok	within cells / between clusters	False
+wang2023-C23	wang2023	wang2023	islet	Beta	beta-2 vs beta-1	within	up	other	not_testable	not_testable	within cells / between clusters	False
+wang2023-C24	wang2023	wang2023	islet	Beta	beta-1 vs beta-2	within	up	de_pathway	geneset_shift	ok	within cells / between clusters	False
+wang2023-C25	wang2023	wang2023	islet	Beta	beta-2 vs beta-1	within	up	de_pathway	geneset_shift	ok	within cells / between clusters	False
+wang2023-C26	wang2023	wang2023	islet	Beta	beta-1; beta-2	T2D_vs_preT2D	down	other	not_testable	not_testable	T2D vs prediabetic	False
+wang2023-C27	wang2023	wang2023	islet	Beta	beta-1; beta-2	preT2D_vs_control	NA	other	not_testable	not_testable	prediabetic vs non-diabetic	True
+wang2023-C28	wang2023	wang2023	islet	Beta	beta-1; beta-2	T2D_vs_control	NA	chromatin	chromatin_da	ok	T2D vs non-diabetic	False
+wang2023-C29	wang2023	wang2023	islet	Beta	beta-1; beta-2	T2D_vs_control	NA	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+wang2023-C30	wang2023	wang2023	islet	Beta	beta-1; beta-2	T2D_vs_control	down	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+wang2023-C31	wang2023	wang2023	islet	Beta	beta-1; beta-2	T2D_vs_control	up	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+wang2023-C32	wang2023	wang2023	islet	Beta	beta-1; beta-2	T2D_vs_control	up	de_gene	de_pseudobulk	ok	T2D vs non-diabetic	False
+wang2023-C33	wang2023	wang2023	islet	Beta	beta-1; beta-2	T2D_vs_control	NA	de_pathway	geneset_shift	ok	T2D vs non-diabetic	False
+wang2023-C34	wang2023	wang2023	islet	Beta	beta-1	within	enriched	genetic_enrichment	genetic_enrichment	ok	within cells / between clusters	False
+wang2023-C35	wang2023	wang2023	islet	Beta	beta-2	within	enriched	genetic_enrichment	genetic_enrichment	ok	within cells / between clusters	False
+wang2023-C36	wang2023	wang2023	islet	Beta	beta-1; beta-2	T2D_vs_control	NA	genetic_enrichment	genetic_enrichment	ok	T2D vs non-diabetic	False
+wang2023-C37	wang2023	wang2023	islet	Beta	beta-1	within	enriched	genetic_enrichment	genetic_enrichment	ok	within cells / between clusters	False
+wang2023-C38	wang2023	wang2023	islet	Beta	beta-2	within	enriched	genetic_enrichment	genetic_enrichment	ok	within cells / between clusters	False
+wang2023-C39	wang2023	wang2023	islet	Beta	beta-1	within	NA	genetic_enrichment	not_testable	not_testable	within cells / between clusters	False
 xin2016-C01	xin2016	xin2016		Alpha; Beta; Delta; PP		within	exists	state_existence	state_signature	no dataset	within cells / between clusters	False
 xin2016-C02	xin2016	xin2016		Alpha; Beta; Delta; PP		T2D_vs_control	NA	de_gene	de_pseudobulk	no dataset	T2D vs non-diabetic	False
 xin2016-C03	xin2016	xin2016		Alpha; Beta; Delta; PP		T2D_vs_control	NA	other	not_testable	no dataset	T2D vs non-diabetic	False

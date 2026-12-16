@@ -4,12 +4,9 @@
   quote: found genes positively- or negatively-associated with β-cell exocytotic capacity
   location: Fig. 2B-D; Supp Table S2; Results
   centrality: headline
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: other
   direction: NA
@@ -43,12 +40,9 @@
   quote: we observed significant reduction of the exocytotic responses after knock-down
   location: Fig. 2E; Supp Tables S3, S4; Results
   centrality: main
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: other
   direction: down
@@ -73,12 +67,9 @@
   quote: We obtained significant correlations between the experimentally measured patch-clamp parameters and the predictions
   location: Fig. 3C-E; Supp Table S5; Results
   centrality: headline
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: other
   direction: NA
@@ -98,12 +89,9 @@
   quote: RBP4+ β-cells have decreased exocytosis and Na+ currents
   location: Fig. 4A; Results
   centrality: main
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: RBP4+ beta
   claim_type: other
   direction: down
@@ -124,12 +112,9 @@
   quote: RBP4+ β-cells also have significantly reduced expression of key regulators of stimulus-secretion coupling
   location: Fig. 4B; Results
   centrality: secondary
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: RBP4+ beta
   claim_type: state_existence
   direction: down
@@ -153,12 +138,9 @@
   quote: showed reduced insulin content and secretion
   location: Fig. 5A; Results
   centrality: secondary
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - All
+  modality: scRNA
+  region: islet
+  cell_type: All
   cell_state: ''
   claim_type: other
   direction: down
@@ -178,12 +160,9 @@
   quote: impaired β-cell exocytosis
   location: Fig. 5B; Supp Fig 5A; Results
   centrality: headline
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: other
   direction: down
@@ -203,12 +182,9 @@
   quote: genes that positively correlate with exocytosis in β-cells from ND are up-regulated in T2D
   location: Fig. 5C; Supp Table S2; Results
   centrality: headline
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: de_pathway
   direction: up
@@ -228,12 +204,9 @@
   quote: genes that negatively correlate with exocytosis in β-cells from ND had reduced expression in T2D
   location: Fig. 5C; Supp Table S2; Results
   centrality: main
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: de_pathway
   direction: down
@@ -253,12 +226,9 @@
   quote: this transcriptomic shift is also observed in β-cells from obese ND individuals
   location: Supp Fig 5B; Results
   centrality: secondary
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: de_pathway
   direction: NA
@@ -278,12 +248,9 @@
   quote: we found ETV1 to be significantly enriched in β-cells from donors with T2D
   location: Fig. 5D,F; Results
   centrality: main
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: de_gene
   direction: up
@@ -304,12 +271,9 @@
   quote: known regulators of immune and inflammatory pathways like NFKBIA, IL6R and IRAK1
   location: Fig. 5D-F; Supp Fig 5D; Results
   centrality: secondary
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: de_gene
   direction: up
@@ -334,12 +298,9 @@
   quote: the dysfunction in T2D is related to immune response, cell cycle pathways
   location: Fig. 5E; Supp Fig 5C; Results
   centrality: main
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: other
   direction: NA
@@ -359,12 +320,9 @@
   quote: increased ETV1 mRNA levels associated with reduced β-cell exocytosis
   location: Fig. 5D; Supp Fig 5E,F; Results
   centrality: main
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: other
   direction: NA
@@ -385,12 +343,9 @@
   quote: knock-down of ETV1 rescued exocytosis in β-cells from donors with T2D
   location: Fig. 5H; Supp Fig 5G; Results
   centrality: main
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: other
   direction: up
@@ -411,12 +366,9 @@
   quote: a subset of cells showed enrichment of regulators of α-cell maturation (LOXL4, MAFB, ARX)
   location: Fig. 6E; Supp Fig 6A,B; Results
   centrality: secondary
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Alpha
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
   cell_state: alpha subset (maturation / ER-stress signature)
   claim_type: state_existence
   direction: exists
@@ -446,12 +398,9 @@
   quote: an enrichment for pancreatic polypeptide-secreting γ-cells and ductal cells
   location: Fig. 7A,B; Supp Fig 7C; Results
   centrality: secondary
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - PP
+  modality: scRNA
+  region: islet
+  cell_type: PP
   cell_state: ''
   claim_type: composition
   direction: up
@@ -471,12 +420,9 @@
   quote: an enrichment for pancreatic polypeptide-secreting γ-cells and ductal cells
   location: Fig. 7A,B; Supp Fig 7C; Results
   centrality: secondary
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Ductal
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
   cell_state: ''
   claim_type: composition
   direction: up
@@ -496,12 +442,9 @@
   quote: appeared to maintain equivalent expression of hallmark β-cell genes (INS, PDX1, MAFB)
   location: Fig. 7C; Results
   centrality: secondary
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: de_gene
   direction: NA
@@ -524,12 +467,9 @@
   quote: decreased expression of RBP4 and FFAR4
   location: Fig. 7D; Supp Table S7; Results
   centrality: main
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: de_gene
   direction: down
@@ -551,12 +491,9 @@
   quote: transcript enrichment of genes related to immune activation and allograft rejection (HLA-DMA, FAS)
   location: Fig. 7D,E; Supp Table S7; Results
   centrality: main
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: de_gene
   direction: up
@@ -578,12 +515,9 @@
   quote: In α-cells from donors with T1D we found increased NKX6.1 and decreased NKX2.2 mRNA
   location: Fig. 7C; Supp Fig 7E; Results
   centrality: secondary
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Alpha
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
   cell_state: ''
   claim_type: de_gene
   direction: NA
@@ -605,12 +539,9 @@
   quote: transcript enrichment of mucin (MUC) and other genes typically associated with ductal cells
   location: Fig. 7C,D; Supp Table S7; Results
   centrality: secondary
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Alpha
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
   cell_state: ''
   claim_type: de_gene
   direction: up

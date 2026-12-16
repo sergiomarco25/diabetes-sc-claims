@@ -238,9 +238,7 @@
   centrality: main
   modality: scRNA
   region: islet
-  cell_type:
-  - Beta
-  - Delta
+  cell_type: Beta; Delta
   cell_state: ''
   claim_type: state_existence
   direction: exists
@@ -286,9 +284,7 @@
   centrality: secondary
   modality: scRNA
   region: islet
-  cell_type:
-  - Alpha
-  - PP
+  cell_type: Alpha; PP
   cell_state: ''
   claim_type: state_existence
   direction: enriched
@@ -311,9 +307,7 @@
   centrality: secondary
   modality: scRNA
   region: islet
-  cell_type:
-  - Beta
-  - Delta
+  cell_type: Beta; Delta
   cell_state: ''
   claim_type: state_existence
   direction: exists
@@ -337,9 +331,7 @@
   centrality: secondary
   modality: scRNA
   region: islet
-  cell_type:
-  - Beta
-  - Alpha
+  cell_type: Beta; Alpha
   cell_state: ''
   claim_type: state_existence
   direction: enriched
@@ -369,9 +361,7 @@
   centrality: main
   modality: scRNA
   region: islet
-  cell_type:
-  - Beta
-  - Delta
+  cell_type: Beta; Delta
   cell_state: ''
   claim_type: genetic_enrichment
   direction: enriched

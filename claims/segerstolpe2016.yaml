@@ -375,9 +375,7 @@
   centrality: secondary
   modality: scRNA
   region: islet
-  cell_type:
-  - Alpha
-  - PP
+  cell_type: Alpha; PP
   cell_state: ''
   claim_type: state_existence
   direction: enriched
@@ -401,9 +399,7 @@
   centrality: secondary
   modality: scRNA
   region: islet
-  cell_type:
-  - Delta
-  - Ductal
+  cell_type: Delta; Ductal
   cell_state: ''
   claim_type: state_existence
   direction: enriched
@@ -452,9 +448,7 @@
   centrality: secondary
   modality: scRNA
   region: islet
-  cell_type:
-  - Acinar
-  - Ductal
+  cell_type: Acinar; Ductal
   cell_state: ''
   claim_type: state_existence
   direction: enriched
@@ -532,9 +526,7 @@
   centrality: secondary
   modality: scRNA
   region: islet
-  cell_type:
-  - Mast cells
-  - Immune (other)
+  cell_type: Mast cells; Immune (other)
   cell_state: ''
   claim_type: state_existence
   direction: exists
@@ -658,11 +650,7 @@
   centrality: main
   modality: scRNA
   region: islet
-  cell_type:
-  - Alpha
-  - Beta
-  - Delta
-  - PP
+  cell_type: Alpha; Beta; Delta; PP
   cell_state: ''
   claim_type: clinical_association
   direction: associated_pos
@@ -708,11 +696,7 @@
   centrality: secondary
   modality: scRNA
   region: islet
-  cell_type:
-  - Alpha
-  - Beta
-  - Delta
-  - Ductal
+  cell_type: Alpha; Beta; Delta; Ductal
   cell_state: ''
   claim_type: clinical_association
   direction: associated_pos
@@ -735,12 +719,7 @@
   centrality: secondary
   modality: scRNA
   region: islet
-  cell_type:
-  - Alpha
-  - Beta
-  - PP
-  - Delta
-  - Ductal
+  cell_type: Alpha; Beta; PP; Delta; Ductal
   cell_state: ''
   claim_type: clinical_association
   direction: associated_neg
@@ -763,9 +742,7 @@
   centrality: secondary
   modality: scRNA
   region: islet
-  cell_type:
-  - Beta
-  - Delta
+  cell_type: Beta; Delta
   cell_state: ''
   claim_type: state_existence
   direction: enriched

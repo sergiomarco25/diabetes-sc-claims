@@ -4,12 +4,9 @@
   quote: Relative beta cell numbers were significantly reduced in T2D compared with nondiabetic donor islets
   location: Fig. 1d; Results 'T2D affects chromatin state in beta cells'
   centrality: main
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: composition
   direction: down
@@ -29,12 +26,9 @@
   quote: relative alpha cell numbers were increased
   location: Fig. 1d; Results 'T2D affects chromatin state in beta cells'
   centrality: main
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Alpha
+  modality: snATAC
+  region: islet
+  cell_type: Alpha
   cell_state: ''
   claim_type: composition
   direction: up
@@ -54,13 +48,9 @@
   quote: relative delta or gamma cell numbers were similar between groups
   location: Fig. 1d; Results
   centrality: secondary
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Delta
-  - PP
+  modality: snATAC
+  region: islet
+  cell_type: Delta; PP
   cell_state: ''
   claim_type: composition
   direction: NA
@@ -80,12 +70,9 @@
   quote: 3,097 and 3,614 cCREs gained and lost accessibility in T2D, respectively
   location: Fig. 1e; Supplementary Table 3a; Results
   centrality: headline
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: chromatin
   direction: up
@@ -105,12 +92,9 @@
   quote: 3,097 and 3,614 cCREs gained and lost accessibility in T2D, respectively
   location: Fig. 1e; Supplementary Table 3a; Results
   centrality: headline
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: chromatin
   direction: down
@@ -130,12 +114,9 @@
   quote: showed consistent changes in an independent cohort
   location: Extended Data Fig. 3; Results
   centrality: secondary
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: chromatin
   direction: NA
@@ -155,12 +136,9 @@
   quote: No beta cell differential cCREs were identified between nondiabetic and pre-T2D donors
   location: Supplementary Table 3b-h; Results
   centrality: main
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: chromatin
   direction: NA
@@ -180,12 +158,9 @@
   quote: 92% of cCREs that gained
   location: Fig. 1e; Results
   centrality: secondary
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: ''
   claim_type: chromatin
   direction: associated_pos
@@ -205,14 +180,9 @@
   quote: We found no or very few regulated cCREs
   location: Extended Data Fig. 4; Supplementary Table 4; Results
   centrality: secondary
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Alpha
-  - Delta
-  - PP
+  modality: snATAC
+  region: islet
+  cell_type: Alpha; Delta; PP
   cell_state: ''
   claim_type: chromatin
   direction: NA
@@ -232,12 +202,9 @@
   quote: two beta cell subtypes that change in abundance in T2D
   location: Fig. 2b,c; Supplementary Table 5; Results 'Machine learning identifies two beta cell subtypes'
   centrality: headline
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-1; beta-2
   claim_type: state_existence
   direction: exists
@@ -257,13 +224,9 @@
   quote: alpha and delta cells from nondiabetic, pre-T2D and T2D donors are indistinguishable
   location: Extended Data Fig. 5f-i; Results
   centrality: secondary
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Alpha
-  - Delta
+  modality: snATAC
+  region: islet
+  cell_type: Alpha; Delta
   cell_state: ''
   claim_type: chromatin
   direction: NA
@@ -283,12 +246,9 @@
   quote: beta-2 cells were the more abundant subtype in T2D
   location: Fig. 2b,c; Results
   centrality: headline
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-2
   claim_type: state_enrichment
   direction: enriched
@@ -309,12 +269,9 @@
   quote: beta-1 cells were the predominant subtype in the nondiabetic state
   location: Fig. 2b,c; Results
   centrality: main
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-1
   claim_type: state_enrichment
   direction: depleted
@@ -334,12 +291,9 @@
   quote: the subtype shift mostly occurred between pre-T2D and T2D
   location: Fig. 2c; Results
   centrality: main
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-2
   claim_type: state_enrichment
   direction: enriched
@@ -359,12 +313,9 @@
   quote: beta-2 cell abundance positively correlated with hemoglobin A1c
   location: Fig. 2d; Results
   centrality: main
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-2
   claim_type: clinical_association
   direction: associated_pos
@@ -384,12 +335,9 @@
   quote: unrelated to sex, body mass index (BMI) or the islet index
   location: Extended Data Fig. 6a-d; Results
   centrality: secondary
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-2
   claim_type: clinical_association
   direction: NA
@@ -409,12 +357,9 @@
   quote: higher expression and chromatin accessibility in beta-2 cells compared with beta-1 cells
   location: Fig. 3b,c; Supplementary Table 6a; Results
   centrality: main
-  modality:
-  - multiome-RNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: multiome-RNA
+  region: islet
+  cell_type: Beta
   cell_state: beta-2 vs beta-1
   claim_type: de_gene
   direction: up
@@ -438,12 +383,9 @@
   quote: Beta-1 cells expressed higher levels of the TFs HNF1A and HNF4A
   location: Fig. 3b,c; Supplementary Table 6b; Results
   centrality: main
-  modality:
-  - multiome-RNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: multiome-RNA
+  region: islet
+  cell_type: Beta
   cell_state: beta-1 vs beta-2
   claim_type: de_gene
   direction: up
@@ -465,13 +407,9 @@
   quote: promoter chromatin accessibility and expression were higher in beta-1 cells than in beta-2 cells
   location: Extended Data Fig. 9c-f; Results
   centrality: secondary
-  modality:
-  - multiome-RNA
-  - multiome-ATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: multiome-RNA; multiome-ATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-1 vs beta-2
   claim_type: de_gene
   direction: NA
@@ -496,12 +434,9 @@
   quote: HNF1A and HNF4A motifs were enriched at cCREs with higher accessibility in beta-1 cells
   location: Fig. 3d; Supplementary Table 7; Results
   centrality: secondary
-  modality:
-  - multiome-ATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: multiome-ATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-1 vs beta-2
   claim_type: chromatin
   direction: enriched
@@ -523,12 +458,9 @@
   quote: NEUROD1, E2A and NF1 motifs were enriched at cCREs more accessible in beta-2 cells
   location: Fig. 3d; Supplementary Table 7; Results
   centrality: secondary
-  modality:
-  - multiome-ATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: multiome-ATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-2 vs beta-1
   claim_type: chromatin
   direction: enriched
@@ -551,12 +483,9 @@
   quote: We further validated the beta cell subtypes using human islet single-cell RNA sequencing
   location: Extended Data Fig. 8a-i; Results
   centrality: main
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: beta-1; beta-2
   claim_type: state_existence
   direction: exists
@@ -577,12 +506,9 @@
   quote: higher exocytosis in beta-2 cells than in beta-1 cells in high glucose
   location: Fig. 3e-g; Results
   centrality: main
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: beta-2 vs beta-1
   claim_type: other
   direction: up
@@ -602,12 +528,9 @@
   quote: gene modules positively and negatively regulated by HNF1A, HNF4A and HNF4G
   location: Fig. 4b,c; Supplementary Table 8; Results
   centrality: main
-  modality:
-  - multiome-RNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: multiome-RNA
+  region: islet
+  cell_type: Beta
   cell_state: beta-1 vs beta-2
   claim_type: de_pathway
   direction: up
@@ -632,12 +555,9 @@
   quote: gene modules positively and negatively regulated by NEUROD1, NFIA and TCF4
   location: Fig. 4b,c; Supplementary Table 8; Results
   centrality: main
-  modality:
-  - multiome-RNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: multiome-RNA
+  region: islet
+  cell_type: Beta
   cell_state: beta-2 vs beta-1
   claim_type: de_pathway
   direction: up
@@ -663,12 +583,9 @@
   quote: beta-1 and beta-2 cells both exhibited decreased exocytosis in T2D compared with pre-T2D donors
   location: Fig. 5a,b; Results
   centrality: main
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: beta-1; beta-2
   claim_type: other
   direction: down
@@ -688,12 +605,9 @@
   quote: There was no difference in exocytosis at stimulatory glucose between nondiabetic and pre-T2D donors
   location: Fig. 5a,b; Results
   centrality: secondary
-  modality:
-  - scRNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: scRNA
+  region: islet
+  cell_type: Beta
   cell_state: beta-1; beta-2
   claim_type: other
   direction: NA
@@ -713,12 +627,9 @@
   quote: differentially accessible cCREs in beta-1 and beta-2 cells between nondiabetic, pre-T2D and T2D donors
   location: Extended Data Fig. 10a,b; Supplementary Table 9; Results
   centrality: secondary
-  modality:
-  - multiome-ATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: multiome-ATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-1; beta-2
   claim_type: chromatin
   direction: NA
@@ -738,12 +649,9 @@
   quote: TFs downregulated (XBP1 and ELF3) and upregulated (ETV6, TFEB and ATF6) in T2D
   location: Fig. 5c,d,g; Extended Data Fig. 10e-g; Results
   centrality: main
-  modality:
-  - multiome-RNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: multiome-RNA
+  region: islet
+  cell_type: Beta
   cell_state: beta-1; beta-2
   claim_type: de_gene
   direction: NA
@@ -768,12 +676,9 @@
   quote: T2D-downregulated modules included genes encoding mitochondrial electron transport chain proteins
   location: Fig. 5c-e; Extended Data Fig. 10c,d; Results
   centrality: main
-  modality:
-  - multiome-RNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: multiome-RNA
+  region: islet
+  cell_type: Beta
   cell_state: beta-1; beta-2
   claim_type: de_gene
   direction: down
@@ -800,12 +705,9 @@
   quote: Gene modules with increased expression in T2D included negative regulators of cAMP signaling
   location: Fig. 5c,d,f; Results
   centrality: main
-  modality:
-  - multiome-RNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: multiome-RNA
+  region: islet
+  cell_type: Beta
   cell_state: beta-1; beta-2
   claim_type: de_gene
   direction: up
@@ -827,12 +729,9 @@
   quote: upregulation of regulators of insulin secretion, including KATP channel subunits (ABCC9)
   location: Fig. 5c,d,f; Results
   centrality: secondary
-  modality:
-  - multiome-RNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: multiome-RNA
+  region: islet
+  cell_type: Beta
   cell_state: beta-1; beta-2
   claim_type: de_gene
   direction: up
@@ -857,12 +756,9 @@
   quote: protein translation and protein quality control, cAMP signaling, oxidative phosphorylation
   location: Fig. 5c,d; Extended Data Fig. 10c,d; Supplementary Table 11; Results
   centrality: secondary
-  modality:
-  - multiome-RNA
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: multiome-RNA
+  region: islet
+  cell_type: Beta
   cell_state: beta-1; beta-2
   claim_type: de_pathway
   direction: NA
@@ -882,12 +778,9 @@
   quote: We observed enrichment of T2D risk variants in cCREs with increased activity
   location: Fig. 6a; Results
   centrality: headline
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-1
   claim_type: genetic_enrichment
   direction: enriched
@@ -907,12 +800,9 @@
   quote: We observed enrichment of T2D risk variants in cCREs with increased activity
   location: Fig. 6a; Results
   centrality: headline
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-2
   claim_type: genetic_enrichment
   direction: enriched
@@ -932,12 +822,9 @@
   quote: We did not observe significant enrichment of these cCREs for T2D risk variants
   location: Fig. 6 text; Results
   centrality: secondary
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-1; beta-2
   claim_type: genetic_enrichment
   direction: NA
@@ -957,12 +844,9 @@
   quote: significant enrichment for cCREs defining beta-1 identity bound by HNF4A and HNF4G
   location: Fig. 6b; Results
   centrality: main
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-1
   claim_type: genetic_enrichment
   direction: enriched
@@ -985,12 +869,9 @@
   quote: significant enrichment for cCREs defining beta-2 identity bound by TCF4, NEUROD1 and NFIA
   location: Fig. 6b; Results
   centrality: main
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-2
   claim_type: genetic_enrichment
   direction: enriched
@@ -1013,12 +894,9 @@
   quote: T2D risk alleles were significantly more likely to reduce beta-1 accessibility than expected
   location: Fig. 6c; Supplementary Table 12; Results
   centrality: secondary
-  modality:
-  - snATAC
-  region:
-  - islet
-  cell_type:
-  - Beta
+  modality: snATAC
+  region: islet
+  cell_type: Beta
   cell_state: beta-1
   claim_type: genetic_enrichment
   direction: NA

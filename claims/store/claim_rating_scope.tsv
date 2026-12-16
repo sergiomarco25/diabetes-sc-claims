@@ -1,0 +1,229 @@
+claim_id	facet	target	family	verdict	certainty	k_tests	k_cohorts	score	score_loo_min	score_loo_max	score_pivot	n_for	n_against	est	lo	hi	reasons
+bandesh2026-C01	species	mouse: high-fat diet	effect	Likely not	Very low	1	1	16.5	16.5	16.5		0	0	-0.6738	-1.5617	0.2142	imprecision: 1 test(s), 21 donor units
+bandesh2026-C01	species	mouse: streptozotocin	effect	Likely supported	Very low	1	1	91.6	91.6	91.6		1	0	1.6983	0.1935	3.2031	imprecision: 1 test(s), 11 donor units
+bandesh2026-C03	species	mouse: high-fat diet	effect	Likely supported	Very low	1	1	81.0	81.0	81.0		0	0	0.6111	-0.2727	1.4949	imprecision: 1 test(s), 21 donor units
+bandesh2026-C03	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	79.5	79.5	79.5		0	0	0.8794	-0.4974	2.2563	imprecision: 1 test(s), 11 donor units
+bandesh2026-C05	species	mouse: high-fat diet	effect	Likely not	Very low	1	1	14.4	14.4	14.4		1	0	0.8304	-0.0696	1.7305	imprecision: 1 test(s), 21 donor units
+bandesh2026-C05	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	9.9	9.9	9.9		0	1	1.5255	0.0534	2.9976	imprecision: 1 test(s), 11 donor units
+bandesh2026-C06	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	8.5	8.5	8.5		0	1	1.6983	0.1935	3.2031	imprecision: 1 test(s), 11 donor units
+bandesh2026-C09	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	35.6	35.6	35.6		0	0	-0.235	-1.1022	0.6322	imprecision: 1 test(s), 21 donor units
+bandesh2026-C09	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	76.2	76.2	76.2		0	0	0.7665	-0.6271	2.1601	imprecision: 1 test(s), 10 donor units
+bandesh2026-C10	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	50.6	50.6	50.6		0	0	0.0157	-0.8486	0.88	imprecision: 1 test(s), 21 donor units
+bandesh2026-C10	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	38.2	38.2	38.2		0	0	-0.2972	-1.656	1.0616	imprecision: 1 test(s), 10 donor units
+bandesh2026-C15	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+bandesh2026-C15	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+bandesh2026-C15	species	STZ, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 7 donor units
+bandesh2026-C15	species	db/db, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+bandesh2026-C16	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+bandesh2026-C16	species	NOD, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 9 donor units
+bandesh2026-C16	species	STZ, within cases	pattern	Inconclusive	Very low	2	2	50.0	25.0	75.0	chen2020stz	0	0				imprecision: 2 test(s), 24 donor units
+bandesh2026-C16	species	db/db, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+bandesh2026-C21	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	54.4	54.4	54.4		0	0	0.0783	-0.7863	0.9429	imprecision: 1 test(s), 21 donor units
+bandesh2026-C21	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	55.4	55.4	55.4		0	0	0.1452	-1.2088	1.4992	imprecision: 1 test(s), 10 donor units
+bandesh2026-C22	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	61.9	61.9	61.9		0	0	0.2037	-0.6628	1.0702	imprecision: 1 test(s), 21 donor units
+bandesh2026-C22	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	28.0	28.0	28.0		0	0	-0.6016	-1.9796	0.7764	imprecision: 1 test(s), 10 donor units
+bandesh2026-C23	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	72.3	72.3	72.3		0	0	-0.329	-1.199	0.5409	imprecision: 1 test(s), 21 donor units
+bandesh2026-C23	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	75.8	75.8	75.8		0	0	-0.2972	-1.656	1.0616	imprecision: 1 test(s), 10 donor units
+bandesh2026-C26	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	23.3	23.3	23.3		0	0	-0.4857	-1.3624	0.3909	imprecision: 1 test(s), 21 donor units
+bandesh2026-C26	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	13.4	13.4	13.4		0	0	-1.2655	-2.7274	0.1963	imprecision: 1 test(s), 10 donor units
+bandesh2026-C27	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	46.7	46.7	46.7		0	0	-0.047	-0.9114	0.8174	imprecision: 1 test(s), 21 donor units
+bandesh2026-C27	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	56.8	56.8	56.8		0	0	0.181	-1.1739	1.5358	imprecision: 1 test(s), 10 donor units
+bandesh2026-C29	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	57.4	57.4	57.4		0	0	0.1281	-0.737	0.9933	imprecision: 1 test(s), 21 donor units
+bandesh2026-C29	species	mouse: streptozotocin	effect	Likely supported	Very low	1	1	88.1	88.1	88.1		0	0	1.3982	-0.0867	2.8831	imprecision: 1 test(s), 10 donor units
+bandesh2026-C30	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	54.4	54.4	54.4		0	0	0.0783	-0.7863	0.9429	imprecision: 1 test(s), 21 donor units
+bandesh2026-C30	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	38.2	38.2	38.2		0	0	-0.2972	-1.656	1.0616	imprecision: 1 test(s), 10 donor units
+bandesh2026-C31	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	76.1	76.1	76.1		0	0	0.4857	-0.3909	1.3624	imprecision: 1 test(s), 21 donor units
+bandesh2026-C31	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	66.5	66.5	66.5		0	0	0.4475	-0.9192	1.8142	imprecision: 1 test(s), 10 donor units
+bandesh2026-C32	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	60.0	60.0	60.0		0	0	0.1724	-0.6935	1.0382	imprecision: 1 test(s), 21 donor units
+bandesh2026-C32	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	-0.0	-1.3525	1.3525	imprecision: 1 test(s), 10 donor units
+bandesh2026-C35	species	mouse: high-fat diet	effect	Likely not	Very low	1	1	19.2	19.2	19.2		0	0	-0.5914	-1.474	0.2912	imprecision: 1 test(s), 21 donor units
+bandesh2026-C35	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	10.7	10.7	10.7		0	0	-1.4857	-2.9868	0.0154	imprecision: 1 test(s), 10 donor units
+bandesh2026-C36	species	mouse: high-fat diet	effect	Likely supported	Very low	1	1	92.2	92.2	92.2		0	0	1.1212	0.1928	2.0496	imprecision: 1 test(s), 21 donor units
+bandesh2026-C36	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	16.7	16.7	16.7		0	0	-1.0636	-2.4942	0.367	imprecision: 1 test(s), 10 donor units
+bandesh2026-C37	species	mouse: high-fat diet	effect	Likely supported	Very low	1	1	94.8	94.8	94.8		0	0	1.3992	0.4369	2.3615	imprecision: 1 test(s), 21 donor units
+bandesh2026-C37	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	10.2	10.2	10.2		0	0	-1.533	-3.0432	-0.0228	imprecision: 1 test(s), 10 donor units
+camunassoler2020-C05	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+camunassoler2020-C05	species	STZ, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 17 donor units
+camunassoler2020-C05	species	db/db, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+camunassoler2020-C11	species	mouse: high-fat diet	effect	Likely supported	Very low	1	1	86.2	86.2	86.2		0	0	0.7866	-0.1098	1.683	imprecision: 1 test(s), 21 donor units
+camunassoler2020-C11	species	mouse: streptozotocin	effect	Likely supported	Very low	1	1	94.4	94.4	94.4		1	0	2.297	0.6109	3.983	imprecision: 1 test(s), 10 donor units
+camunassoler2020-C12	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	32.2	32.2	32.2		0	0	-0.2977	-1.1667	0.5712	imprecision: 1 test(s), 21 donor units
+camunassoler2020-C12	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	32.9	32.9	32.9		0	0	-0.4475	-1.8142	0.9192	imprecision: 1 test(s), 10 donor units
+camunassoler2020-C16	species	HFD, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 21 donor units
+camunassoler2020-C16	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+camunassoler2020-C16	species	STZ, within cases	pattern	Likely not	Very low	2	2	12.5	25.0	25.0	chen2020stz	0	0				imprecision: 2 test(s), 23 donor units
+camunassoler2020-C16	species	db/db, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 8 donor units
+camunassoler2020-C17	species	mouse: NOD	effect	Likely not	Very low	1	1	15.4	15.4	15.4		0	0	-1.1797	-2.669	0.3095	imprecision: 1 test(s), 9 donor units
+camunassoler2020-C17	species	mouse: streptozotocin	effect	Likely supported	Very low	1	1	91.6	91.6	91.6		1	0	1.6983	0.1935	3.2031	imprecision: 1 test(s), 11 donor units
+camunassoler2020-C18	species	mouse: NOD	effect	Inconclusive	Very low	1	1	23.3	23.3	23.3		0	0	-0.7933	-2.2269	0.6403	imprecision: 1 test(s), 9 donor units
+camunassoler2020-C18	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	32.2	32.2	32.2		0	0	-0.4599	-1.8006	0.8809	imprecision: 1 test(s), 11 donor units
+camunassoler2020-C19	species	mouse: NOD	effect	Likely supported	Very low	1	1	83.6	83.6	83.6		0	0	0.9779	-0.4798	2.4356	imprecision: 1 test(s), 9 donor units
+camunassoler2020-C19	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	75.0	75.0	75.0		0	0	0.1452	-1.2088	1.4992	imprecision: 1 test(s), 10 donor units
+camunassoler2020-C20	species	mouse: NOD	effect	Likely supported	Very low	1	1	80.5	80.5	80.5		0	0	0.9779	-0.4798	2.4356	imprecision: 1 test(s), 9 donor units
+camunassoler2020-C20	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	9.1	9.1	9.1		0	1	-1.652	-3.1861	-0.1179	imprecision: 1 test(s), 10 donor units
+camunassoler2020-C21	species	mouse: NOD	effect	Inconclusive	Very low	1	1	71.5	71.5	71.5		0	0	0.6195	-0.7956	2.0347	imprecision: 1 test(s), 9 donor units
+camunassoler2020-C21	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	55.5	55.5	55.5		0	0	0.1493	-1.2048	1.5034	imprecision: 1 test(s), 10 donor units
+camunassoler2020-C22	species	mouse: NOD	effect	Inconclusive	Very low	1	1	75.9	75.9	75.9		0	0	0.2589	-1.1322	1.65	imprecision: 1 test(s), 9 donor units
+camunassoler2020-C23	species	mouse: NOD	effect	Likely supported	Very low	1	1	94.2	94.2	94.2		1	0	2.4288	0.6456	4.212	imprecision: 1 test(s), 9 donor units
+elgamal2023-C01	species	mouse: NOD	effect	Inconclusive	Very low	1	1	23.3	23.3	23.3		0	0	-0.7933	-2.2269	0.6403	imprecision: 1 test(s), 9 donor units
+elgamal2023-C01	species	mouse: streptozotocin	effect	Likely supported	Very low	1	1	91.6	91.6	91.6		1	0	1.6983	0.1935	3.2031	imprecision: 1 test(s), 11 donor units
+elgamal2023-C02	species	mouse: high-fat diet	effect	Likely not	Very low	1	1	18.2	18.2	18.2		1	0	0.6738	-0.2142	1.5617	imprecision: 1 test(s), 21 donor units
+elgamal2023-C02	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	8.7	8.7	8.7		0	1	-1.6983	-3.2031	-0.1935	imprecision: 1 test(s), 11 donor units
+elgamal2023-C03	species	mouse: NOD	effect	Likely not	Very low	1	1	18.6	18.6	18.6		1	0	0.7933	-0.6403	2.2269	imprecision: 1 test(s), 9 donor units
+elgamal2023-C04	species	mouse: NOD	effect	Inconclusive	Very low	1	1	49.7	49.7	49.7		0	0	0.0	-1.3859	1.3859	imprecision: 1 test(s), 9 donor units
+elgamal2023-C04	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	79.5	79.5	79.5		0	0	0.8794	-0.4974	2.2563	imprecision: 1 test(s), 11 donor units
+elgamal2023-C05	species	mouse: high-fat diet	effect	Likely supported	Very low	1	1	81.0	81.0	81.0		0	0	0.6111	-0.2727	1.4949	imprecision: 1 test(s), 21 donor units
+elgamal2023-C05	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	79.5	79.5	79.5		0	0	0.8794	-0.4974	2.2563	imprecision: 1 test(s), 11 donor units
+elgamal2023-C06	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+elgamal2023-C06	species	NOD, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 9 donor units
+elgamal2023-C06	species	STZ, within cases	pattern	Likely not	Very low	2	2	12.5	25.0	25.0	chen2020stz	0	0				imprecision: 2 test(s), 24 donor units
+elgamal2023-C06	species	db/db, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 8 donor units
+elgamal2023-C12	species	mouse: NOD	effect	Likely supported	Very low	1	1	80.5	80.5	80.5		0	0	0.9779	-0.4798	2.4356	imprecision: 1 test(s), 9 donor units
+elgamal2023-C12	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	8.4	8.4	8.4		0	0	-1.7313	-3.2821	-0.1805	imprecision: 1 test(s), 10 donor units
+elgamal2023-C15	species	mouse: NOD	effect	Inconclusive	Very low	1	1	52.9	52.9	52.9		0	0	0.0846	-1.3019	1.4711	imprecision: 1 test(s), 9 donor units
+elgamal2023-C15	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	23.3	23.3	23.3		0	0	-0.7665	-2.1601	0.6271	imprecision: 1 test(s), 10 donor units
+elgamal2023-C17	species	mouse: NOD	effect	Inconclusive	Very low	1	1	77.2	77.2	77.2		0	0	0.4252	-0.9746	1.825	imprecision: 1 test(s), 9 donor units
+elgamal2023-C20	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	61.9	61.9	61.9		0	0	0.2037	-0.6628	1.0702	imprecision: 1 test(s), 21 donor units
+elgamal2023-C20	species	mouse: streptozotocin	effect	Likely supported	Very low	1	1	90.7	90.7	90.7		1	0	1.652	0.1179	3.1861	imprecision: 1 test(s), 10 donor units
+fasolino2022-C01	species	mouse: NOD	effect	Inconclusive	Very low	1	1	23.3	23.3	23.3		0	0	-0.7933	-2.2269	0.6403	imprecision: 1 test(s), 9 donor units
+fasolino2022-C01	species	mouse: streptozotocin	effect	Likely supported	Very low	1	1	91.6	91.6	91.6		1	0	1.6983	0.1935	3.2031	imprecision: 1 test(s), 11 donor units
+fasolino2022-C02	species	mouse: NOD	effect	Likely supported	Very low	1	1	80.5	80.5	80.5		0	0	0.9779	-0.4798	2.4356	imprecision: 1 test(s), 9 donor units
+fasolino2022-C02	species	mouse: streptozotocin	effect	Likely supported	Very low	1	1	82.5	82.5	82.5		0	0	1.0162	-0.377	2.4095	imprecision: 1 test(s), 11 donor units
+fasolino2022-C03	species	mouse: NOD	effect	Inconclusive	Very low	1	1	23.3	23.3	23.3		0	0	-0.7933	-2.2269	0.6403	imprecision: 1 test(s), 9 donor units
+fasolino2022-C03	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	32.2	32.2	32.2		0	0	-0.4599	-1.8006	0.8809	imprecision: 1 test(s), 11 donor units
+fasolino2022-C12	species	mouse: NOD	effect	Inconclusive	Very low	1	1	51.4	51.4	51.4		0	0	0.0436	-1.3425	1.4297	imprecision: 1 test(s), 9 donor units
+fasolino2022-C12	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	6.2	6.2	6.2		0	0	-2.1189	-3.7595	-0.4782	imprecision: 1 test(s), 10 donor units
+fasolino2022-C13	species	mouse: NOD	effect	Inconclusive	Very low	1	1	51.4	51.4	51.4		0	0	0.0436	-1.3425	1.4297	imprecision: 1 test(s), 9 donor units
+fasolino2022-C14	species	mouse: NOD	effect	Likely supported	Very low	1	1	90.8	90.8	90.8		0	0	1.752	0.147	3.357	imprecision: 1 test(s), 9 donor units
+fasolino2022-C30	species	mouse: NOD	effect	Likely not	Very low	1	1	4.4	4.4	4.4		0	1	-3.0	-4.96	-1.04	imprecision: 1 test(s), 9 donor units
+fasolino2022-C34	species	mouse: NOD	effect	Likely not	Very low	1	1	15.4	15.4	15.4		0	0	-1.1797	-2.669	0.3095	imprecision: 1 test(s), 9 donor units
+hrovatin2023-C01	species	T2D, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 42 donor units
+hrovatin2023-C02	species	T1D, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 24 donor units
+hrovatin2023-C02	species	T2D, within cases	pattern	Likely not	Low	2	2	12.5	25.0	25.0	bandesh2026	0	0				imprecision: 57 donor units
+hrovatin2023-C15	species	human: type 1 diabetes	effect	Likely supported	Very low	1	1	97.2	97.2	97.2		1	0	3.0	1.3075	4.6925	imprecision: 1 test(s), 14 donor units
+hrovatin2023-C22	species	mouse: NOD	effect	Likely supported	Very low	1	1	83.9	83.9	83.9		0	0	1.1617	-0.3245	2.648	imprecision: 1 test(s), 9 donor units
+hrovatin2023-C22	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	8.4	8.4	8.4		0	0	-1.7313	-3.2821	-0.1805	imprecision: 1 test(s), 10 donor units
+hrovatin2023-C42	species	human: type 1 diabetes	effect	Likely supported	Very low	1	1	90.8	90.8	90.8		1	0	1.4921	0.1009	2.8832	imprecision: 1 test(s), 14 donor units
+hrovatin2023-C43	species	human: type 1 diabetes	effect	Inconclusive	Very low	1	1	75.5	75.5	75.5		0	0	0.6875	-0.6143	1.9892	imprecision: 1 test(s), 14 donor units
+hrovatin2023-C45	species	human: type 1 diabetes	effect	Inconclusive	Very low	1	1	34.4	34.4	34.4		0	0	-0.3794	-1.6637	0.905	imprecision: 1 test(s), 14 donor units
+hrovatin2023-C48	species	human: type 1 diabetes	effect	Inconclusive	Very low	1	1	41.7	41.7	41.7		0	0	-0.1911	-1.4697	1.0875	imprecision: 1 test(s), 14 donor units
+hrovatin2023-C52	species	human: type 1 diabetes	effect	Likely not	Very low	1	1	9.7	9.7	9.7		0	0	-1.4286	-2.8106	-0.0467	imprecision: 1 test(s), 14 donor units
+hrovatin2023-C53	species	human: type 2 diabetes	effect	Inconclusive	Low	6	6	53.9	42.2	73.9	lawlor2017	0	0	-0.0039	-0.4443	0.4366	inconsistency: I² 0%, 50% of datasets in the pooled direction, prediction interval crosses 0; imprecision: 87 donor units (< 200)
+hrovatin2023-C54	species	human: type 2 diabetes	effect	Inconclusive	Low	6	6	68.3	53.0	77.2	segerstolpe2016	0	0	0.1193	-0.3226	0.5611	inconsistency: I² 0%, 67% of datasets in the pooled direction, prediction interval crosses 0; imprecision: CI -0.32 to 0.56 spans trivial and important effects
+lawlor2017-C01	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+lawlor2017-C01	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+lawlor2017-C01	species	STZ, within cases	pattern	Likely supported	Very low	2	2	87.5	75.0	75.0	chen2020stz	0	0				inconsistency: detected in 0% of datasets; imprecision: 2 test(s), 24 donor units
+lawlor2017-C01	species	db/db, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+lawlor2017-C02	species	HFD, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 21 donor units
+lawlor2017-C02	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+lawlor2017-C02	species	STZ, within cases	pattern	Inconclusive	Very low	2	2	50.0	25.0	75.0	chen2020stz	1	0				imprecision: 2 test(s), 23 donor units
+lawlor2017-C02	species	db/db, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 8 donor units
+lawlor2017-C03	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+lawlor2017-C03	species	STZ, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 16 donor units
+lawlor2017-C03	species	db/db, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 8 donor units
+lawlor2017-C04	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+lawlor2017-C04	species	STZ, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 7 donor units
+lawlor2017-C04	species	db/db, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 8 donor units
+lawlor2017-C09	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+lawlor2017-C09	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+lawlor2017-C09	species	STZ, within cases	pattern	Likely supported	Very low	2	2	87.5	75.0	75.0	chen2020stz	0	0				inconsistency: detected in 0% of datasets; imprecision: 2 test(s), 24 donor units
+lawlor2017-C09	species	db/db, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+lawlor2017-C14	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+lawlor2017-C14	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+lawlor2017-C14	species	STZ, within cases	pattern	Likely not	Very low	2	2	12.5	25.0	25.0	chen2020stz	0	0				imprecision: 2 test(s), 24 donor units
+lawlor2017-C14	species	db/db, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+lawlor2017-C17	species	mouse: high-fat diet	effect	Likely not	Very low	1	1	18.2	18.2	18.2		1	0	0.6738	-0.2142	1.5617	imprecision: 1 test(s), 21 donor units
+lawlor2017-C17	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	8.7	8.7	8.7		0	1	-1.6983	-3.2031	-0.1935	imprecision: 1 test(s), 11 donor units
+lawlor2017-C19	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	31.7	31.7	31.7		1	0	0.0157	-0.8486	0.88	imprecision: 1 test(s), 21 donor units
+lawlor2017-C19	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	14.0	14.0	14.0		1	0	1.1522	-0.2915	2.5959	imprecision: 1 test(s), 10 donor units
+lawlor2017-C20	species	mouse: high-fat diet	effect	Likely supported	Very low	1	1	81.1	81.1	81.1		0	0	0.6156	-0.2685	1.4997	imprecision: 1 test(s), 21 donor units
+lawlor2017-C20	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	28.4	28.4	28.4		0	0	-0.5878	-1.9647	0.789	imprecision: 1 test(s), 10 donor units
+lawlor2017-C21	species	mouse: streptozotocin	effect	Likely supported	Very low	1	1	94.7	94.7	94.7		1	0	2.3732	0.667	4.0794	imprecision: 1 test(s), 10 donor units
+lawlor2017-C22	species	mouse: high-fat diet	effect	Likely supported	Very low	1	1	87.5	87.5	87.5		0	0	0.844	-0.0572	1.7452	imprecision: 1 test(s), 21 donor units
+lawlor2017-C24	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	61.3	61.3	61.3		0	0	0.1935	-0.6728	1.0597	imprecision: 1 test(s), 21 donor units
+lawlor2017-C25	species	mouse: high-fat diet	effect	Likely supported	Very low	1	1	90.1	90.1	90.1		0	0	0.9744	0.0613	1.8875	imprecision: 1 test(s), 21 donor units
+patil2024-C01	species	mouse: NOD	effect	Inconclusive	Very low	1	1	23.3	23.3	23.3		0	0	-0.7933	-2.2269	0.6403	imprecision: 1 test(s), 9 donor units
+patil2024-C01	species	mouse: streptozotocin	effect	Likely supported	Very low	1	1	91.6	91.6	91.6		1	0	1.6983	0.1935	3.2031	imprecision: 1 test(s), 11 donor units
+patil2024-C02	species	mouse: NOD	effect	Inconclusive	Very low	1	1	23.3	23.3	23.3		0	0	-0.7933	-2.2269	0.6403	imprecision: 1 test(s), 9 donor units
+patil2024-C02	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	32.2	32.2	32.2		0	0	-0.4599	-1.8006	0.8809	imprecision: 1 test(s), 11 donor units
+patil2024-C03	species	mouse: NOD	effect	Likely not	Very low	1	1	16.4	16.4	16.4		1	0	0.9779	-0.4798	2.4356	imprecision: 1 test(s), 9 donor units
+patil2024-C03	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	15.5	15.5	15.5		1	0	1.0162	-0.377	2.4095	imprecision: 1 test(s), 11 donor units
+patil2024-C04	species	mouse: NOD	effect	Inconclusive	Very low	1	1	25.0	25.0	25.0		1	0	0.0	-1.3859	1.3859	imprecision: 1 test(s), 9 donor units
+patil2024-C04	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	17.3	17.3	17.3		1	0	0.8794	-0.4974	2.2563	imprecision: 1 test(s), 11 donor units
+segerstolpe2016-C02	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	70.1	70.1	70.1		0	0	0.3556	-0.5153	1.2265	imprecision: 1 test(s), 21 donor units
+segerstolpe2016-C03	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	71.9	71.9	71.9		0	0	0.3917	-0.4806	1.2641	imprecision: 1 test(s), 21 donor units
+segerstolpe2016-C03	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	10.9	10.9	10.9		0	1	-1.4685	-2.9663	0.0294	imprecision: 1 test(s), 10 donor units
+segerstolpe2016-C04	species	mouse: high-fat diet	effect	Likely not	Very low	1	1	12.8	12.8	12.8		0	0	-0.814	-1.7126	0.0847	imprecision: 1 test(s), 21 donor units
+segerstolpe2016-C07	species	mouse: high-fat diet	effect	Likely not	Very low	1	1	16.5	16.5	16.5		0	0	-0.6738	-1.5617	0.2142	imprecision: 1 test(s), 21 donor units
+segerstolpe2016-C07	species	mouse: streptozotocin	effect	Likely supported	Very low	1	1	91.6	91.6	91.6		1	0	1.6983	0.1935	3.2031	imprecision: 1 test(s), 11 donor units
+segerstolpe2016-C08	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+segerstolpe2016-C08	species	NOD, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 9 donor units
+segerstolpe2016-C08	species	STZ, within cases	pattern	Inconclusive	Very low	2	2	50.0	25.0	75.0	mia_stz	0	0				imprecision: 2 test(s), 23 donor units
+segerstolpe2016-C08	species	db/db, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 8 donor units
+segerstolpe2016-C10	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+segerstolpe2016-C10	species	NOD, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 9 donor units
+segerstolpe2016-C10	species	STZ, within cases	pattern	Inconclusive	Very low	2	2	50.0	25.0	75.0	chen2020stz	0	0				imprecision: 2 test(s), 24 donor units
+segerstolpe2016-C10	species	db/db, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 8 donor units
+segerstolpe2016-C11	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+segerstolpe2016-C11	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+segerstolpe2016-C11	species	STZ, within cases	pattern	Likely supported	Very low	2	2	87.5	75.0	75.0	chen2020stz	0	0				inconsistency: detected in 0% of datasets; imprecision: 2 test(s), 23 donor units
+segerstolpe2016-C11	species	db/db, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+segerstolpe2016-C14	species	NOD, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 9 donor units
+segerstolpe2016-C14	species	STZ, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 7 donor units
+segerstolpe2016-C14	species	db/db, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 8 donor units
+segerstolpe2016-C18	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+segerstolpe2016-C18	species	STZ, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 7 donor units
+segerstolpe2016-C18	species	db/db, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+segerstolpe2016-C20	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		1	0				imprecision: 1 test(s), 21 donor units
+segerstolpe2016-C20	species	NOD, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 9 donor units
+segerstolpe2016-C20	species	STZ, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 7 donor units
+segerstolpe2016-C20	species	db/db, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+segerstolpe2016-C21	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+segerstolpe2016-C21	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+segerstolpe2016-C21	species	STZ, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 7 donor units
+segerstolpe2016-C21	species	db/db, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+segerstolpe2016-C23	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+segerstolpe2016-C23	species	STZ, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 16 donor units
+segerstolpe2016-C24	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+segerstolpe2016-C24	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+segerstolpe2016-C24	species	STZ, within cases	pattern	Likely supported	Very low	2	2	87.5	75.0	75.0	chen2020stz	1	0				imprecision: 2 test(s), 24 donor units
+segerstolpe2016-C24	species	db/db, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+segerstolpe2016-C25	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+segerstolpe2016-C25	species	STZ, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 13 donor units
+segerstolpe2016-C25	species	db/db, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 8 donor units
+wang2016-C07	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	41.0	41.0	41.0		0	0	-0.141	-1.0063	0.7243	imprecision: 1 test(s), 21 donor units
+wang2016-C07	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	10.9	10.9	10.9		0	1	-1.4685	-2.9663	0.0294	imprecision: 1 test(s), 10 donor units
+wang2016-C08	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+wang2016-C08	species	NOD, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 9 donor units
+wang2016-C08	species	STZ, within cases	pattern	Inconclusive	Very low	2	2	50.0	25.0	75.0	chen2020stz	0	0				imprecision: 2 test(s), 24 donor units
+wang2016-C08	species	db/db, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 8 donor units
+wang2023-C01	species	mouse: high-fat diet	effect	Likely not	Very low	1	1	16.5	16.5	16.5		0	0	-0.6738	-1.5617	0.2142	imprecision: 1 test(s), 21 donor units
+wang2023-C01	species	mouse: streptozotocin	effect	Likely supported	Very low	1	1	91.6	91.6	91.6		1	0	1.6983	0.1935	3.2031	imprecision: 1 test(s), 11 donor units
+wang2023-C02	species	mouse: high-fat diet	effect	Likely supported	Very low	1	1	81.0	81.0	81.0		0	0	0.6111	-0.2727	1.4949	imprecision: 1 test(s), 21 donor units
+wang2023-C02	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	79.5	79.5	79.5		0	0	0.8794	-0.4974	2.2563	imprecision: 1 test(s), 11 donor units
+wang2023-C03	species	mouse: high-fat diet	effect	Likely not	Very low	1	1	14.4	14.4	14.4		1	0	0.8304	-0.0696	1.7305	imprecision: 1 test(s), 21 donor units
+wang2023-C03	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	9.9	9.9	9.9		0	1	1.5255	0.0534	2.9976	imprecision: 1 test(s), 11 donor units
+wang2023-C17	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+wang2023-C17	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+wang2023-C17	species	STZ, within cases	pattern	Inconclusive	Very low	2	2	50.0	25.0	75.0	mia_stz	0	0				imprecision: 2 test(s), 24 donor units
+wang2023-C17	species	db/db, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+wang2023-C19	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+wang2023-C19	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+wang2023-C19	species	STZ, within cases	pattern	Likely supported	Very low	2	2	87.5	75.0	75.0	chen2020stz	0	0				inconsistency: detected in 0% of datasets; imprecision: 2 test(s), 24 donor units
+wang2023-C19	species	db/db, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+wang2023-C24	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+wang2023-C24	species	NOD, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 9 donor units
+wang2023-C24	species	STZ, within cases	pattern	Likely not	Very low	2	2	12.5	25.0	25.0	chen2020stz	0	0				imprecision: 2 test(s), 24 donor units
+wang2023-C24	species	db/db, within cases	pattern	Inconclusive	Very low	1	1	25.0	25.0	25.0		0	0				imprecision: 1 test(s), 8 donor units
+wang2023-C25	species	HFD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 21 donor units
+wang2023-C25	species	NOD, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 9 donor units
+wang2023-C25	species	STZ, within cases	pattern	Likely not	Very low	2	2	12.5	25.0	25.0	chen2020stz	0	0				imprecision: 2 test(s), 24 donor units
+wang2023-C25	species	db/db, within cases	pattern	Partly supported	Very low	1	1	75.0	75.0	75.0		0	0				imprecision: 1 test(s), 8 donor units
+wang2023-C29	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	68.3	68.3	68.3		0	0	0.0157	-0.8486	0.88	imprecision: 1 test(s), 21 donor units
+wang2023-C29	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	77.1	77.1	77.1		0	0	-0.4475	-1.8142	0.9192	imprecision: 1 test(s), 10 donor units
+wang2023-C30	species	mouse: high-fat diet	effect	Likely not	Very low	1	1	15.6	15.6	15.6		0	0	-0.7051	-1.5953	0.1851	imprecision: 1 test(s), 21 donor units
+wang2023-C30	species	mouse: streptozotocin	effect	Likely not	Very low	1	1	19.7	19.7	19.7		0	0	-0.9182	-2.3293	0.4929	imprecision: 1 test(s), 10 donor units
+wang2023-C31	species	mouse: high-fat diet	effect	Likely supported	Very low	1	1	84.0	84.0	84.0		0	0	0.7051	-0.1851	1.5953	imprecision: 1 test(s), 21 donor units
+wang2023-C31	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	71.5	71.5	71.5		0	0	0.6016	-0.7764	1.9796	imprecision: 1 test(s), 10 donor units
+wang2023-C32	species	mouse: high-fat diet	effect	Inconclusive	Very low	1	1	27.5	27.5	27.5		0	0	-0.3917	-1.2641	0.4806	imprecision: 1 test(s), 21 donor units
+wang2023-C32	species	mouse: streptozotocin	effect	Inconclusive	Very low	1	1	38.2	38.2	38.2		0	0	-0.2972	-1.656	1.0616	imprecision: 1 test(s), 10 donor units
