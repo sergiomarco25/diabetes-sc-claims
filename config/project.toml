@@ -1,0 +1,112 @@
+# Project configuration (oktopy.config): every path, the pipeline, the release rules and facts about this field.
+# Values may use {repo} and {data_root}; relative paths are relative to this project's folder. Environment variables
+# DIABETES_SC_CLAIMS_<NAME> override paths (e.g. DIABETES_SC_CLAIMS_DATA_ROOT). Reference: docs/config.md of oktopy.
+
+[project]
+name = "diabetes-sc-claims"
+title = "Diabetes islet single-cell claims"
+description = "Diabetes islet single-cell claims"
+keywords = []
+server_name = "diabetes-sc-claims"
+licence = "CC BY 4.0 (data and text); code Apache-2.0"
+env_prefix = "DIABETES_SC_CLAIMS"
+# The oktopy version this project was made and checked with (oktopy warns when another version runs it)
+oktopy = "0.7.0"
+
+[server]
+# The MCP server's instructions (a file next to this one) and the ids quoted in its tool descriptions
+instructions = "server_instructions.md"
+examples = { claim = "example2024-C01", finding = "F-example", statement = "CS01", gene = "GENE1", cell = "All", region = "multiple", dataset = "example2024", background = "BG-example", paper = "example2024", cell_types = "All", regions = "multiple" }
+
+[claims]
+# Papers whose claims were made on another paper's cohort: paper id -> dataset id
+paper_to_dataset = {}
+# How the store describes samples and claims of this field (oktopy.build_store)
+sample_type = "post-mortem tissue"
+heritability_label = "genetic risk"
+stage_available_column = "stage_available"
+staging_field = "staging"
+
+[rating]
+# Test templates of each rating family (claims/RATING.md section 2)
+effect_templates = ["composition_clr", "composition_labels", "composition_clr_sex", "sex_pathology_shift", "de_genes",
+                    "geneset_shift", "state_genes_shift", "trajectory_genes", "communication_genes"]
+pattern_templates = ["state_existence", "gwas_magma_specificity", "gwas_magma", "familial_overlap"]
+# Datasets of sorted nuclei or cells, whose composition is not tissue composition
+enriched_sort = []
+# Datasets that may share donors: dataset -> other datasets (a caveat on the rating, not merged)
+shared_banks = {}
+shared_bank_caveat = "{dataset} may share donors with {others} (not verified)"
+not_assessed = "a gradient with disease stage; adjustment for age, sex and sample quality"
+# Robustness domain and age-confounding flag from the method multiverse (claims/RATING.md 2.1.0, section 4); needs
+# results/multiverse/agreement.tsv (`oktopy multiverse`). Switch on after comparing verdicts with and without it.
+robustness = false
+
+[tests]
+# Claim re-tests (oktopy.retest). Gene symbols renamed since publication: old = "new" (MARCH*/SEPT* built in)
+gene_aliases = {}
+# Contrast codes that compare two contrasts' fold changes: code = { contrasts = ["a", "b"], template = "name" }
+concordance = {}
+# genetic_enrichment claims: "module:function" of this field's package (none: such claims are not testable)
+genetic_test = ""
+# A curated signature whose rows name cell classes is applied per class (claims/SIGNATURES.md)
+signatures_per_class = true
+# Smallest gene set tested with the donor score; smaller sets of 2+ genes use the random-gene competitive test, which
+# was liberal under shuffled labels. 2 by default.
+min_score_genes = 2
+# Claims with the contrast "sex" are tested within each sex (claims/CURATED_TESTS.md); none: not testable
+# sex = { column = "sex", contrast = "case_vs_control" }
+# Fields mixing species: test a claim only in datasets of its species (claims/claim_species.tsv claim_id/species, else
+# the paper's species in inventory/papers.tsv; datasets: species column of inventory/datasets.tsv). Default false.
+# match_species = true
+# Claims about subpopulations (states under the broad classes): tested on state labels (config/states.toml, author
+# labels or labels transferred from other datasets; claims/state_claims.tsv). Default false.
+# states = true
+# With match_species: test each claim also in the other species' datasets, on a counterpart comparison. Context only:
+# never in the rating (results/tests/species/, store table claim_dataset_species; docs/groups.md).
+# [tests.cross_species]
+# contrasts = { case_vs_control = "model_vs_control", model_vs_control = "case_vs_control" }
+
+# Each claim's result per group of datasets and whether the groups differ (oktopy.groups, docs/groups.md); off when
+# absent. name = column of inventory/datasets.tsv; "region" = the regions each test used.
+# [groups]
+# by = { species = "species", tissue = "region", assay = "modality" }
+# [groups.labels.assay]
+# "Xenium|CosMx" = "imaging panel"
+
+[atlas]
+# The atlas page (oktopy atlas -> reports/atlas.html); every key is optional (oktopy.atlas):
+# title, headline, lead (default: the project's title and description), disease (short name of the case group),
+# case_label, scope (what the records are about, for "Ask the atlas"), examples (questions), ask_placeholder,
+# stop_words, region_groups / region_group_of (columns of the data landscape), key_findings ([{label, title, text,
+# href}]), graph_start (node ids), template (a page of the project's own), extras ("module:function" adding tables)
+disease = ""
+
+[paths]
+# Large files (raw/, harmonised/, results/) live under work; keep them out of git (.gitignore)
+data_root = "data"
+work = "{data_root}"
+
+[envs]
+# A separate Python for steps run by another interpreter (release re-rating), and an R environment folder whose
+# bin/Rscript has edgeR and data.table (empty: Rscript on PATH)
+python = ""
+r_env = ""
+
+[pipeline]
+# Datasets the pipeline builds and tests, one loader each: src/dbclaims/build/<dataset>.py
+loaders = "dbclaims.build"
+datasets = []
+# Memory of per-dataset jobs on a cluster (workflow/Snakefile): default and per dataset
+default_mem_gb = 64
+mem_gb = {}
+
+[release]
+public_repository = ""
+# Datasets and papers kept out of every public export, and findings re-derived without them
+private_datasets = []
+private_papers = []
+separable_findings = []
+private_modules = []
+
+[release.rederived_findings]
