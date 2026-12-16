@@ -6,7 +6,7 @@ camunassoler2020	camunassoler2020	islet	scRNA (Smart-seq2 patch-seq)	7 T2D, 3 T1
 wang2023	wang2023	islet	multiome-RNA	6 T2D, 8 prediabetic	6 non-diabetic	GEO GSE200044	open	raw/wang2023			include	human	T2D
 fang2019	fang2019	islet	scRNA (Drop-seq)	3 T2D	6 non-diabetic	GEO GSE101207	open	raw/fang2019			include	human	T2D
 fasolino2022	fasolino2022;elgamal2023;patil2024	islet	scRNA	5 T1D, 8 autoantibody-positive	11 non-diabetic	GEO GSE148073 / CELLxGENE 51544e44	open	raw/fasolino2022			include	human	T1D
-melton2025	melton2025	pancreas	snRNA	12 T1D, 9 autoantibody-positive	11 non-diabetic	GEO GSE273597	open	raw/melton2025			include	human	T1D
+melton2025	melton2025	pancreas	snRNA	12 T1D, 9 autoantibody-positive	11 non-diabetic	GEO GSE273597	open	raw/melton2025			waiting: donor -> disease map (paper Table S1) not obtainable by script	human	T1D
 mia_nod	hrovatin2023	islet	scRNA	6 NOD samples (14-16 weeks)	3 NOD samples (8 weeks)	GEO GSE211799 (study NOD_elimination, GSE117770)	open	raw/hrovatin2023			include	mouse	NOD
 mia_stz	hrovatin2023	islet	scRNA	1 mSTZ sample (pool of 3 mice)	1 control sample	GEO GSE211799 (study STZ, GSE128565)	open	raw/hrovatin2023			include	mouse	STZ
 mia_dbdb	hrovatin2023	islet	scRNA	2 db/db samples	2 control samples	GEO GSE211799 (study VSG, GSE174194)	open	raw/hrovatin2023			include	mouse	db/db

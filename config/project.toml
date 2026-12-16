@@ -112,7 +112,23 @@ by = { species = "species", model = "model", comparison = "contrast", assay = "m
 # case_label, scope (what the records are about, for "Ask the atlas"), examples (questions), ask_placeholder,
 # stop_words, region_groups / region_group_of (columns of the data landscape), key_findings ([{label, title, text,
 # href}]), graph_start (node ids), template (a page of the project's own), extras ("module:function" adding tables)
-disease = ""
+# The page is a living evidence review, as the lung field's (an atlas is a reference map of cells)
+title = "Diabetes islet claims: a living evidence review"
+brand = "Diabetes islet evidence review"
+noun = "review"
+headline = "What the single-cell studies of type 1 and type 2 diabetes claim about islets, and what holds up"
+lead = "Claims of single-cell studies of human islets in type 1 and type 2 diabetes, and of mouse diabetes models, each re-tested at donor level (first pass). Type 1 and type 2 are kept apart throughout, and every mouse model stands on its own."
+disease = "diabetes"
+case_label = "type 1 or type 2 diabetes vs non-diabetic"
+scope = "single-cell and single-nucleus studies of human pancreatic islets in type 1 and type 2 diabetes, and of mouse diabetes models (NOD, streptozotocin, db/db, high-fat diet)"
+examples = ["Are there fewer beta cells in type 2 diabetes?", "Do ductal cells express MHC class II in type 1 diabetes?",
+            "Which beta-cell genes change in type 2 diabetes across datasets?", "Which claims were contradicted when re-tested?"]
+ask_placeholder = "Ask a question about islets in diabetes, e.g. what happens to alpha cells in type 2 diabetes?"
+stop_words = ["diabetes", "diabetic", "islet", "islets", "t1d", "t2d", "pancreas", "pancreatic"]
+dataset_kind = "single-cell and single-nucleus"
+data_note = "Human datasets are islets isolated from organ donors (one is whole pancreas); islet isolation enriches endocrine cells, so exocrine and immune shares describe the preparation. Mouse datasets are islets of NOD, streptozotocin, db/db and high-fat-diet mice, each kept apart. Ancestry is reported for some cohorts only."
+gene_meta = ["T2D_vs_control", "T1D_vs_control"]
+gene_meta_labels = { T2D_vs_control = "human: type 2 diabetes vs non-diabetic", T1D_vs_control = "human: type 1 diabetes vs non-diabetic" }
 
 [paths]
 # Large files (raw/, harmonised/, results/) live under work; keep them out of git (.gitignore)
@@ -128,8 +144,10 @@ r_env = "~/.local/share/mamba/envs/mast_rev"
 [pipeline]
 # Datasets the pipeline builds and tests, one loader each: src/dbclaims/build/<dataset>.py
 loaders = "dbclaims.build"
-datasets = ["bandesh2026", "segerstolpe2016", "lawlor2017", "camunassoler2020", "wang2023", "fang2019", "fasolino2022", "melton2025",
+datasets = ["bandesh2026", "segerstolpe2016", "lawlor2017", "camunassoler2020", "wang2023", "fang2019", "fasolino2022",
             "mia_nod", "mia_stz", "mia_dbdb", "hfd2026", "chen2020stz"]
+# melton2025 (nPOD whole pancreas, T1D) waits: its donor -> disease map is only in the paper's Table S1, which the
+# publisher and PMC do not serve to scripts (2026-12-16); raw data are downloaded.
 # Mouse Islet Atlas (hrovatin2023) split into one dataset per model (mia_*): never pooled
 # Memory of per-dataset jobs on a cluster (workflow/Snakefile): default and per dataset
 default_mem_gb = 64
@@ -144,3 +162,41 @@ separable_findings = []
 private_modules = []
 
 [release.rederived_findings]
+
+[synthesis]
+# Statements over groups of claims, divided by stratum (oktopy docs/synthesis.md). Type 1 and type 2 diabetes and each
+# mouse model are separate strata (decision 2026-12-16); a claim falls into the first stratum whose rule it meets, by
+# its contrast. Claims with other contrasts (within-cell markers, not available) go to the across section.
+statements = "claims/synthesis.yaml"
+narrative = "claims/narrative.md"
+across_label = "Cell identity and other claims"
+[[synthesis.strata]]
+id = "human_t1d"
+label = "Human type 1 diabetes"
+claims = {organisms = ["human"], contrast = ["T1D_vs_control", "AAb_vs_control"]}
+datasets = {organism = ["Homo sapiens"], model = ["T1D"]}
+[[synthesis.strata]]
+id = "human_t2d"
+label = "Human type 2 diabetes"
+claims = {organisms = ["human"], contrast = ["T2D_vs_control", "preT2D_vs_control", "T2D_vs_preT2D", "hba1c"]}
+datasets = {organism = ["Homo sapiens"], model = ["T2D"]}
+[[synthesis.strata]]
+id = "mouse_nod"
+label = "Mouse: NOD (autoimmune)"
+claims = {organisms = ["mouse"], contrast = ["NOD_vs_control"]}
+datasets = {organism = ["Mus musculus"], model = ["NOD"]}
+[[synthesis.strata]]
+id = "mouse_stz"
+label = "Mouse: streptozotocin"
+claims = {organisms = ["mouse"], contrast = ["STZ_vs_control"]}
+datasets = {organism = ["Mus musculus"], model = ["STZ"]}
+[[synthesis.strata]]
+id = "mouse_dbdb"
+label = "Mouse: db/db"
+claims = {organisms = ["mouse"], contrast = ["dbdb_vs_control"]}
+datasets = {organism = ["Mus musculus"], model = ["db/db"]}
+[[synthesis.strata]]
+id = "mouse_hfd"
+label = "Mouse: high-fat diet"
+claims = {organisms = ["mouse"], contrast = ["HFD_vs_control"]}
+datasets = {organism = ["Mus musculus"], model = ["HFD"]}

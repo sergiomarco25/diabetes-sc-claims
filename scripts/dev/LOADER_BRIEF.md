@@ -26,7 +26,7 @@ for human data, mouse symbols for mouse data) and the obs columns of _common.OBS
 Data: raw/<dataset>/ (symlink to the group data area; raw files read-only: never write next to them).
 Python: ~/notebooks/diabetes_sc_claims/.venv/bin/python (oktopy 0.7.0, scanpy, anndata, h5py).
 The login node has a storage fault: run anything that reads the data on a compute node, e.g.
-  srun -p cpu_p --qos=cpu_normal -c 4 --mem=64G -t 1:00:00 bash -c 'cd ~/notebooks/diabetes_sc_claims && export TMPDIR=/ictstr01/groups/ml01/datasets/projects/2025_pdstriatum_sergio.salas/diabetes_sc_claims/tmp && .venv/bin/python -I -c "import sys; sys.path.insert(0,\"src\"); from dbclaims.build import X; a=X.load(); print(a)"'
+  srun -p cpu_p --qos=cpu_normal -c 4 --mem=64G -t 1:00:00 bash -c 'cd ~/notebooks/diabetes_sc_claims && export TMPDIR=$(readlink -f data)/diabetes_sc_claims/tmp && .venv/bin/python -I -c "import sys; sys.path.insert(0,\"src\"); from dbclaims.build import X; a=X.load(); print(a)"'
 (use `-p interactive_cpu_p --qos=interactive_cpu` for short checks; keep memory requests modest). Python with `-I`
 plus an explicit sys.path for src/. Commands longer than ~2 min: run them in the background or via sbatch and wait.
 
