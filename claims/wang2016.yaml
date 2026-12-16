@@ -1,0 +1,274 @@
+- id: wang2016-C01
+  paper: wang2016
+  statement: Beta cells from young children express the adult non-diabetic beta-cell signature less strongly than adult beta
+    cells, indicating an incomplete differentiation programme.
+  quote: α- and β-cells from children exhibit less well-defined gene signatures than those in adults
+  location: Fig. 3B,D; Results 'Gene Expression Profiles of α- and β-Cells...'
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: down
+  comparison: child vs non-diabetic adult
+  genes: []
+  gene_source: Supplementary Table 2 (adult alpha and beta signature genes); Supplementary Table 1 (genes misexpressed in
+    children)
+  reported_stat: GSEA of adult signature (>=10-fold alpha vs beta, FDR<5%); 2 child donors vs 3 adult controls; no p given
+    in the text
+  unit_of_analysis: cells
+  method: GSEA on cell-level ranked DE genes (edgeR/DESeq2)
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: 'Pseudo-replication: cells, 2 child donors. Signature derived from the same control adult cells, so adult controls
+    are circular for this test. Direction: lower enrichment in children (case = child).'
+- id: wang2016-C02
+  paper: wang2016
+  statement: Alpha cells from young children express the adult non-diabetic alpha-cell signature less strongly than adult
+    alpha cells, and many adult beta-cell genes are expressed in child alpha cells.
+  quote: a very large fraction of adult β-cell genes are expressed at high levels in α-cells
+  location: Fig. 3A,C; Results 'Gene Expression Profiles of α- and β-Cells...'
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: de_pathway
+  direction: down
+  comparison: child vs non-diabetic adult
+  genes: []
+  gene_source: Supplementary Table 2; Supplementary Table 1
+  reported_stat: GSEA; 2 child donors vs 3 adult controls
+  unit_of_analysis: cells
+  method: GSEA on cell-level ranked DE genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Described as more pronounced in child alpha cells than in child beta cells. Cell-level, few donors.
+- id: wang2016-C03
+  paper: wang2016
+  statement: Beta cells from T2D donors have intermediate enrichment of the adult non-diabetic beta-cell signature, between
+    adult controls and children, with beta-cell genes misexpressed in the wrong cell type.
+  quote: Gene sets from donors with type 2 diabetes had intermediate enrichment scores
+  location: Fig. 3F; Results
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 2; Supplementary Table 1
+  reported_stat: GSEA; 2 T2D donors vs 3 adult controls; no p given in the text
+  unit_of_analysis: cells
+  method: GSEA on cell-level ranked DE genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: T2D only (the single T1D donor is not analysed here). Signature taken from control cells, so the control side is
+    circular. Intermediate = lower than controls, higher than children.
+- id: wang2016-C04
+  paper: wang2016
+  statement: Alpha cells from T2D donors have intermediate enrichment of the adult non-diabetic alpha-cell signature, between
+    adult controls and children, with signature genes expressed in the wrong cell type.
+  quote: Gene sets from donors with type 2 diabetes had intermediate enrichment scores
+  location: Fig. 3E; Results
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: de_pathway
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 2; Supplementary Table 1
+  reported_stat: GSEA; 2 T2D donors vs 3 adult controls
+  unit_of_analysis: cells
+  method: GSEA on cell-level ranked DE genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Same caveats as the beta claim.
+- id: wang2016-C05
+  paper: wang2016
+  statement: Beta cells from T2D donors are enriched for the child beta-cell gene signature, indicating partial dedifferentiation
+    towards an immature state.
+  quote: expression profiles with features seen in children
+  location: Fig. 4B; Results; Discussion
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 1 (misexpressed genes); child signature = >=10-fold child vs control adult, FDR<5% (list
+    not stated separately)
+  reported_stat: GSEA; 2 T2D donors vs 3 adult controls
+  unit_of_analysis: cells
+  method: GSEA on cell-level ranked DE genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: 'Authors interpret as dedifferentiation. Age confound: T2D donors are 37 and 57 y, controls 21-52 y.'
+- id: wang2016-C06
+  paper: wang2016
+  statement: Alpha cells from T2D donors are enriched for the child alpha-cell gene signature, indicating partial dedifferentiation
+    towards an immature state.
+  quote: expression profiles with features seen in children
+  location: Fig. 4A; Results; Discussion
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 1
+  reported_stat: GSEA; 2 T2D donors vs 3 adult controls
+  unit_of_analysis: cells
+  method: GSEA on cell-level ranked DE genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Same caveats as the beta claim.
+- id: wang2016-C07
+  paper: wang2016
+  statement: CDKN2B, BARD1, JUNB and PRKD1 are higher in beta cells from T2D donors than from non-diabetic adults, as in child
+    beta cells.
+  quote: cell cycle and regulatory genes such as CDKN2B, BARD1, and JUNB
+  location: Results (Fig. 3-4 text); Supplementary Table 1
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes:
+  - CDKN2B
+  - BARD1
+  - JUNB
+  - PRKD1
+  gene_source: Supplementary Table 1
+  reported_stat: no statistic in the text; 2 T2D donors vs 3 adult controls
+  unit_of_analysis: cells
+  method: edgeR / DESeq2, cell level
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: PRKD1 stated as upregulated in T2D beta cells; the others are listed as genes also active in children.
+- id: wang2016-C08
+  paper: wang2016
+  statement: Beta cells express high PDX1, IAPP, PCSK1, MAFA and IGF2 and alpha cells express high IRX2 and ARX, while FOXA2,
+    NKX2-2, NEUROD1 and MAFB are comparable between them.
+  quote: β-cells had high levels of PDX1, IAPP, PCSK1, MAFA, and IGF2
+  location: Fig. 2C; Results 'Validation of Cell Type Analysis'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta; Alpha
+  cell_state: ''
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - PDX1
+  - IAPP
+  - PCSK1
+  - MAFA
+  - IGF2
+  - IRX2
+  - ARX
+  - FOXA2
+  - NKX2-2
+  - NEUROD1
+  - MAFB
+  gene_source: text
+  reported_stat: 111 beta and 190 alpha cells
+  unit_of_analysis: cells
+  method: hierarchical clustering heatmap
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Marker statement; the last four genes are 'comparable', a no-difference part between alpha and beta.
+- id: wang2016-C09
+  paper: wang2016
+  statement: One adult non-diabetic alpha cell was proliferating and showed activated cell-cycle pathways and repressed checkpoint
+    control compared with quiescent alpha cells from the same donor.
+  quote: this replicating α-cell exhibited activated Sonic hedgehog signaling
+  location: Fig. 5A; Results 'Human Proliferating α-Cells Activate the Sonic Hedgehog Pathway'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: replicating alpha cell (Ki67 high)
+  claim_type: de_pathway
+  direction: up
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: not given (IPA/GSEA output in Fig. 5)
+  reported_stat: single cell vs quiescent alpha cells of one donor
+  unit_of_analysis: cells
+  method: pathway analysis (IPA, GSEA, DAVID)
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: n = 1 cell; no dataset can test it at donor level.
+- id: wang2016-C10
+  paper: wang2016
+  statement: Sonic hedgehog signalling is activated in the replicating alpha cell, while DYRK1A and GSK3B are repressed.
+  quote: DYRK1A and GSK3B were both repressed in this proliferating cell
+  location: Fig. 5A,B
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: replicating alpha cell (Ki67 high)
+  claim_type: de_gene
+  direction: NA
+  comparison: within cells / between clusters
+  genes:
+  - DYRK1A
+  - GSK3B
+  gene_source: Fig. 5B
+  reported_stat: single cell
+  unit_of_analysis: cells
+  method: differential expression vs quiescent alpha cells of the same donor
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: n = 1 cell; DYRK1A and GSK3B down, Shh pathway up in the replicating cell.
+- id: wang2016-C11
+  paper: wang2016
+  statement: Some cells with a conflicted alpha/beta or beta/duct signature cluster with alpha, beta or duct cells rather
+    than with doublets and may be rare transitional cells.
+  quote: likely represent rare endocrine cells that were excluded
+  location: Fig. 6A,B; Results 'Deeper Analysis of Cells With Conflicted Expression Profiles'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha; Beta; Ductal
+  cell_state: conflicted alpha/beta cells
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: genes >6.5-fold alpha vs beta and >3.2-fold beta vs duct (list not tabulated in text)
+  reported_stat: qualitative; clustering heatmap
+  unit_of_analysis: cells
+  method: hierarchical clustering
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Speculative; doublets cannot be excluded.

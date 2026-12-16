@@ -1,41 +1,62 @@
 # Harmonisation: the common schema of every harmonised dataset and the rules that label cell classes from marker
-# genes (oktopy.harmonise). Fill in this field's regions, diagnoses, cell classes and markers.
+# genes (oktopy.harmonise). Diabetes islet field, human and mouse (decisions 2026-12-16).
 #
 # A loader (src/dbclaims/build/<dataset>.py) returns an AnnData with raw integer counts in X (cells x genes, gene
-# symbols as var_names) and the `obs` columns below (values it cannot fill: NaN / "unknown"), plus AUTHOR_TO_CLASS
-# mapping its author cell labels to `cell_classes` (empty: cells are labelled here by marker clustering).
+# symbols as var_names: human symbols for human data, mouse symbols for mouse data) and the `obs` columns below
+# (values it cannot fill: NaN / "unknown"), plus AUTHOR_TO_CLASS mapping its author cell labels to `cell_classes`.
+# `donor` is the animal for mouse data (or the pool of animals when a library pools several, stated in the loader);
+# `stage` is HbA1c (%) for human donors on the type 2 spectrum, NaN otherwise; `pmi` is NaN (islets come from organ
+# donors, not post-mortem brain banks; cold ischaemia time is not released in a common form).
 
-# Cell metadata every harmonised dataset carries. Between `region` and `author_cell_type` are the donor-level columns
-# of the donor table; `stage` is the stage column ([stage] in config/contrasts.toml).
 obs = ["dataset", "donor", "sample", "region", "disease", "disease_raw", "sex", "age", "pmi", "stage",
        "author_cell_type", "cell_class"]
-# Donor-level columns beyond the schema that the pseudobulk unit table carries when a dataset has them
-donor_extras = []
-# Values a loader may use (the claim vocabularies are config/schema.toml)
-regions = ["other"]
-diseases = ["control", "case", "other"]
-cell_classes = ["Unknown"]
-# Datasets mixing sorted and unsorted nuclei (obs `enrichment` = "sorted"): these classes are tested on sorted units,
-# every other class on unsorted units
+# species (human / mouse), bmi (human), model (mouse model or human disease group), model_age (mouse age in weeks)
+donor_extras = ["species", "bmi", "hba1c", "model", "model_age"]
+regions = ["islet", "pancreas", "pancreatic_lymph_node", "blood"]
+# human: control / T1D / AAb / T2D / preT2D; mouse: control / NOD / STZ / db_db / ob_ob / HFD (config/contrasts.toml)
+diseases = ["control", "T1D", "AAb", "T2D", "preT2D", "NOD", "STZ", "db_db", "ob_ob", "HFD", "other"]
+cell_classes = ["Beta", "Alpha", "Delta", "PP", "Epsilon", "Endocrine (other)", "Acinar", "Ductal", "Stellate",
+                "Endothelial", "Pericytes", "Schwann", "Macrophages", "Monocytes", "Dendritic cells", "Mast cells",
+                "T cells", "NK cells", "B cells", "Plasma cells", "Immune (other)", "Unknown"]
 sorted_classes = []
 
-# Canonical markers of each class: "Class name" = ["GENE1", "GENE2", ...] (a class needs >= 2 detected genes).
-# Needed to check author labels and to label datasets without them.
+# Canonical markers of each class, human symbols then the mouse form (a class needs >= 2 detected genes, so each
+# species finds its own). Hormone transcripts are abundant ambient RNA in islet preparations: the endocrine classes
+# also need a detected specific marker (require_detect below).
 [markers]
+"Beta" = ["INS", "IAPP", "MAFA", "NKX6-1", "PDX1", "ADCYAP1", "Ins1", "Ins2", "Iapp", "Mafa", "Nkx6-1", "Pdx1"]
+"Alpha" = ["GCG", "ARX", "IRX2", "TTR", "LOXL4", "Gcg", "Arx", "Irx2", "Ttr", "Mafb"]
+"Delta" = ["SST", "HHEX", "LEPR", "RBP4", "Sst", "Hhex", "Rbp4"]
+"PP" = ["PPY", "MEIS2", "SERTM1", "Ppy", "Meis2"]
+"Epsilon" = ["GHRL", "ACSL1", "Ghrl", "Acsl1"]
+"Acinar" = ["PRSS1", "CPA1", "CELA3A", "CTRB2", "PNLIP", "REG1A", "Prss2", "Cpa1", "Cela3b", "Ctrb1", "Pnlip", "Reg1"]
+"Ductal" = ["KRT19", "CFTR", "SOX9", "SPP1", "MMP7", "KRT7", "Krt19", "Cftr", "Sox9", "Spp1", "Krt7"]
+"Stellate" = ["COL1A1", "COL1A2", "PDGFRA", "DCN", "SPARC", "Col1a1", "Col1a2", "Pdgfra", "Dcn", "Sparc"]
+"Pericytes" = ["RGS5", "PDGFRB", "KCNJ8", "HIGD1B", "Rgs5", "Pdgfrb", "Kcnj8", "Higd1b"]
+"Endothelial" = ["PECAM1", "PLVAP", "CDH5", "VWF", "ESM1", "Pecam1", "Plvap", "Cdh5", "Kdr"]
+"Schwann" = ["SOX10", "PLP1", "S100B", "MPZ", "Sox10", "Plp1", "S100b", "Mpz"]
+"Macrophages" = ["CD68", "C1QA", "C1QB", "CD163", "MRC1", "Cd68", "C1qa", "C1qb", "Adgre1", "Mrc1"]
+"Monocytes" = ["CD14", "FCN1", "S100A8", "VCAN", "Ly6c2", "Plac8", "Ccr2"]
+"Dendritic cells" = ["CD1C", "FCER1A", "CLEC9A", "CLEC10A", "Xcr1", "Clec9a", "Flt3", "H2-Ab1"]
+"Mast cells" = ["TPSAB1", "CPA3", "KIT", "MS4A2", "Cpa3", "Kit", "Ms4a2", "Mcpt4"]
+"T cells" = ["CD3E", "CD3D", "CD2", "TRAC", "Cd3e", "Cd3d", "Cd2", "Trac"]
+"NK cells" = ["NKG7", "GNLY", "KLRD1", "NCR1", "Nkg7", "Klrd1", "Ncr1", "Gzma"]
+"B cells" = ["MS4A1", "CD79A", "CD19", "CD79B", "Ms4a1", "Cd79a", "Cd19", "Cd79b"]
+"Plasma cells" = ["JCHAIN", "MZB1", "XBP1", "Jchain", "Mzb1", "Xbp1"]
 
-# Two-step class call (oktopy.harmonise.classify): the lineage first (`pan_neuronal` against each other class),
-# then the neuron subtype for neuron rows. Leave neuron_subtypes empty for a one-step call.
 [labelling]
 neuron_subtypes = []
 pan_neuronal = ""
 subtype_min_z = 0.5
 min_raw = 0.1
-# within the neuron step, the key wins over the value when it clears the subtype threshold
 precedence = {}
 
-# Classes only plausible in some regions: "Class name" = ["region", ...]
 [labelling.region_only]
 
-# Classes a cluster can take only if any listed gene is detected in at least this fraction of its nuclei:
-# "Class name" = { genes = ["GENE1"], min_fraction = 0.2 }
 [labelling.require_detect]
+# Hormone mRNA is ambient in islet droplets: an endocrine class needs a non-hormone marker detected in its cells
+"Beta" = { genes = ["IAPP", "MAFA", "NKX6-1", "ADCYAP1", "Iapp", "Mafa", "Nkx6-1"], min_fraction = 0.2 }
+"Alpha" = { genes = ["ARX", "IRX2", "LOXL4", "Arx", "Irx2", "Mafb"], min_fraction = 0.15 }
+"Delta" = { genes = ["HHEX", "LEPR", "Hhex", "Rbp4"], min_fraction = 0.15 }
+"PP" = { genes = ["MEIS2", "SERTM1", "Meis2"], min_fraction = 0.1 }
+"Monocytes" = { genes = ["FCN1", "VCAN", "Ly6c2", "Plac8", "Ccr2"], min_fraction = 0.2 }

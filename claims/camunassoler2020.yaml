@@ -1,0 +1,628 @@
+- id: camunassoler2020-C01
+  paper: camunassoler2020
+  statement: In non-diabetic beta cells, expression of many genes (e.g. MAFA, ETV1, SLC30A8, VAMP2, SCG2, INS, ABCC9, CACNA1C) correlates positively or negatively with total exocytosis at stimulatory glucose.
+  quote: found genes positively- or negatively-associated with β-cell exocytotic capacity
+  location: Fig. 2B-D; Supp Table S2; Results
+  centrality: headline
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: within cells / between clusters
+  genes:
+  - MAFA
+  - ETV1
+  - SLC30A8
+  - VAMP2
+  - SCG2
+  - INS
+  - PDK4
+  - PDHA1
+  - GYG1
+  - ABCC9
+  - KCNH2
+  - KCNMB2
+  - NALCN
+  - CACNA1C
+  gene_source: Supp Table S2 (correlations with exocytosis, ND and T2D)
+  reported_stat: Spearman correlation, bootstrapped z-score > 2; beta cells from ND donors at 5-10 mM glucose
+  unit_of_analysis: cells (patch-seq cells pooled across donors)
+  method: bootstrapped Spearman correlation of expression with exocytosis
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Links expression to electrophysiology across cells; no group comparison, so not testable in expression-only data.
+- id: camunassoler2020-C02
+  paper: camunassoler2020
+  statement: siRNA knockdown of OGDHL, FAM159B, TSPAN1 and RGS9 reduces exocytosis in human beta cells, whereas knockdown of GYG1 does not.
+  quote: we observed significant reduction of the exocytotic responses after knock-down
+  location: Fig. 2E; Supp Tables S3, S4; Results
+  centrality: main
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: other
+  direction: down
+  comparison: within cells / between clusters
+  genes:
+  - OGDHL
+  - FAM159B
+  - TSPAN1
+  - RGS9
+  - GYG1
+  gene_source: text
+  reported_stat: 4/4 positively correlated genes significant; islets from 8 additional ND donors
+  unit_of_analysis: cells
+  method: siRNA knockdown plus patch-clamp
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Functional perturbation, not an expression difference.
+- id: camunassoler2020-C03
+  paper: camunassoler2020
+  statement: A Predictive Set of 484 beta-cell genes predicts exocytosis, Ca2+ and Na+ current parameters of single cells by k-nearest neighbours better than random gene sets.
+  quote: We obtained significant correlations between the experimentally measured patch-clamp parameters and the predictions
+  location: Fig. 3C-E; Supp Table S5; Results
+  centrality: headline
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: Supp Table S5 (PS gene set, 484 genes)
+  reported_stat: k-NN with 5 neighbours; 10,000 random gene-set permutations; held-out test set significant for 5 parameters
+  unit_of_analysis: cells (patch-seq cells pooled across donors)
+  method: k-NN regression on PS-gene expression
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Model of electrophysiology from expression; not a disease comparison.
+- id: camunassoler2020-C04
+  paper: camunassoler2020
+  statement: RBP4-positive beta cells have lower exocytosis and Na+ currents than RBP4-negative beta cells, with normal Ca2+ current.
+  quote: RBP4+ β-cells have decreased exocytosis and Na+ currents
+  location: Fig. 4A; Results
+  centrality: main
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: RBP4+ beta
+  claim_type: other
+  direction: down
+  comparison: within cells / between clusters
+  genes:
+  - RBP4
+  gene_source: text
+  reported_stat: Mann-Whitney U with BH
+  unit_of_analysis: cells
+  method: Mann-Whitney U
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Electrophysiology of an expression-defined subpopulation.
+- id: camunassoler2020-C05
+  paper: camunassoler2020
+  statement: RBP4-positive beta cells express KCNJ8, ABCC9 and SCN3A at lower levels than RBP4-negative beta cells.
+  quote: RBP4+ β-cells also have significantly reduced expression of key regulators of stimulus-secretion coupling
+  location: Fig. 4B; Results
+  centrality: secondary
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: RBP4+ beta
+  claim_type: state_existence
+  direction: down
+  comparison: within cells / between clusters
+  genes:
+  - RBP4
+  - KCNJ8
+  - ABCC9
+  - SCN3A
+  gene_source: text
+  reported_stat: '*** P < 0.001, ** P < 0.01, * P < 0.05 (Mann-Whitney U, BH)'
+  unit_of_analysis: cells
+  method: Mann-Whitney U with BH
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Comparison is RBP4+ vs RBP4- beta cells (case group RBP4+); not a disease contrast.
+- id: camunassoler2020-C06
+  paper: camunassoler2020
+  statement: Islets from T2D donors show reduced insulin content and insulin secretion compared with non-diabetic donor islets.
+  quote: showed reduced insulin content and secretion
+  location: Fig. 5A; Results
+  centrality: secondary
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - All
+  cell_state: ''
+  claim_type: other
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: '* P < 0.05, *** P < 0.001; 7 T2D vs 18 ND donors (donor counts as stated in Results)'
+  unit_of_analysis: donors
+  method: Student's t-test / two-way ANOVA with Tukey
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Islet-level function, no expression statement.
+- id: camunassoler2020-C07
+  paper: camunassoler2020
+  statement: Beta cells from T2D donors show impaired exocytosis compared with beta cells from non-diabetic donors.
+  quote: impaired β-cell exocytosis
+  location: Fig. 5B; Supp Fig 5A; Results
+  centrality: headline
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: other
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: '** P < 0.01, Mann-Whitney U with BH; 7 T2D vs 18 ND donors'
+  unit_of_analysis: cells
+  method: Mann-Whitney U with BH
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Electrophysiology only. All T2D beta cells from donors with recent onset (<9 years) and no insulin treatment.
+- id: camunassoler2020-C08
+  paper: camunassoler2020
+  statement: Genes whose expression correlates positively with exocytosis in non-diabetic beta cells are up-regulated in T2D beta cells.
+  quote: genes that positively correlate with exocytosis in β-cells from ND are up-regulated in T2D
+  location: Fig. 5C; Supp Table S2; Results
+  centrality: headline
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supp Table S2 (genes with significant positive correlation to exocytosis in ND beta cells)
+  reported_stat: median log fold change vs 10,000 random gene sets of equal expression (400 genes); 7 T2D vs 18 ND donors
+  unit_of_analysis: cells (patch-seq cells pooled across donors)
+  method: median log2 fold change of gene subset against random-set range
+  testable_with: rna
+  test_template: geneset_shift
+  requires: gene list from Supp Table S2
+  notes: Gene set defined by correlation with exocytosis in ND cells; tested as a gene-set shift. The authors interpret it as attempted functional compensation.
+- id: camunassoler2020-C09
+  paper: camunassoler2020
+  statement: Genes whose expression correlates negatively with exocytosis in non-diabetic beta cells have reduced expression in T2D beta cells.
+  quote: genes that negatively correlate with exocytosis in β-cells from ND had reduced expression in T2D
+  location: Fig. 5C; Supp Table S2; Results
+  centrality: main
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supp Table S2 (genes with significant negative correlation to exocytosis in ND beta cells)
+  reported_stat: median log fold change vs random gene sets; 7 T2D vs 18 ND donors
+  unit_of_analysis: cells (patch-seq cells pooled across donors)
+  method: median log2 fold change of gene subset against random-set range
+  testable_with: rna
+  test_template: geneset_shift
+  requires: gene list from Supp Table S2
+  notes: Companion of the positive-correlation set.
+- id: camunassoler2020-C10
+  paper: camunassoler2020
+  statement: The same transcriptomic shift (exocytosis-positive genes up, exocytosis-negative genes down) is seen in beta cells of obese non-diabetic donors.
+  quote: this transcriptomic shift is also observed in β-cells from obese ND individuals
+  location: Supp Fig 5B; Results
+  centrality: secondary
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: NA
+  comparison: obese vs lean
+  genes: []
+  gene_source: Supp Table S2
+  reported_stat: see Supp Fig 5B
+  unit_of_analysis: cells (patch-seq cells pooled across donors)
+  method: median log2 fold change of gene subsets
+  testable_with: rna
+  test_template: geneset_shift
+  requires: BMI; gene list from Supp Table S2
+  notes: Obese vs lean non-diabetic beta cells (BMI cut-off not stated in text). Direction NA because the claim has two subsets with opposite signs.
+- id: camunassoler2020-C11
+  paper: camunassoler2020
+  statement: ETV1 expression is higher in beta cells of T2D donors than in beta cells of non-diabetic donors.
+  quote: we found ETV1 to be significantly enriched in β-cells from donors with T2D
+  location: Fig. 5D,F; Results
+  centrality: main
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes:
+  - ETV1
+  gene_source: Supp Table S2
+  reported_stat: significant enrichment, Mann-Whitney U with BH
+  unit_of_analysis: cells (patch-seq cells pooled across donors)
+  method: Mann-Whitney U on cells with BH (VOOM-LIMMA for small comparisons)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Cell-level test; donor-level pseudobulk needed for a fair re-test.
+- id: camunassoler2020-C12
+  paper: camunassoler2020
+  statement: NFKBIA, IL6R, IRAK1 and STAT3 are increased in T2D beta cells and associate with reduced exocytosis.
+  quote: known regulators of immune and inflammatory pathways like NFKBIA, IL6R and IRAK1
+  location: Fig. 5D-F; Supp Fig 5D; Results
+  centrality: secondary
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes:
+  - NFKBIA
+  - IL6R
+  - IRAK1
+  - STAT3
+  gene_source: Supp Table S2
+  reported_stat: significant correlation z > 2 and fold-enrichment in T2D (Fig. 5D)
+  unit_of_analysis: cells (patch-seq cells pooled across donors)
+  method: correlation with exocytosis plus Mann-Whitney U fold change
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'Wording is ambiguous: the text says genes with increased expression associated with reduced exocytosis in T2D; an increase in T2D vs ND is inferred from the Fig. 5D colour code. STAT3 is named
+    with ETV1 as transcription factor.'
+- id: camunassoler2020-C13
+  paper: camunassoler2020
+  statement: In T2D beta cells, pathways tied to low exocytosis are immune response, NF-kB signalling and cell cycle, whereas in non-diabetic cells low exocytosis relates to metabolic pathways.
+  quote: the dysfunction in T2D is related to immune response, cell cycle pathways
+  location: Fig. 5E; Supp Fig 5C; Results
+  centrality: main
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: within T2D donors
+  genes: []
+  gene_source: Supp Table S2
+  reported_stat: pathway enrichment of exocytosis-correlated genes, log10 FDR
+  unit_of_analysis: cells (patch-seq cells pooled across donors)
+  method: pathway enrichment of correlated gene subsets
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Pathways of genes correlated with exocytosis within T2D cells, not a T2D vs ND difference.
+- id: camunassoler2020-C14
+  paper: camunassoler2020
+  statement: ETV1 expression correlates with reduced exocytosis in T2D beta cells but with higher exocytosis in non-diabetic beta cells.
+  quote: increased ETV1 mRNA levels associated with reduced β-cell exocytosis
+  location: Fig. 5D; Supp Fig 5E,F; Results
+  centrality: main
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: within T2D donors
+  genes:
+  - ETV1
+  gene_source: Supp Table S2
+  reported_stat: reversed Spearman correlations ND vs T2D
+  unit_of_analysis: cells (patch-seq cells pooled across donors)
+  method: bootstrapped Spearman correlation
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Expression-to-electrophysiology relation.
+- id: camunassoler2020-C15
+  paper: camunassoler2020
+  statement: ETV1 knockdown rescues exocytosis in beta cells of T2D donors but does not change it in non-diabetic beta cells.
+  quote: knock-down of ETV1 rescued exocytosis in β-cells from donors with T2D
+  location: Fig. 5H; Supp Fig 5G; Results
+  centrality: main
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: other
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes:
+  - ETV1
+  gene_source: text
+  reported_stat: n = 3 donors each, Kruskal-Wallis with Dunn post-test, P < 0.001
+  unit_of_analysis: cells
+  method: siRNA knockdown plus patch-clamp
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Functional perturbation.
+- id: camunassoler2020-C16
+  paper: camunassoler2020
+  statement: A subset of alpha cells shows enrichment of maturation regulators (LOXL4, MAFB, ARX), ER-stress regulators (DDIT3, XBP1, PPP1R15A), endocrine fate factors (FEV, ISL1) and FFAR1.
+  quote: a subset of cells showed enrichment of regulators of α-cell maturation (LOXL4, MAFB, ARX)
+  location: Fig. 6E; Supp Fig 6A,B; Results
+  centrality: secondary
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Alpha
+  cell_state: alpha subset (maturation / ER-stress signature)
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - LOXL4
+  - MAFB
+  - ARX
+  - DDIT3
+  - XBP1
+  - PPP1R15A
+  - FEV
+  - ISL1
+  - FFAR1
+  - SCG2
+  gene_source: Supp Fig 6A,B (no table)
+  reported_stat: tSNE subset of alpha cells from ND and T2D donors
+  unit_of_analysis: cells (patch-seq cells pooled across donors)
+  method: over-dispersed gene tSNE
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: GPAR119 in the text is probably a typo for GPR119; not included in genes. Subpopulation also correlates with Na+ current and cell size.
+- id: camunassoler2020-C17
+  paper: camunassoler2020
+  statement: Samples from donors with T1D contain a larger share of pancreatic polypeptide cells and ductal cells than matched non-diabetic controls.
+  quote: an enrichment for pancreatic polypeptide-secreting γ-cells and ductal cells
+  location: Fig. 7A,B; Supp Fig 7C; Results
+  centrality: secondary
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - PP
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: Supp Table S6
+  reported_stat: 3 T1D vs 3 matched ND donors; 348 patch-seq cells in total
+  unit_of_analysis: cells (cryopreserved islets, patch-seq)
+  method: cell-type counts from clustering
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Cryopreserved islets; very small n; T1D claim. Ductal cells are covered in the next claim.
+- id: camunassoler2020-C18
+  paper: camunassoler2020
+  statement: Samples from donors with T1D contain a larger share of ductal cells than matched non-diabetic controls.
+  quote: an enrichment for pancreatic polypeptide-secreting γ-cells and ductal cells
+  location: Fig. 7A,B; Supp Fig 7C; Results
+  centrality: secondary
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Ductal
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: Supp Table S6
+  reported_stat: 3 T1D vs 3 matched ND donors; 348 cells
+  unit_of_analysis: cells (cryopreserved islets, patch-seq)
+  method: cell-type counts from clustering
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Cryopreserved islets; patch-seq sampling is not unbiased towards cell types.
+- id: camunassoler2020-C19
+  paper: camunassoler2020
+  statement: Beta cells of T1D donors maintain expression of the hallmark beta-cell genes INS, PDX1 and MAFB at levels equivalent to non-diabetic controls.
+  quote: appeared to maintain equivalent expression of hallmark β-cell genes (INS, PDX1, MAFB)
+  location: Fig. 7C; Results
+  centrality: secondary
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: T1D vs non-diabetic
+  genes:
+  - INS
+  - PDX1
+  - MAFB
+  gene_source: text
+  reported_stat: 11 beta cells from 2 T1D donors vs ND controls
+  unit_of_analysis: cells (patch-seq cells pooled across donors)
+  method: expression comparison (Mann-Whitney U)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'No-difference claim (null): INS, PDX1 and MAFB unchanged in T1D beta cells; only 11 T1D beta cells.'
+- id: camunassoler2020-C20
+  paper: camunassoler2020
+  statement: RBP4 and FFAR4 expression is lower in beta cells of T1D donors than in beta cells of non-diabetic controls.
+  quote: decreased expression of RBP4 and FFAR4
+  location: Fig. 7D; Supp Table S7; Results
+  centrality: main
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T1D vs non-diabetic
+  genes:
+  - RBP4
+  - FFAR4
+  gene_source: Supp Table S7 (T1D vs ND DE, beta and alpha cells)
+  reported_stat: Mann-Whitney U with BH; 11 beta cells from 2 T1D donors
+  unit_of_analysis: cells (patch-seq cells pooled across donors)
+  method: Mann-Whitney U with BH, VOOM-LIMMA check with sex covariate
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: T1D claim, only 2 T1D donors contribute beta cells.
+- id: camunassoler2020-C21
+  paper: camunassoler2020
+  statement: Beta cells of T1D donors show higher expression of immune-activation and allograft-rejection genes such as HLA-DMA and FAS than controls.
+  quote: transcript enrichment of genes related to immune activation and allograft rejection (HLA-DMA, FAS)
+  location: Fig. 7D,E; Supp Table S7; Results
+  centrality: main
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes:
+  - HLA-DMA
+  - FAS
+  gene_source: Supp Table S7
+  reported_stat: Mann-Whitney U with BH; 11 beta cells from 2 T1D donors
+  unit_of_analysis: cells (patch-seq cells pooled across donors)
+  method: Mann-Whitney U with BH
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: T1D claim, tiny n.
+- id: camunassoler2020-C22
+  paper: camunassoler2020
+  statement: Alpha cells of T1D donors show higher NKX6-1 and lower NKX2-2 expression than alpha cells of non-diabetic controls.
+  quote: In α-cells from donors with T1D we found increased NKX6.1 and decreased NKX2.2 mRNA
+  location: Fig. 7C; Supp Fig 7E; Results
+  centrality: secondary
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Alpha
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: T1D vs non-diabetic
+  genes:
+  - NKX6-1
+  - NKX2-2
+  gene_source: Supp Table S7
+  reported_stat: 3 T1D vs 3 ND donors; Mann-Whitney U with BH and VOOM-LIMMA with sex covariate
+  unit_of_analysis: cells (patch-seq cells pooled across donors)
+  method: Mann-Whitney U with BH
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Mixed directions (NKX6-1 up, NKX2-2 down); a per-gene split is needed for testing. T1D claim.
+- id: camunassoler2020-C23
+  paper: camunassoler2020
+  statement: Alpha cells of T1D donors show higher expression of mucin genes, FEV and other genes typical of ductal cells than controls.
+  quote: transcript enrichment of mucin (MUC) and other genes typically associated with ductal cells
+  location: Fig. 7C,D; Supp Table S7; Results
+  centrality: secondary
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Alpha
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes:
+  - FEV
+  - MUC (family)
+  gene_source: Supp Table S7
+  reported_stat: Mann-Whitney U with BH; 3 T1D vs 3 ND donors
+  unit_of_analysis: cells (patch-seq cells pooled across donors)
+  method: Mann-Whitney U with BH
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: T1D claim; MUC genes not individually named in the text.

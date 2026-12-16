@@ -1,0 +1,895 @@
+- id: fasolino2022-C01
+  paper: fasolino2022
+  statement: Beta cells make up a smaller share of islet cells in T1D donors than in non-diabetic donors.
+  quote: there was a lower proportion of beta cells in the T1D cohort
+  location: Fig. 1g, Fig. S5a-b; Results 'scRNA-seq unravels novel cell states'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: composition
+  direction: down
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: Chi-squared p reported per cell type in Fig. 1g; 5 T1D vs 11 non-diabetic donors
+  unit_of_analysis: cells (pooled across donors)
+  method: Chi-squared test on cell counts per donor group (Fig. 1g; Fig. S5a-b)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Stated as lower in T1D than in AAb+ or Control, so the AAb+ vs non-diabetic contrast is not claimed to differ. Statistic is cell-level
+    on pooled cells, not per donor. The text attributes the acinar/ductal rise to the difficulty of isolating pure islets from T1D donors.
+- id: fasolino2022-C02
+  paper: fasolino2022
+  statement: Acinar cells make up a larger share of islet-preparation cells in T1D donors than in non-diabetic donors.
+  quote: both acinar and ductal cells comprised a higher portion in the T1D cohort
+  location: Fig. S5a-b; Results 'scRNA-seq unravels novel cell states'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Acinar
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: Chi-squared, cell-level (Fig. 1g); 5 T1D vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: Chi-squared test on cell counts per donor group (Fig. 1g; Fig. S5a-b)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Authors read this as an islet-isolation purity artefact in T1D donors, not as biology. Same sentence as the ductal claim; split by cell
+    type.
+- id: fasolino2022-C03
+  paper: fasolino2022
+  statement: Ductal cells make up a larger share of islet-preparation cells in T1D donors than in non-diabetic donors.
+  quote: both acinar and ductal cells comprised a higher portion in the T1D cohort
+  location: Fig. S5a-b; Results 'scRNA-seq unravels novel cell states'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: Chi-squared, cell-level (Fig. 1g); 5 T1D vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: Chi-squared test on cell counts per donor group (Fig. 1g; Fig. S5a-b)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Authors read this as an islet-isolation purity artefact in T1D donors. Same sentence as the acinar claim.
+- id: fasolino2022-C04
+  paper: fasolino2022
+  statement: Within the beta cell compartment, a Beta-2 cluster expresses higher levels of the stress response genes NPTX2 and GDF15 than the
+    Beta-1 cluster.
+  quote: expressed higher levels of stress response genes such as NPTX2 and GDF15
+  location: Results 'scRNA-seq unravels novel cell states'; Table S4
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: Beta-2 (stress response); Beta-1
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - NPTX2
+  - GDF15
+  gene_source: Supplementary Table S4 (Beta-1 vs Beta-2 DE list)
+  reported_stat: no statistic in text; DE by edgeR on cells (Table S4)
+  unit_of_analysis: cells (pooled across donors)
+  method: edgeR on single cells (TooManyCells)
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Beta-1 and Beta-2 are clusters from the TooManyCells tree of endocrine and ductal cells, not defined by marker panels alone. Both clusters
+    contain cells of all donor groups.
+- id: fasolino2022-C05
+  paper: fasolino2022
+  statement: A Ductal-1 cluster is enriched for endocrine-fate transcription factors PDX1 and NKX6-1.
+  quote: were enriched for transcription factors (TFs) associated with the endocrine cell fate
+  location: Results 'scRNA-seq unravels novel cell states'; Table S5
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: Ductal-1
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - PDX1
+  - NKX6-1
+  gene_source: Supplementary Table S5 (Ductal-1 vs Ductal-2)
+  reported_stat: no statistic in text
+  unit_of_analysis: cells (pooled across donors)
+  method: edgeR on single cells (TooManyCells)
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Ductal-1 is also the cluster that splits into T1D-enriched and control-enriched cells (Fig. 1f).
+- id: fasolino2022-C06
+  paper: fasolino2022
+  statement: A Ductal-2 cluster expresses acinar transcription factors PTF1A and GATA4.
+  quote: those in the Ductal-2 cluster expressed acinar TFs (i.e., PTF1A and GATA4)
+  location: Results 'scRNA-seq unravels novel cell states'; Table S5, S6
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: Ductal-2
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - PTF1A
+  - GATA4
+  gene_source: Supplementary Table S5 (Ductal-1 vs Ductal-2); S6 (Ductal-2 vs Acinar-2)
+  reported_stat: no statistic in text
+  unit_of_analysis: cells (pooled across donors)
+  method: edgeR on single cells (TooManyCells)
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Could reflect ductal-acinar intermediate cells or ambient RNA; the authors do not discuss this.
+- id: fasolino2022-C07
+  paper: fasolino2022
+  statement: A 'Hybrid' cell population (5.7% of cells) exists that expresses INS most highly and is not explained by doublets.
+  quote: the gene expressed most highly and consistently in Hybrid cells was INS
+  location: Results 'scRNA-seq unravels novel cell states'; Fig. 1d, Extended Data Fig. 4d-f
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Endocrine (other)
+  cell_state: Hybrid
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - INS
+  gene_source: text
+  reported_stat: 4,001 cells, 5.7% of 69,645
+  unit_of_analysis: cells (pooled across donors)
+  method: TooManyCells clustering, label transfer (GSE145126)
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Mixed Garnett labels (beta, alpha, PP by label transfer). Excluded from all downstream analysis by the authors as possible doublets;
+    no donor-group claim is made.
+- id: fasolino2022-C08
+  paper: fasolino2022
+  statement: Immune cells are the top cell type for T1D genetic risk enrichment, and also for asthma.
+  quote: immune cells were the top cell type associated with T1D and asthma
+  location: Fig. S4d; Results 'scRNA-seq unravels novel cell states'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Immune (other)
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: enriched
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: Supplementary Fig. S4d (CELLEX/CELLECT S-LDSC results)
+  reported_stat: Bonferroni-significant S-LDSC (p < 0.05)
+  unit_of_analysis: cell types (cell-type specificity of expression)
+  method: CELLEX expression specificity + CELLECT S-LDSC with T1D GWAS
+  testable_with: rna
+  test_template: genetic_enrichment
+  requires: ''
+  notes: Does not depend on donor group (specificity across annotated cell types).
+- id: fasolino2022-C09
+  paper: fasolino2022
+  statement: Beta cells are the top cell type for T2D genetic risk enrichment.
+  quote: beta cells were the top cell type associated with T2D
+  location: Fig. S4d; Results 'scRNA-seq unravels novel cell states'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: enriched
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: Supplementary Fig. S4d
+  reported_stat: Bonferroni-significant S-LDSC (p < 0.05)
+  unit_of_analysis: cell types (cell-type specificity of expression)
+  method: CELLEX + CELLECT S-LDSC with T2D GWAS
+  testable_with: rna
+  test_template: genetic_enrichment
+  requires: ''
+  notes: A T2D genetics control in a T1D paper; no T2D donors were profiled.
+- id: fasolino2022-C10
+  paper: fasolino2022
+  statement: Beta-1 cells of T1D donors have a very large set of downregulated genes compared with non-diabetic donors.
+  quote: A large number of genes was downregulated in T1D (9,512 genes)
+  location: Fig. 2b, S7a; Results 'Comparison of endocrine and exocrine cells'; Table S10
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: Beta-1
+  claim_type: de_gene
+  direction: down
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table S10 (T1D vs Control, individual cells); S13 (pseudobulk)
+  reported_stat: 9,512 down genes (cell-level DE); 5 T1D vs 11 non-diabetic donors
+  unit_of_analysis: cells (pooled across donors)
+  method: edgeR on individual cells through TooManyCells (FDR < 0.05, FC > 0.1); pseudobulk tables by muscat/edgeR (p < 0.05, FC > 1)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: The cell-level DE call treats cells as independent, so the gene count is inflated; the authors say pseudobulk gives different (fewer)
+    genes and use cell-level genes for downstream analysis. Direction is of the gene set as a whole; no single gene is named.
+- id: fasolino2022-C11
+  paper: fasolino2022
+  statement: Beta-1 cells of AAb+ donors have a large set of downregulated genes compared with non-diabetic donors, overlapping those of T1D beta
+    cells.
+  quote: AAB+ (3,666 genes) Beta-1 cells compared to Controls
+  location: Fig. 2b, S7a; Results 'Comparison of endocrine and exocrine cells'; Table S8
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: Beta-1
+  claim_type: de_gene
+  direction: down
+  comparison: AAb+ vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table S8 (AAb+ vs Control, individual cells); S11 (pseudobulk)
+  reported_stat: 3,666 down genes in AAb+ Beta-1 (cell-level); 2,896 (28%) shared with T1D, p < 2.2e-16; 8 AAb+ vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: edgeR on individual cells through TooManyCells (FDR < 0.05, FC > 0.1); pseudobulk tables by muscat/edgeR (p < 0.05, FC > 1)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: AAb+ and T1D kept as two claims; the overlap itself is not claimed here. One AAb+ donor (HPAP019) was beta-cell enriched before capture,
+    which can distort cell-type shares and expression.
+- id: fasolino2022-C12
+  paper: fasolino2022
+  statement: Immune/stress response and apoptosis pathways, including the TP53 pathway, are downregulated in Beta-1 cells of T1D donors compared
+    with non-diabetic donors.
+  quote: immune/stress response and apoptosis-related
+  location: Fig. 2b, S7a; Results 'Comparison of endocrine and exocrine cells'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: Beta-1
+  claim_type: de_pathway
+  direction: down
+  comparison: T1D vs non-diabetic
+  genes:
+  - TP53
+  gene_source: Supplementary Fig. 2b/S7a (Metascape on Tables S10, S13 gene lists)
+  reported_stat: Metascape p < 1e-6 cut-off; 5 T1D vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: Metascape on cell-level DE genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Pathway lists are Metascape GO/KEGG terms; member genes must be taken from the DE tables. The authors suggest surviving beta cells downregulate
+    immune and apoptotic signalling.
+- id: fasolino2022-C13
+  paper: fasolino2022
+  statement: Immune/stress response and apoptosis pathways, including the TP53 pathway, are downregulated in Beta-1 cells of AAb+ donors compared
+    with non-diabetic donors.
+  quote: immune/stress response and apoptosis-related
+  location: Fig. 2b, S7a; Results 'Comparison of endocrine and exocrine cells'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: Beta-1
+  claim_type: de_pathway
+  direction: down
+  comparison: AAb+ vs non-diabetic
+  genes:
+  - TP53
+  gene_source: Supplementary Fig. 2b/S7a (Metascape on Tables S8, S11 gene lists)
+  reported_stat: Metascape p < 1e-6 cut-off; 8 AAb+ vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: Metascape on cell-level DE genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Same sentence as the T1D claim; split by group.
+- id: fasolino2022-C14
+  paper: fasolino2022
+  statement: The immune checkpoint gene CD274 (PD-L1) is upregulated in Beta-1 cells of AAb+ donors compared with non-diabetic donors.
+  quote: expression of immune checkpoint protein PDL-1 (CD274) is upregulated in AAB+ Beta-1 cells
+  location: Results 'Comparison of endocrine and exocrine cells'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: Beta-1
+  claim_type: de_gene
+  direction: up
+  comparison: AAb+ vs non-diabetic
+  genes:
+  - CD274
+  gene_source: Supplementary Table S8 (AAb+ vs Control, individual cells); S11 (pseudobulk)
+  reported_stat: cell-level DE (Table S8); 8 AAb+ vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: edgeR on individual cells through TooManyCells (FDR < 0.05, FC > 0.1); pseudobulk tables by muscat/edgeR (p < 0.05, FC > 1)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Offered as evidence that AAb+ beta cells are spared from immune destruction; no T1D statement for CD274.
+- id: fasolino2022-C15
+  paper: fasolino2022
+  statement: The TNF-alpha/NF-kappa B signalling pathway is downregulated in Beta-2 cells of T1D donors compared with non-diabetic donors.
+  quote: was significantly downregulated across the two donor groups in the Beta-2 cell population
+  location: Fig. 2c, S7b; Results 'Comparison of endocrine and exocrine cells'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: Beta-2
+  claim_type: de_pathway
+  direction: down
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: Fig. 2c/S7b (Metascape on Tables S10, S13)
+  reported_stat: Metascape p < 1e-6; 5 T1D vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: Metascape on cell-level DE genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Beta-2 has few DE genes (283 up genes shared, 4%). The sentence names the two donor groups together.
+- id: fasolino2022-C16
+  paper: fasolino2022
+  statement: The TNF-alpha/NF-kappa B signalling pathway is downregulated in Beta-2 cells of AAb+ donors compared with non-diabetic donors.
+  quote: was significantly downregulated across the two donor groups in the Beta-2 cell population
+  location: Fig. 2c, S7b; Results 'Comparison of endocrine and exocrine cells'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: Beta-2
+  claim_type: de_pathway
+  direction: down
+  comparison: AAb+ vs non-diabetic
+  genes: []
+  gene_source: Fig. 2c/S7b (Metascape on Tables S8, S11)
+  reported_stat: Metascape p < 1e-6; 8 AAb+ vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: Metascape on cell-level DE genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Same sentence as the T1D claim; split by group.
+- id: fasolino2022-C17
+  paper: fasolino2022
+  statement: Ductal-1 cells of T1D donors have a very large set of upregulated genes compared with non-diabetic donors, enriched for apoptosis,
+    stress and immune response pathways.
+  quote: A large number of genes was upregulated in T1D (7,175 genes)
+  location: Fig. 2d, S8a; Results 'Comparison of endocrine and exocrine cells'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: Ductal-1
+  claim_type: de_gene
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table S10 (T1D vs Control, individual cells); S13 (pseudobulk)
+  reported_stat: 7,175 up genes (cell-level); 5 T1D vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: edgeR on individual cells through TooManyCells (FDR < 0.05, FC > 0.1); pseudobulk tables by muscat/edgeR (p < 0.05, FC > 1)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Cell-level DE, inflated gene counts. Ductal-1 shows a clear T1D-enriched vs Control-enriched split on the tree (Fig. 1f).
+- id: fasolino2022-C18
+  paper: fasolino2022
+  statement: Ductal-1 cells of AAb+ donors have a large set of upregulated genes compared with non-diabetic donors, enriched for apoptosis, stress
+    and immune response pathways.
+  quote: upregulated in T1D (7,175 genes) and AAB+ (4,371 genes) Ductal-1 cells
+  location: Fig. 2d, S8a; Results 'Comparison of endocrine and exocrine cells'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: Ductal-1
+  claim_type: de_gene
+  direction: up
+  comparison: AAb+ vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table S8 (AAb+ vs Control, individual cells); S11 (pseudobulk)
+  reported_stat: 4,371 up genes (cell-level); 2,283 (25%) shared with T1D, p < 1e-12; 8 AAb+ vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: edgeR on individual cells through TooManyCells (FDR < 0.05, FC > 0.1); pseudobulk tables by muscat/edgeR (p < 0.05, FC > 1)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Same sentence as the T1D claim; split by group.
+- id: fasolino2022-C19
+  paper: fasolino2022
+  statement: Ductal-2 cells of T1D donors have a very large set of upregulated genes compared with non-diabetic donors.
+  quote: many upregulated genes were observed in T1D (6,841 genes)
+  location: Fig. 2e, S8b; Results 'Comparison of endocrine and exocrine cells'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: Ductal-2
+  claim_type: de_gene
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table S10 (T1D vs Control, individual cells); S13 (pseudobulk)
+  reported_stat: 6,841 up genes (cell-level); 5 T1D vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: edgeR on individual cells through TooManyCells (FDR < 0.05, FC > 0.1); pseudobulk tables by muscat/edgeR (p < 0.05, FC > 1)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Cell-level DE, inflated gene counts.
+- id: fasolino2022-C20
+  paper: fasolino2022
+  statement: Ductal-2 cells of AAb+ donors have far fewer upregulated genes than T1D ductal-2 cells when compared with non-diabetic donors, with
+    modest overlap.
+  quote: not nearly as many upregulated genes in AAB+ cells (1,106 genes)
+  location: Fig. 2e, S8b; Results 'Comparison of endocrine and exocrine cells'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: Ductal-2
+  claim_type: de_gene
+  direction: up
+  comparison: AAb+ vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table S8 (AAb+ vs Control, individual cells); S11 (pseudobulk)
+  reported_stat: 1,106 up genes (cell-level); 11% overlap with T1D, p < 1e-12; 8 AAb+ vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: edgeR on individual cells through TooManyCells (FDR < 0.05, FC > 0.1); pseudobulk tables by muscat/edgeR (p < 0.05, FC > 1)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: The claim is that AAb+ Ductal-2 changes are present but much weaker than in T1D.
+- id: fasolino2022-C21
+  paper: fasolino2022
+  statement: Apoptosis, stress and immune response pathways are upregulated in ductal cells of T1D donors compared with non-diabetic donors.
+  quote: pathways upregulated in T1D and AAB+ cells are associated with apoptosis, stress, and immune response
+  location: Fig. 2d-e, S8; Results 'Comparison of endocrine and exocrine cells'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: Ductal-1; Ductal-2
+  claim_type: de_pathway
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: Fig. 2d-e, S8a-b (Metascape on Tables S10, S13)
+  reported_stat: Metascape p < 1e-6; 5 T1D vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: Metascape on cell-level DE genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Stated for Ductal-1 (explicitly) and across both ductal populations.
+- id: fasolino2022-C22
+  paper: fasolino2022
+  statement: Apoptosis, stress and immune response pathways are upregulated in ductal cells of AAb+ donors compared with non-diabetic donors.
+  quote: pathways upregulated in T1D and AAB+ cells are associated with apoptosis, stress, and immune response
+  location: Fig. 2d, S8a; Results 'Comparison of endocrine and exocrine cells'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: Ductal-1; Ductal-2
+  claim_type: de_pathway
+  direction: up
+  comparison: AAb+ vs non-diabetic
+  genes: []
+  gene_source: Fig. 2d, S8a (Metascape on Tables S8, S11)
+  reported_stat: Metascape p < 1e-6; 8 AAb+ vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: Metascape on cell-level DE genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Same sentence as the T1D claim; stated explicitly for Ductal-1 and (modestly) Ductal-2.
+- id: fasolino2022-C23
+  paper: fasolino2022
+  statement: Autophagy, stress response and immune-related pathways are higher in beta cells (Beta-1 and Beta-2) of AAb+ donors than in beta cells
+    of T1D donors.
+  quote: genes associated with autophagy, stress response, and immune-related pathways were activated in AAB+ cells
+  location: Fig. 2g-h, S7a-b; Results 'Comparison of endocrine and exocrine cells'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: Beta-1; Beta-2
+  claim_type: de_pathway
+  direction: up
+  comparison: AAb+ vs T1D (direct comparison)
+  genes: []
+  gene_source: Supplementary Table S9 (T1D vs AAb+, individual cells); S12 (pseudobulk)
+  reported_stat: Metascape p < 1e-6; 8 AAb+ vs 5 T1D donors
+  unit_of_analysis: cells (pooled across donors)
+  method: Metascape on cell-level DE genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Direct AAb+ vs T1D contrast; the project has no standard code for it, so the authors' orientation is kept (case = AAb+).
+- id: fasolino2022-C24
+  paper: fasolino2022
+  statement: Apoptotic, metabolic, protein-folding and immune-response pathways are higher in ductal cells of T1D donors than in ductal cells
+    of AAb+ donors.
+  quote: apoptotic, metabolic, protein folding, and immune responses were activated in T1D ductal cells
+  location: Fig. 2i-j, S8a-b; Results 'Comparison of endocrine and exocrine cells'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: Ductal-1; Ductal-2
+  claim_type: de_pathway
+  direction: up
+  comparison: T1D vs AAb+ (direct comparison)
+  genes: []
+  gene_source: Supplementary Table S9 (T1D vs AAb+, individual cells); S12 (pseudobulk)
+  reported_stat: Metascape p < 1e-6; 5 T1D vs 8 AAb+ donors
+  unit_of_analysis: cells (pooled across donors)
+  method: Metascape on cell-level DE genes
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Direct T1D vs AAb+ contrast; no standard code for it in the project.
+- id: fasolino2022-C25
+  paper: fasolino2022
+  statement: Interferon alpha and beta response pathways are higher in ductal cells of T1D donors than in ductal cells of non-diabetic donors.
+  quote: interferon alpha and beta pathways, known to be critical in T1D disease pathogenesis
+  location: Extended Data Fig. 5d (GSEA); Results 'Comparison of endocrine and exocrine cells'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: Ductal-1; Ductal-2
+  claim_type: de_pathway
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: Extended Data Fig. 5d (GSEA on ranked Table S10 / S13 lists; MSigDB hallmark)
+  reported_stat: GSEA FDR q vs NES in Ductal-1 and Ductal-2; 5 T1D vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: GSEA preranked (4.0.1) on DE ranks
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Hallmark interferon alpha/beta sets; cell-level ranking.
+- id: fasolino2022-C26
+  paper: fasolino2022
+  statement: Interferon alpha and beta response pathways are higher in ductal cells of T1D donors than in ductal cells of AAb+ donors.
+  quote: were significantly elevated in T1D ductal cells compared to either Control or AAB+ ductal cells
+  location: Extended Data Fig. 5d (GSEA); Results 'Comparison of endocrine and exocrine cells'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: Ductal-1; Ductal-2
+  claim_type: de_pathway
+  direction: up
+  comparison: T1D vs AAb+ (direct comparison)
+  genes: []
+  gene_source: Extended Data Fig. 5d (GSEA on ranked Table S9 / S12 lists)
+  reported_stat: GSEA FDR q vs NES; 5 T1D vs 8 AAb+
+  unit_of_analysis: cells (pooled across donors)
+  method: GSEA preranked (4.0.1)
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Same sentence as the T1D vs non-diabetic claim; this is the AAb+ comparator.
+- id: fasolino2022-C27
+  paper: fasolino2022
+  statement: In Beta-1 cells of GAD-autoantibody-positive donors, expression of 1,473 genes correlates positively with the anti-GAD titer, more
+    than in any other cell type; no negative correlations reached significance.
+  quote: the top cell type with the largest number of genes (1,473) with significant correlation
+  location: Fig. 3a-b; Results 'Beta cell gene signature is correlated with the anti-GAD titer'; Table S14
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: Beta-1
+  claim_type: clinical_association
+  direction: associated_pos
+  comparison: along anti-GAD titer within GAD+ AAb+ donors (higher titer = higher expression)
+  genes: []
+  gene_source: Supplementary Table S14 (1,473 genes; columns gene, logFC, pval, FDR)
+  reported_stat: Spearman correlation > 0.9 and p < 0.05 per gene (text says R2 > 0.99 in the Fig. 3 legend); n = 7 single-GAD+ AAb+ donors (8
+    AAb+ minus the double-AAb donor HPAP043); 6,904 Beta-1 cells
+  unit_of_analysis: donors (pseudobulk by muscat)
+  method: Spearman correlation of donor pseudobulk expression with anti-GAD titer
+  testable_with: rna
+  test_template: pathology_correlation
+  requires: anti-GAD autoantibody titre per AAb+ donor
+  notes: With only about seven donors a Spearman rho > 0.9 is reached by chance for many genes; the claim is that Beta-1 has the largest count.
+    Titres are from the paper's Table 1; the number 7 is inferred from the text (one of 8 AAb+ donors has two autoantibodies), not stated. Fig.
+    3 legend and Methods give different thresholds.
+- id: fasolino2022-C28
+  paper: fasolino2022
+  statement: Endocytosis, lysosome, protein processing in the ER and MAPK signalling are enriched among the Beta-1 genes that rise with anti-GAD
+    titer.
+  quote: highlighted the relevance of endocytosis, lysosome, protein processing in ER and MAPK signaling
+  location: Fig. 3c; Results 'Beta cell gene signature is correlated with the anti-GAD titer'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: Beta-1
+  claim_type: de_pathway
+  direction: associated_pos
+  comparison: along anti-GAD titer within GAD+ AAb+ donors (higher titer = higher expression)
+  genes: []
+  gene_source: Supplementary Table S14 (1,473 genes); Metascape GO/KEGG in Fig. 3c
+  reported_stat: Metascape; 1,473 genes
+  unit_of_analysis: donors (pseudobulk) for the gene list; term enrichment on the gene list
+  method: Metascape on genes correlated with GAD titer
+  testable_with: rna
+  test_template: geneset_shift
+  requires: anti-GAD titre
+  notes: Depends on C27 being reproducible in another dataset with titres.
+- id: fasolino2022-C29
+  paper: fasolino2022
+  statement: Genes of the MHC class II pathway are expressed mainly in immune, endothelial and ductal clusters.
+  quote: genes associated with MHC Class II activity were enriched in Immune, Endothelial, and Ductal clusters
+  location: Extended Data Fig. 6a-d; Results 'MHC Class II expression is enriched in T1D ductal cells'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Immune (other); Endothelial; Ductal
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: Extended Data Fig. 6 (MHC class II complex / activity gene sets)
+  reported_stat: not summarised in text
+  unit_of_analysis: cells (pooled across donors)
+  method: mean module expression across the TooManyCells tree
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Descriptive; the cluster-level enrichment is not tested statistically in the text. Endocrine cell types are not enriched.
+- id: fasolino2022-C30
+  paper: fasolino2022
+  statement: A population of MHC class II-expressing (HLA-DPB1+ KRT19+) ductal cells makes up a larger share of cells in T1D donors than in non-diabetic
+    donors; 91% of T1D versus 35% of control Ductal-1 cells.
+  quote: cells from T1D donors disproportionately contributed to this population of MHC Class II-expressing ductal cells
+  location: Fig. 4a-c; Results 'MHC Class II expression is enriched in T1D ductal cells'
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: HLA-DPB1+KRT19+ MHC class II-expressing ductal cells
+  claim_type: composition
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes:
+  - HLA-DPB1
+  - KRT19
+  gene_source: text
+  reported_stat: 'p < 2.2e-16 (Chi-squared across groups; Fisher exact for Ductal-1: 91% T1D vs 35% control; 4,154 T1D and 4,217 control Ductal-1
+    cells); donor-level box plots 11 control, 8 AAb+, 5 T1D (Fig. 4c)'
+  unit_of_analysis: cells (pooled), with a per-donor box plot
+  method: Chi-squared and Fisher exact tests on cell counts
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: The test is on pooled cells; the per-donor frequencies are shown but no donor-level test is quoted. HLA-DPB1 and KRT19 are used as the
+    pair defining the population; 7,588 cells (10.9% of cells). The Discussion states T1D differs from both non-diabetic and AAb+, but AAb+ is
+    not reported separately in the text.
+- id: fasolino2022-C31
+  paper: fasolino2022
+  statement: Ductal-2 cells of T1D donors are enriched for the dendritic cell DC1 (cross-presenting cDC1) gene signature compared with non-diabetic
+    donors.
+  quote: a highly significant enrichment of the DC1 gene signature in Ductal-2 cells of T1D donors
+  location: Fig. 4d, Extended Data Fig. 7a; Results 'T1D ductal cells assume the transcriptional identity of dendritic cells'
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: Ductal-2; DC1 signature
+  claim_type: de_pathway
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes:
+  - CLEC9A
+  gene_source: DC1 signature from Villani et al. 2017 (reference 47); GSEA in Extended Data Fig. 7a
+  reported_stat: GSEA, highly significant (NES and FDR in Fig. 4d); no other annotated cell type enriched; 5 T1D vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: GSEA preranked on T1D vs control DE ranks with DC subtype signatures
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Signature taken from human blood DCs. Other DC subtype signatures were not significant. Beta-1 cells were the negative comparison (Fig.
+    4d).
+- id: fasolino2022-C32
+  paper: fasolino2022
+  statement: CD80 and CD86 are not expressed in ductal cells of T1D donors, so the DC-like ductal cells lack costimulatory signals.
+  quote: We found that CD80 and CD86 were not expressed in T1D ductal cells
+  location: Fig. 4e; Results 'T1D ductal cells assume the transcriptional identity of dendritic cells'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: T1D vs non-diabetic
+  genes:
+  - CD80
+  - CD86
+  gene_source: text
+  reported_stat: not expressed; no statistic
+  unit_of_analysis: cells (pooled across donors)
+  method: expression on the tree
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: A non-expression statement, not a group difference; direction NA. A null pattern in other datasets is expected to be near zero expression
+    in all groups.
+- id: fasolino2022-C33
+  paper: fasolino2022
+  statement: The T-cell-inhibitory receptor VSIR is expressed at a higher level in ductal cells of T1D donors than in non-diabetic donors.
+  quote: showed higher expression in T1D compared with control ductal cells
+  location: Extended Data Fig. 7b; Results 'T1D ductal cells assume the transcriptional identity of dendritic cells'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes:
+  - VSIR
+  gene_source: Extended Data Fig. 7b
+  reported_stat: no statistic in text; 5 T1D vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: expression comparison
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Supports the tolerogenic-DC reading; secondary.
+- id: fasolino2022-C34
+  paper: fasolino2022
+  statement: The interferon-associated genes ICAM1, ISG20 and IRF7 are expressed at higher levels in ductal cells of T1D donors than in non-diabetic
+    donors.
+  quote: ductal cells in T1D expressed high levels of interferon genes such as ICAM1, ISG20
+  location: Fig. 4f, Extended Data Fig. 5d; Results 'T1D ductal cells assume the transcriptional identity of dendritic cells'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes:
+  - ICAM1
+  - ISG20
+  - IRF7
+  gene_source: Supplementary Table S10 / S13 (T1D vs Control)
+  reported_stat: no statistic in text; 5 T1D vs 11 non-diabetic
+  unit_of_analysis: cells (pooled across donors)
+  method: edgeR on individual cells through TooManyCells (FDR < 0.05, FC > 0.1); pseudobulk tables by muscat/edgeR (p < 0.05, FC > 1)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: ''
+- id: fasolino2022-C35
+  paper: fasolino2022
+  statement: HLA-DR+ cytokeratin+ ductal cells (MHC class II protein) make up a larger share of cells in T1D donors than in non-diabetic or AAb+
+    donors by CyTOF.
+  quote: HLA-DR-expressing ductal cells made up a larger percentage of total cells across individual T1D donors
+  location: Fig. 5a-c; Results 'Multimodal confirmation of MHC Class II+ ductal cells'
+  centrality: main
+  modality: imaging
+  region: islet
+  cell_type: Ductal
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes:
+  - HLA-DR
+  gene_source: text
+  reported_stat: per-donor p = 0.00507 (Fig. 5c; 4 T1D, 4 AAb+, 4 control); Chi-squared p < 1e-6 on pooled cells (Fig. 5b)
+  unit_of_analysis: donors (box plot, n = 4 per group); cells for the Chi-squared test
+  method: Kruskal-Wallis or one-way ANOVA across the three groups (after normality test); Chi-squared on cells
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Protein-level (CyTOF, 35 proteins, about 7 million cultured dissociated islet cells, 12 donors also profiled by scRNA-seq). CyTOF is
+    mass cytometry, not imaging; the vocabulary has no entry, so 'imaging' is used for protein assays. The RNA counterpart is the HLA-DPB1+KRT19+
+    claim. The p-value is for the three-group test, not T1D vs non-diabetic alone.
+- id: fasolino2022-C36
+  paper: fasolino2022
+  statement: HLA-DR+ cytokeratin+ ductal cells make up a larger share of cells in T1D pancreas tissue than in non-diabetic or AAb+ tissue by imaging
+    mass cytometry.
+  quote: MHC Class II-expressing ductal cells were predominately present in T1D donors
+  location: Fig. 5f-h, Extended Data Fig. 9; Results 'Multimodal confirmation of MHC Class II+ ductal cells'
+  centrality: main
+  modality: imaging
+  region: pancreas
+  cell_type: Ductal
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes:
+  - HLA-DR
+  gene_source: text
+  reported_stat: 'per-donor one-way ANOVA p = 1e-16 (Fig. 5h legend: 4 T1D, 7 AAb+, 5 control); text says 19 donors, 143 slides, more than 1 million
+    cells; 11 donors not in scRNA-seq'
+  unit_of_analysis: donors (box plot); cells for the Chi-squared test (34,983 T1D, 3,711 AAb+, 4,635 control cells)
+  method: one-way ANOVA of per-donor percentage; Chi-squared on cell counts
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Native pancreas sections (not cultured islets). The text reports 19 donors but the legend counts 16 (4 + 7 + 5); not resolved here. Protein-level;
+    not testable in RNA data. Independent donors from the scRNA-seq set for 11 of them.
+- id: fasolino2022-C37
+  paper: fasolino2022
+  statement: HLA-DR+ cytokeratin+ ductal cells are surrounded by CD4+ T cells and myeloid cells, including CD11B+ dendritic cells, in T1D pancreas
+    tissue.
+  quote: HLADR-expressing ductal cells were surrounded by CD4+ T cells and myeloid cells
+  location: Extended Data Fig. 10d-f; Results 'Multimodal confirmation of MHC Class II+ ductal cells'
+  centrality: main
+  modality: imaging
+  region: pancreas
+  cell_type: Ductal; T cells; Macrophages; Dendritic cells
+  cell_state: ''
+  claim_type: spatial_colocalisation
+  direction: enriched
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: text
+  reported_stat: permutation test p < 1e-2 vs random cells; 195,633 cells in the neighbourhood comparison
+  unit_of_analysis: cells (neighbourhood of HLA-DR+ cytokeratin+ ductal cells)
+  method: permutation test against 100 random neighbourhoods (20 pixel radius)
+  testable_with: spatial
+  test_template: spatial_neighbourhood
+  requires: ''
+  notes: No donor-group split in this test. Needs a spatial dataset with MHC class II-high ductal cells and T and myeloid cell annotations; IMC
+    annotations of CD4 T cells are by a machine-learning classifier.
+- id: fasolino2022-C38
+  paper: fasolino2022
+  statement: The frequency of CD11B+ myeloid cells tracks the frequency of MHC class II-expressing ductal cells across donor groups in both CyTOF
+    and IMC.
+  quote: was highly correlated with the frequency of MHC Class II expressing ductal cells
+  location: Extended Data Fig. 10b-c; Results 'Multimodal confirmation of MHC Class II+ ductal cells'
+  centrality: secondary
+  modality: imaging
+  region: pancreas
+  cell_type: Ductal; Macrophages
+  cell_state: ''
+  claim_type: pathology_association
+  direction: associated_pos
+  comparison: across donor groups (T1D, AAb+, control; group medians)
+  genes: []
+  gene_source: text
+  reported_stat: correlation of group medians (three points per modality); only myeloid cells significant
+  unit_of_analysis: donor groups (medians of per-donor percentages)
+  method: correlation of per-group medians
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Correlation over three group medians; the Extended Data legend says only myeloid cells were significant.

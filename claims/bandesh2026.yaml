@@ -1,0 +1,1112 @@
+- id: bandesh2026-C01
+  paper: bandesh2026
+  statement: The share of beta cells among endocrine cells is lower in T2D islets than in non-diabetic islets.
+  quote: β-cell/endocrine proportions were 13-15% lower in T2D islets
+  location: Results, Significant β-cell loss; Fig. 1E
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: composition
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: T2D 42.2 ± 11.3% vs ND 55.2 ± 10.7%, P = 0.006 (Tukey); 17 ND, 14 PD, 17 T2D donors (IIDP, independent of HPAP).
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: ANOVA followed by Tukey HSD on per-donor percentages
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Proportion is of endocrine cells (not all cells). Dataset EV5 holds the per-donor counts. Abstract: about 25-30% beta-cell reduction in T2D once subpopulation shifts are included.'
+- id: bandesh2026-C02
+  paper: bandesh2026
+  statement: The share of beta cells among endocrine cells is lower in T2D islets than in prediabetic islets.
+  quote: β-cell/endocrine proportions were 13-15% lower in T2D islets
+  location: Results, Significant β-cell loss; Fig. 1E
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: composition
+  direction: down
+  comparison: T2D vs prediabetic
+  genes: []
+  gene_source: ''
+  reported_stat: T2D 42.2 ± 11.3% vs PD 57.2 ± 12.9%, P = 0.002 (Tukey); 17 ND, 14 PD, 17 T2D donors (IIDP, independent of HPAP).
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: ANOVA followed by Tukey HSD on per-donor percentages
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Prediabetic = HbA1c 5.7-6.4% (ADA), not a clinical diagnosis.
+- id: bandesh2026-C03
+  paper: bandesh2026
+  statement: The share of alpha cells among endocrine cells is higher in T2D islets than in non-diabetic islets.
+  quote: α-cell proportions were correspondingly higher in T2D islets
+  location: Results, Significant β-cell loss; Fig. 1E
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: T2D 48.7 ± 11.2% vs ND 35.8 ± 10.5%, P = 0.006; 17 ND, 14 PD, 17 T2D donors (IIDP, independent of HPAP).
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: ANOVA followed by Tukey HSD on per-donor percentages
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: ''
+- id: bandesh2026-C04
+  paper: bandesh2026
+  statement: The share of alpha cells among endocrine cells is higher in T2D islets than in prediabetic islets.
+  quote: α-cell proportions were correspondingly higher in T2D islets
+  location: Results, Significant β-cell loss; Fig. 1E
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: T2D vs prediabetic
+  genes: []
+  gene_source: ''
+  reported_stat: T2D 48.7 ± 11.2% vs PD 35.7 ± 13.6%, P = 0.009; 17 ND, 14 PD, 17 T2D donors (IIDP, independent of HPAP).
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: ANOVA followed by Tukey HSD on per-donor percentages
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: ''
+- id: bandesh2026-C05
+  paper: bandesh2026
+  statement: Delta-cell shares among endocrine cells do not differ between T2D, prediabetic and non-diabetic islets.
+  quote: Relative δ- and γ-cell proportions were comparable between groups
+  location: Results, Significant β-cell loss; Fig. 1D
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Delta
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: no significant difference; 17 ND, 14 PD, 17 T2D donors (IIDP, independent of HPAP).
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: ANOVA followed by Tukey HSD on per-donor percentages
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: No-difference claim; applies to T2D vs ND and T2D vs PD.
+- id: bandesh2026-C06
+  paper: bandesh2026
+  statement: Gamma (PP)-cell shares among endocrine cells do not differ between T2D, prediabetic and non-diabetic islets.
+  quote: Relative δ- and γ-cell proportions were comparable between groups
+  location: Results, Significant β-cell loss; Fig. 1D
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: PP
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: no significant difference; 17 ND, 14 PD, 17 T2D donors (IIDP, independent of HPAP).
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: ANOVA followed by Tukey HSD on per-donor percentages
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: No-difference claim; gamma cells are pancreatic polypeptide (PP) cells. Applies to T2D vs ND and T2D vs PD.
+- id: bandesh2026-C07
+  paper: bandesh2026
+  statement: Beta-cell proportion falls with rising HbA1c across all donors.
+  quote: significant inverse correlation between reduced β-cell proportions and elevated HbA1c levels
+  location: Results, Significant β-cell loss; Fig. 1F
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: clinical_association
+  direction: associated_neg
+  comparison: along HbA1c (continuous; beta proportion decreases as HbA1c rises)
+  genes: []
+  gene_source: ''
+  reported_stat: Spearman's r = -0.39, P = 0.006; 48 donors (ND, PD, T2D pooled)
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: Spearman correlation across donors
+  testable_with: rna
+  test_template: pathology_correlation
+  requires: HbA1c per donor
+  notes: All three groups pooled.
+- id: bandesh2026-C08
+  paper: bandesh2026
+  statement: Alpha-cell proportion rises with rising HbA1c across all donors.
+  quote: α-cell expansion also correlated with elevated HbA1c
+  location: Results, Significant β-cell loss; Fig. 1G
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: clinical_association
+  direction: associated_pos
+  comparison: along HbA1c (continuous; alpha proportion increases as HbA1c rises)
+  genes: []
+  gene_source: ''
+  reported_stat: Spearman's r = 0.38, P = 0.007; 48 donors
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: Spearman correlation across donors
+  testable_with: rna
+  test_template: pathology_correlation
+  requires: HbA1c per donor
+  notes: All three groups pooled.
+- id: bandesh2026-C09
+  paper: bandesh2026
+  statement: 'A beta-cell subpopulation enriched for insulin secretion genes (beta cluster 1: ABCC8, G6PC2, PDX1, SLC30A8, RBP4) is a smaller share of beta cells in T2D than in non-diabetic islets.'
+  quote: reduced by an average of 10.5% in T2D vs. ND β-cells
+  location: Results, Significant β-cell loss; Appendix Fig. S5f; Dataset EV6
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: beta cluster 1 (insulin secretion)
+  claim_type: composition
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - ABCC8
+  - G6PC2
+  - PDX1
+  - SLC30A8
+  - RBP4
+  gene_source: Dataset EV6 (subpopulation markers and per-donor proportions)
+  reported_stat: -10.5% on average, P = 0.001; 17 ND, 14 PD, 17 T2D donors (IIDP, independent of HPAP).
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: per-donor subpopulation proportions within beta cells; test as reported
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Subpopulations come from the authors clustering of 99,029 beta cells; they must be mapped by marker genes. Reduction vs PD not given.
+- id: bandesh2026-C10
+  paper: bandesh2026
+  statement: 'A senescence-signature beta-cell subpopulation (beta cluster 7: CDKN2A, CDKN2B, PLK2, B2M) is a larger share of beta cells in T2D than in non-diabetic islets.'
+  quote: proportion of “cellular senescence” cluster 7 cells increased by an average of 12.3%
+  location: Results, Significant β-cell loss; Appendix Fig. S5f; Dataset EV6
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: beta cluster 7 (cellular senescence)
+  claim_type: composition
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes:
+  - CDKN2A
+  - CDKN2B
+  - PLK2
+  - B2M
+  gene_source: Dataset EV6 (subpopulation markers and per-donor proportions)
+  reported_stat: +12.3% on average in T2D vs ND beta cells, P = 0.009; 17 ND, 14 PD, 17 T2D donors (IIDP, independent of HPAP).
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: per-donor subpopulation proportions within beta cells; test as reported
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'Abstract: proportional increase in a senescent beta-cell subpopulation.'
+- id: bandesh2026-C11
+  paper: bandesh2026
+  statement: The senescence-signature beta-cell subpopulation (cluster 7) is a larger share of beta cells in T2D than in prediabetic islets.
+  quote: this significant increase was also observed in T2D vs. PD β-cells
+  location: Results, Significant β-cell loss; Appendix Fig. S5f
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: beta cluster 7 (cellular senescence)
+  claim_type: composition
+  direction: up
+  comparison: T2D vs prediabetic
+  genes:
+  - CDKN2A
+  - CDKN2B
+  - PLK2
+  - B2M
+  gene_source: Dataset EV6
+  reported_stat: +9.7% on average, P = 0.02; 17 ND, 14 PD, 17 T2D donors (IIDP, independent of HPAP).
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: per-donor subpopulation proportions within beta cells
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: ''
+- id: bandesh2026-C12
+  paper: bandesh2026
+  statement: The other beta-cell subpopulations (ER stress, hypoxia, translation, heat shock, CD63-high, transport) do not differ in abundance between T2D, prediabetic and non-diabetic islets.
+  quote: two exhibited significant reciprocal quantitative differences in their relative abundance
+  location: Results, Significant β-cell loss; Appendix Fig. S5f
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: beta clusters 2-6 and 8
+  claim_type: composition
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Dataset EV6
+  reported_stat: only clusters 1 and 7 significant; 17 ND, 14 PD, 17 T2D donors (IIDP, independent of HPAP).
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: per-donor subpopulation proportions within beta cells
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: No-difference claim inferred from "two exhibited significant ... differences" and the Discussion ("did not differ between T2D, ND, or PD").
+- id: bandesh2026-C13
+  paper: bandesh2026
+  statement: Alpha-cell subpopulations do not differ in abundance between T2D, prediabetic and non-diabetic islets.
+  quote: α- and δ-cell subclusters showed no significant difference between T2D, PD, or ND donors
+  location: Results, Significant β-cell loss; Appendix Fig. S6f
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: alpha subclusters (7 putative)
+  claim_type: composition
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Dataset EV6
+  reported_stat: no significant difference; 17 ND, 14 PD, 17 T2D donors (IIDP, independent of HPAP).
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: per-donor subpopulation proportions
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: No-difference claim; also covers T2D vs PD.
+- id: bandesh2026-C14
+  paper: bandesh2026
+  statement: Delta-cell subpopulations do not differ in abundance between T2D, prediabetic and non-diabetic islets.
+  quote: α- and δ-cell subclusters showed no significant difference between T2D, PD, or ND donors
+  location: Results, Significant β-cell loss; Appendix Fig. S7f
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Delta
+  cell_state: delta subclusters
+  claim_type: composition
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Dataset EV6
+  reported_stat: no significant difference; 17 ND, 14 PD, 17 T2D donors (IIDP, independent of HPAP).
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: per-donor subpopulation proportions
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: No-difference claim; also covers T2D vs PD.
+- id: bandesh2026-C15
+  paper: bandesh2026
+  statement: A beta-cell subpopulation with a cellular senescence signature (CDKN2A, CDKN2B, PLK2, B2M) exists in all donors.
+  quote: cellular senescence (e.g., CDKN2A, CDKN2B, PLK2, B2M expression, cluster 7)
+  location: Results, Significant β-cell loss
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: beta cluster 7 (cellular senescence)
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - CDKN2A
+  - CDKN2B
+  - PLK2
+  - B2M
+  gene_source: Dataset EV6
+  reported_stat: detected in every donor across all glycemic states
+  unit_of_analysis: cells / donors
+  method: unsupervised subclustering of 99,029 beta cells
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: All eight beta subpopulations were detected in every donor.
+- id: bandesh2026-C16
+  paper: bandesh2026
+  statement: A beta-cell subpopulation with elevated insulin secretion pathway genes (ABCC8, G6PC2, PDX1, SLC30A8, RBP4) exists.
+  quote: a putative β-cell subpopulation exhibiting elevated expression of genes enriched in the “insulin secretion” pathway
+  location: Results, Significant β-cell loss; Dataset EV6
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: beta cluster 1 (insulin secretion)
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - ABCC8
+  - G6PC2
+  - PDX1
+  - SLC30A8
+  - RBP4
+  gene_source: Dataset EV6
+  reported_stat: detected in every donor
+  unit_of_analysis: cells / donors
+  method: unsupervised subclustering of beta cells
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: ''
+- id: bandesh2026-C17
+  paper: bandesh2026
+  statement: A beta-cell subpopulation with an ER stress response signature exists.
+  quote: gene expression signatures of endoplasmic reticulum (ER) stress response signatures
+  location: Results, Significant β-cell loss; Dataset EV6
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: beta cluster 6 (ER stress)
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: Dataset EV6
+  reported_stat: detected in every donor
+  unit_of_analysis: cells / donors
+  method: unsupervised subclustering of beta cells
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Authors extend the ER-stress subpopulation to alpha (cluster 7) and delta cells in the Discussion; treated here for beta cells only.
+- id: bandesh2026-C18
+  paper: bandesh2026
+  statement: A beta-cell subpopulation with a hypoxia signature exists.
+  quote: hypoxia-cluster 2 (α), cluster 2 (β), and cluster 4 (δ)
+  location: Results, Significant β-cell loss; Dataset EV6
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: beta cluster 2 (hypoxia)
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: Dataset EV6
+  reported_stat: detected in every donor
+  unit_of_analysis: cells / donors
+  method: unsupervised subclustering of beta cells
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Hypoxia subpopulations are also reported for alpha (cluster 2) and delta (cluster 4) cells.
+- id: bandesh2026-C19
+  paper: bandesh2026
+  statement: A CD63-high beta-cell subpopulation exists.
+  quote: regulation of signaling receptor activity (cluster 5, CD63hi cells
+  location: Results, Significant β-cell loss; Dataset EV6
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: beta cluster 5 (CD63-high)
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - CD63
+  gene_source: Dataset EV6
+  reported_stat: detected in every donor
+  unit_of_analysis: cells / donors
+  method: unsupervised subclustering of beta cells
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: ''
+- id: bandesh2026-C20
+  paper: bandesh2026
+  statement: T2D beta cells have 746 DEGs against non-diabetic beta cells at FDR < 5%; 511 of them change by at least 50%, 316 up and 195 down.
+  quote: we identified 746 β-cell DEGs at FDR < 5% (T2D vs ND
+  location: Results, Altered β-cell type-specific gene expression; Fig. 2A
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Dataset EV7 (T2D vs ND pseudobulk edgeR, beta cells; also alpha cells per text)
+  reported_stat: 746 DEGs FDR < 5%; 511 with FC >= 1.5 (316 up, 195 down); 17 T2D vs 17 ND
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk, covariates chemistry, sex, ethnicity, scaled age, scaled BMI
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Count statement; gene-level directions are in the separate up/down claims. Direction NA marks a count claim, not a no-difference claim. Beta cells were also compared as pooled over three glycemic states (T2D vs ND, PD vs ND, T2D vs PD).
+- id: bandesh2026-C21
+  paper: bandesh2026
+  statement: Hundreds of genes are upregulated in T2D beta cells (316 DEGs with FC >= 1.5 at FDR < 5%), including neuroactive ligand-receptor genes.
+  quote: 511 β-cell DEGs exhibited ≥50% fold changes in expression, including 316 upregulated
+  location: Results, Altered β-cell type-specific gene expression; Fig. 2A
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Dataset EV7 (T2D vs ND pseudobulk edgeR, beta cells; also alpha cells per text)
+  reported_stat: 316 up genes, FDR < 5% and FC >= 1.5; 17 T2D vs 17 ND
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk, covariates chemistry, sex, ethnicity, scaled age, scaled BMI
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Test the whole up-list from Dataset EV7. The five most significant protein-coding DEGs (PDE4B, PHLDB2, OPLAH, ELFN1, SYT1) are named in the text but their direction is not stated per gene, so they are not listed here.
+- id: bandesh2026-C22
+  paper: bandesh2026
+  statement: Hundreds of genes are downregulated in T2D beta cells (195 DEGs with FC >= 1.5 at FDR < 5%).
+  quote: 511 β-cell DEGs exhibited ≥50% fold changes in expression, including 316 upregulated and 195 downregulated
+  location: Results, Altered β-cell type-specific gene expression; Fig. 2A
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Dataset EV7 (T2D vs ND pseudobulk edgeR, beta cells; also alpha cells per text)
+  reported_stat: 195 down genes, FDR < 5% and FC >= 1.5; 17 T2D vs 17 ND
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk, covariates chemistry, sex, ethnicity, scaled age, scaled BMI
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Full list in Dataset EV7.
+- id: bandesh2026-C23
+  paper: bandesh2026
+  statement: FXYD2, SLC2A2, SCN9A, PAX5, DGKB, IRS1 and SYT1 are previously reported T2D beta-cell DEGs that are also found here.
+  quote: including FXYD2, SLC2A2, SCN9A, PAX5, DGKB, IRS1 and SYT1
+  location: Results, Altered β-cell type-specific gene expression; Appendix Fig. S9; Dataset EV10
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes:
+  - FXYD2
+  - SLC2A2
+  - SCN9A
+  - PAX5
+  - DGKB
+  - IRS1
+  - SYT1
+  gene_source: Dataset EV10 (overlap with earlier T2D studies)
+  reported_stat: 171 of the DEGs previously reported, 340 unreported
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk; overlap with 11 earlier studies
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Direction not stated per gene for this list in the text (SLC2A2 is stated as downregulated elsewhere, in the monogenic-gene claim), so direction is NA and the claim is about significance only.
+- id: bandesh2026-C24
+  paper: bandesh2026
+  statement: Hormone-level, lipid metabolism and cell-cell signalling terms are enriched among downregulated, and neurogenesis and cell-cell signalling among upregulated, T2D beta-cell genes.
+  quote: 17.1% of T2D-upregulated β-cell genes were enriched for “neurogenesis”
+  location: Results, Altered β-cell type-specific gene expression; Fig. 2E; Dataset EV11
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Dataset EV11 (MSigDB enrichment of up and down DEGs)
+  reported_stat: neurogenesis FDR q = 6.0e-18; cell-cell signaling 1.0e-14; transmembrane transport 3.1e-12; cell adhesion 5.1e-12; membrane potential 1.7e-11
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: MSigDB overrepresentation of DEG lists
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Direction refers to the upregulated terms; the downregulated terms (regulation of hormone levels q = 1.2e-4, lipid metabolism 4.3e-4, cell-cell signaling 4.2e-3) are in the following claim. Overrepresentation of DEG lists, not a gene-set shift test.
+- id: bandesh2026-C25
+  paper: bandesh2026
+  statement: Regulation of hormone levels and lipid metabolism are enriched among downregulated T2D beta-cell genes.
+  quote: downregulated T2D β-cell genes were enriched for “regulation of hormone levels”
+  location: Results, Altered β-cell type-specific gene expression; Fig. 2E; Dataset EV11
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Dataset EV11
+  reported_stat: regulation of hormone levels q = 1.2e-4; lipid metabolism q = 4.3e-4
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: MSigDB overrepresentation of the downregulated DEG list
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: ''
+- id: bandesh2026-C26
+  paper: bandesh2026
+  statement: Neuroactive ligand-receptor interaction genes are upregulated in T2D beta cells (GRIN1, GRIN2A, CHRNA3, CHRNA5, ADRB1, GRP, GAL, P2RY1, P2RX5, GHSR, TSHR, GLRA3).
+  quote: Upregulated neuroactive ligand–receptor genes included those encoding glutamate (GRIN1, GRIN2A)
+  location: Results, Dysregulated neuroactive ligand receptor and vitamin A; Fig. 3A
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes:
+  - GRIN1
+  - GRIN2A
+  - CHRNA3
+  - CHRNA5
+  - ADRB1
+  - GRP
+  - GAL
+  - P2RY1
+  - P2RX5
+  - GHSR
+  - TSHR
+  - GLRA3
+  gene_source: Dataset EV11 (KEGG neuroactive ligand-receptor interaction, q = 3.9e-4)
+  reported_stat: neuroactive ligand-receptor interaction q = 3.9e-4
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: MSigDB overrepresentation of upregulated DEGs
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Authors interpret it as possible compensation to metabolic stress.
+- id: bandesh2026-C27
+  paper: bandesh2026
+  statement: Vitamin A and carotenoid metabolism genes are downregulated in T2D beta cells (RDH10, RDH12, BCO1, CRABP1, CRABP2).
+  quote: Downregulation of multiple genes encoding key proteins in vitamin A metabolism
+  location: Results, Dysregulated neuroactive ligand receptor and vitamin A; Fig. 3A
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - RDH10
+  - RDH12
+  - BCO1
+  - CRABP1
+  - CRABP2
+  gene_source: Dataset EV11 (vitamin A and carotenoid metabolism, q = 1.5e-3)
+  reported_stat: vitamin A and carotenoid metabolism q = 1.5e-3
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: MSigDB overrepresentation of downregulated DEGs
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: ''
+- id: bandesh2026-C28
+  paper: bandesh2026
+  statement: CHRNA3 is upregulated in T2D beta cells, at RNA level and as the share of CHRNA3-positive beta cells by immunofluorescence.
+  quote: T2D donor islets exhibited notable increases in CHRNA3-positive β-cells compared to ND
+  location: Results, Dysregulated neuroactive ligand receptor; Fig. 3B-D
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes:
+  - CHRNA3
+  gene_source: Dataset EV7 (T2D vs ND pseudobulk edgeR, beta cells; also alpha cells per text)
+  reported_stat: 'IF: 55.4% T2D vs 11.9% ND CHRNA3+ beta cells, P = 0.026 (3 vs 3 donors); RNA: edgeR pseudobulk, 17 vs 17'
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk; IF with Student t test
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: CHRNA3-positive alpha-cell proportions did not differ between ND and T2D at protein level.
+- id: bandesh2026-C29
+  paper: bandesh2026
+  statement: Cell-death genes ARG2 and NEDD9 are downregulated in T2D beta cells but not in T2D alpha cells.
+  quote: reduction of ARG2 and NEDD9 and induction of FAIM2, NUPR1, GAS6, HGF, and RAMP3
+  location: Results, Dysregulated neuroactive ligand receptor and vitamin A; Fig. 3E
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - ARG2
+  - NEDD9
+  gene_source: Dataset EV7 (T2D vs ND pseudobulk edgeR, beta cells; also alpha cells per text)
+  reported_stat: edgeR pseudobulk FDR (Fig. 3E volcano); 17 vs 17
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: None of the cell-death genes was altered in T2D alpha cells. ARG2 protein is also reduced in T2D islets (independent proteomics cohort).
+- id: bandesh2026-C30
+  paper: bandesh2026
+  statement: Cell-death genes FAIM2, NUPR1, GAS6, HGF and RAMP3 are upregulated in T2D beta cells but not in T2D alpha cells.
+  quote: reduction of ARG2 and NEDD9 and induction of FAIM2, NUPR1, GAS6, HGF, and RAMP3
+  location: Results, Dysregulated neuroactive ligand receptor and vitamin A; Fig. 3E
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes:
+  - FAIM2
+  - NUPR1
+  - GAS6
+  - HGF
+  - RAMP3
+  gene_source: Dataset EV7 (T2D vs ND pseudobulk edgeR, beta cells; also alpha cells per text)
+  reported_stat: edgeR pseudobulk FDR (Fig. 3E volcano); 17 vs 17
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: None altered in T2D alpha cells.
+- id: bandesh2026-C31
+  paper: bandesh2026
+  statement: Monogenic-diabetes genes HNF1A, HNF4A and SLC2A2 are downregulated in T2D beta cells.
+  quote: were significantly downregulated in T2D donor β-cells
+  location: Results, T2D DEG-GWAS integration; Fig. 3A
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - HNF1A
+  - HNF4A
+  - SLC2A2
+  gene_source: Dataset EV7 (T2D vs ND pseudobulk edgeR, beta cells; also alpha cells per text)
+  reported_stat: edgeR pseudobulk; 17 vs 17
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: ''
+- id: bandesh2026-C32
+  paper: bandesh2026
+  statement: GLUL, MPP1, CD82 and GOLT1A are among the leading downregulated genes in T2D beta cells.
+  quote: leading downregulated genes (MPP1, CD82, GLUL, and GOLT1A
+  location: Results, Altered β-cell type-specific gene expression; Fig. 2B-D
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - MPP1
+  - CD82
+  - GLUL
+  - GOLT1A
+  gene_source: Dataset EV7 (T2D vs ND pseudobulk edgeR, beta cells; also alpha cells per text)
+  reported_stat: edgeR pseudobulk FDR < 5%; 17 vs 17
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Knockdown of these genes decreased the stimulation index in EndoC-bH3 cells; GLUL knockdown tripled apoptosis (not testable in expression data).
+- id: bandesh2026-C33
+  paper: bandesh2026
+  statement: PDZK1 is downregulated in T2D beta cells.
+  quote: PDZK1 and GRAMD2B, two downregulated T2D β-cell genes
+  location: Introduction; Results, T2D DEG-GWAS integration; Fig. 4
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - PDZK1
+  gene_source: Dataset EV7; Dataset EV14 (58 candidate causal genes)
+  reported_stat: edgeR pseudobulk FDR < 5%; 17 vs 17
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk; concordant with T2D risk-allele effect on islet expression (TIGER eQTL)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Nominated as candidate causal gene; knockdown raises apoptosis in EndoC-bH3 and pseudoislets.
+- id: bandesh2026-C34
+  paper: bandesh2026
+  statement: GRAMD2B is downregulated in T2D beta cells.
+  quote: PDZK1 and GRAMD2B, two downregulated T2D β-cell genes
+  location: Introduction; Results, GRAMD2B; Fig. 5
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - GRAMD2B
+  gene_source: Dataset EV7; Dataset EV14
+  reported_stat: edgeR pseudobulk FDR < 5%; protein lower in T2D islets (P = 0.002, independent proteomics cohort)
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: ''
+- id: bandesh2026-C35
+  paper: bandesh2026
+  statement: SGK2 is downregulated in T2D beta cells.
+  quote: it was also a downregulated T2D β-cell DEG (log2FC = −1.36
+  location: Results, T2D DEG-GWAS integration
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - SGK2
+  gene_source: Dataset EV7; Dataset EV14
+  reported_stat: log2FC = -1.36, FDR = 8.5e-4
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: ''
+- id: bandesh2026-C36
+  paper: bandesh2026
+  statement: PITPNM2 is downregulated in T2D beta cells.
+  quote: PITPNM2 is a downregulated T2D β-cell DEG (log2FC = −0.72
+  location: Results, T2D DEG-GWAS integration
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - PITPNM2
+  gene_source: Dataset EV7; Dataset EV14
+  reported_stat: log2FC = -0.72, FDR = 0.004; protein reduced in T2D islets (P = 0.009)
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: ''
+- id: bandesh2026-C37
+  paper: bandesh2026
+  statement: RASGRP1 and KCNH6 have reduced expression in T2D beta cells.
+  quote: whose reduced expression contributes to T2D genetic risk
+  location: Results, T2D DEG-GWAS integration; Fig. 4A
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - RASGRP1
+  - KCNH6
+  gene_source: Dataset EV7; Dataset EV14
+  reported_stat: FDR < 5% (T2D beta-cell DEGs)
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: The text says "reduced expression" for these candidate genes together with PDZK1.
+- id: bandesh2026-C38
+  paper: bandesh2026
+  statement: The beta-cell WGCNA "black" module (stress, apoptosis, neuroactive ligand-receptor genes) correlates positively with T2D and HbA1c and contains 56% of upregulated DEGs.
+  quote: The ‘black’ module contained 56% of upregulated DEGs (178/316)
+  location: Results, Altered β-cell gene expression; Fig. 2F,G; Dataset EV12
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: WGCNA black module
+  claim_type: de_pathway
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Dataset EV12 (module membership and enrichments)
+  reported_stat: Spearman's r >= 0.63 with T2D, P = 1.54e-6; with HbA1c r >= 0.57; with beta-cell percentage r = -0.36, P = 0.03
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: WGCNA on pseudobulk beta cells; Spearman correlation of module eigengene
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: A second positively correlated module, salmon, has no clear enrichment and 24 DEGs.
+- id: bandesh2026-C39
+  paper: bandesh2026
+  statement: The beta-cell WGCNA "gray60" module (MODY genes, vitamin A metabolism) correlates negatively with T2D and HbA1c and contains most downregulated DEGs.
+  quote: gray60” module containing most downregulated DEGs (114/195)
+  location: Results, Altered β-cell gene expression; Fig. 2F,G; Dataset EV12
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: WGCNA gray60 module
+  claim_type: de_pathway
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Dataset EV12 (module membership and enrichments)
+  reported_stat: Spearman's r = -0.74 with T2D, P = 1.7e-9; HbA1c r = -0.67, P = 1.8e-7; beta-cell percentage r = 0.35, P = 0.03; MODY FDR = 1.4e-4; vitamin A FDR = 0.01
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: WGCNA on pseudobulk beta cells; Spearman correlation of module eigengene
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: ''
+- id: bandesh2026-C40
+  paper: bandesh2026
+  statement: 'Prediabetic beta cells are almost indistinguishable from non-diabetic beta cells: only one gene is differentially expressed at FDR < 5%.'
+  quote: only one gene was differentially expressed at FDR < 5% (PD vs. ND
+  location: Results, Altered β-cell type-specific gene expression; Dataset EV9
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: prediabetic vs non-diabetic
+  genes: []
+  gene_source: Dataset EV9
+  reported_stat: 1 DEG at FDR < 5%; 14 PD vs 17 ND
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk, covariates chemistry, sex, ethnicity, scaled age, scaled BMI
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'No-difference claim: PD defined by HbA1c 5.7-6.4%, PCA shows modest transcriptional shift.'
+- id: bandesh2026-C41
+  paper: bandesh2026
+  statement: Alpha cells show almost no DEGs between glycemic states (3 DEGs at FDR < 5%).
+  quote: we identified only three α-, two δ-, and six γ-cell-specific DEGs
+  location: Results, Altered β-cell type-specific gene expression; Datasets EV7-EV9
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Datasets EV7, EV8, EV9
+  reported_stat: 3 alpha DEGs across the three glycemic-state comparisons, FDR < 5%
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'No-difference claim; Discussion: minimal-to-negligible changes in T2D alpha and delta cells, also seen in HPAP by Elgamal 2023.'
+- id: bandesh2026-C42
+  paper: bandesh2026
+  statement: Delta cells show almost no DEGs between glycemic states (2 DEGs at FDR < 5%).
+  quote: we identified only three α-, two δ-, and six γ-cell-specific DEGs
+  location: Results, Altered β-cell type-specific gene expression; Datasets EV7-EV9
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Delta
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Datasets EV7, EV8, EV9
+  reported_stat: 2 delta DEGs across the three glycemic-state comparisons, FDR < 5%
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: No-difference claim.
+- id: bandesh2026-C43
+  paper: bandesh2026
+  statement: Gamma (PP) cells show almost no DEGs between glycemic states (6 DEGs at FDR < 5%).
+  quote: we identified only three α-, two δ-, and six γ-cell-specific DEGs
+  location: Results, Altered β-cell type-specific gene expression; Datasets EV7-EV9
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: PP
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Datasets EV7, EV8, EV9
+  reported_stat: 6 gamma DEGs across the three glycemic-state comparisons, FDR < 5%
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: edgeR pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: No-difference claim.
+- id: bandesh2026-C44
+  paper: bandesh2026
+  statement: GRAMD2B expression in islets correlates positively with the beta-cell proportion.
+  quote: GRAMD2B expression is positively correlated with β-cell proportion in human islets
+  location: Results, GRAMD2B; Fig. 5H
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: clinical_association
+  direction: associated_pos
+  comparison: along beta-cell proportion (GRAMD2B up as beta share rises)
+  genes:
+  - GRAMD2B
+  gene_source: ''
+  reported_stat: Spearman's r = 0.42, P = 0.003; 48 donors
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: Spearman correlation across donors
+  testable_with: rna
+  test_template: pathology_correlation
+  requires: beta-cell proportion per donor
+  notes: Which cell-type expression (beta pseudobulk) is not stated explicitly in the sentence.
+- id: bandesh2026-C45
+  paper: bandesh2026
+  statement: About 58 T2D beta-cell DEGs are prioritised as candidate causal genes because T2D risk alleles shift islet expression in the same direction as in T2D (27 concordant genes, e.g. DGKB, ST6GAL1, STARD10).
+  quote: nominates 58 candidate causal T2D genes, including PDZK1 and GRAMD2B
+  location: Abstract; Results, T2D DEG-GWAS integration; Fig. 4A; Dataset EV14
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes:
+  - DGKB
+  - ST6GAL1
+  - STARD10
+  - PDZK1
+  - GRAMD2B
+  gene_source: Dataset EV13 (39,972 T2D variants), Dataset EV14 (58 prioritised genes)
+  reported_stat: 461 variants at 41 loci linked to 25 up and 16 down DEGs; 27 concordant
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: TIGER islet eQTL integration with T2D GWAS (T2DGGI, DIAMANTE, MVP, AGEN)
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Needs eQTL and GWAS data, not expression data of other cohorts.
+- id: bandesh2026-C46
+  paper: bandesh2026
+  statement: Knockdown of vitamin A pathway genes BCO1, RDH12 and the target ARG2 increases apoptosis of human beta cells.
+  quote: Knockdown of all three genes significantly increased β-cell apoptosis relative to NT control
+  location: Results, Dysregulated neuroactive ligand receptor and vitamin A; Fig. 3F
+  centrality: secondary
+  modality: imaging
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: other
+  direction: up
+  comparison: shRNA knockdown vs non-targeting control
+  genes:
+  - BCO1
+  - RDH12
+  - ARG2
+  gene_source: ''
+  reported_stat: 5 biological replicates, Student t test
+  unit_of_analysis: biological replicates
+  method: shRNA knockdown in EndoC-bH3 cells, Annexin V
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Functional validation in a cell line; ARG2 also tested in pseudoislets (1.5-fold PI+, 2.8-fold TUNEL).
+- id: bandesh2026-C47
+  paper: bandesh2026
+  statement: Gramd2b knockout mice have impaired glucose tolerance and about 30% smaller beta-cell area.
+  quote: Gramd2b−/− males exhibited impaired glucose tolerance, with AUCs ~1.5-fold higher
+  location: Results, GRAMD2B; Fig. 5B-F
+  centrality: secondary
+  modality: imaging
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: Gramd2b KO vs wild-type mice
+  genes:
+  - GRAMD2B
+  gene_source: ''
+  reported_stat: AUC P = 2.3e-5 (IMPC); beta-cell area 0.94% vs 1.35%, P = 0.003 (2 mice per genotype)
+  unit_of_analysis: mice
+  method: IMPC linear mixed model; Student t test
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Mouse physiology claim, not testable in human islet scRNA-seq.

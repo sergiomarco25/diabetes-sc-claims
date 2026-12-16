@@ -1,0 +1,91 @@
+- id: xin2016-C01
+  paper: xin2016
+  statement: Human alpha, beta, delta and PP cells each have cell-type-specific genes and pathways.
+  quote: identified cell-type-specific genes and pathways
+  location: Abstract (PubMed); abstract only, full text not accessible
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Alpha; Beta; Delta; PP
+  cell_state: ''
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: not stated in the abstract (supplementary tables not read)
+  reported_stat: 1,492 alpha, beta, delta and PP cells, non-diabetic and T2D donors
+  unit_of_analysis: cells
+  method: not stated in the abstract
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Abstract only; the genes are not named, so this cannot be tested until the cell-type gene lists are taken from the
+    supplement.
+- id: xin2016-C02
+  paper: xin2016
+  statement: 245 genes show disturbed expression in islet alpha, beta, delta and PP cells of T2D donors compared with non-diabetic
+    donors.
+  quote: 245 genes with disturbed expression in type 2 diabetes
+  location: Abstract (PubMed); abstract only, full text not accessible
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Alpha; Beta; Delta; PP
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: not stated in the abstract (supplementary tables not read)
+  reported_stat: 245 genes; 1,492 cells; donor numbers not in the abstract
+  unit_of_analysis: cells
+  method: not stated in the abstract
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'Abstract only: direction, cell type per gene and gene names unknown; the per-gene claims come from the supplementary
+    DE list. Authors'' test is probably cell-level.'
+- id: xin2016-C03
+  paper: xin2016
+  statement: Of the 245 T2D-disturbed genes, 92% have not previously been linked to islet cell function or growth.
+  quote: 92% of the genes have not previously been associated with islet cell function
+  location: Abstract (PubMed); abstract only, full text not accessible
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha; Beta; Delta; PP
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: not stated in the abstract
+  reported_stat: 92% of 245 genes
+  unit_of_analysis: cells
+  method: literature comparison
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Novelty statement about the literature, not an expression result; abstract only.
+- id: xin2016-C04
+  paper: xin2016
+  statement: Gene expression profiles of mouse and human alpha and beta cells differ, with species-specific expression.
+  quote: revealed species-specific expression
+  location: Abstract (PubMed); abstract only, full text not accessible
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Alpha; Beta
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: human vs mouse islet cells
+  genes: []
+  gene_source: not stated in the abstract
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: not stated in the abstract
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Cross-species comparison; needs mouse islet data and gene lists. Abstract only.

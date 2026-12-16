@@ -1,2 +1,14 @@
-cohort	papers	regions	modality	n_case	n_control	accession	data_access	local	comparator_tier	tier_reason	screening
-example cohort	example2024		snRNA								include
+cohort	papers	regions	modality	n_case	n_control	accession	data_access	local	comparator_tier	tier_reason	screening	species	model
+bandesh2026	bandesh2026	islet	scRNA	17 T2D, 14 prediabetic	17 non-diabetic	GEO GSE221156 / CELLxGENE 58e85c2f	open	raw/bandesh2026			include	human	T2D
+segerstolpe2016	segerstolpe2016	islet	scRNA (Smart-seq2)	4 T2D	6 non-diabetic	ArrayExpress E-MTAB-5061	open	raw/segerstolpe2016			include	human	T2D
+lawlor2017	lawlor2017	islet	scRNA (Fluidigm C1)	3 T2D	5 non-diabetic	GEO GSE86469	open	raw/lawlor2017			include	human	T2D
+camunassoler2020	camunassoler2020	islet	scRNA (Smart-seq2 patch-seq)	7 T2D, 3 T1D	18 non-diabetic	GEO GSE124742	open	raw/camunassoler2020			include	human	T2D
+wang2023	wang2023	islet	multiome-RNA	6 T2D, 8 prediabetic	6 non-diabetic	GEO GSE200044	open	raw/wang2023			include	human	T2D
+fang2019	fang2019	islet	scRNA (Drop-seq)	3 T2D	6 non-diabetic	GEO GSE101207	open	raw/fang2019			include	human	T2D
+fasolino2022	fasolino2022;elgamal2023;patil2024	islet	scRNA	5 T1D, 8 autoantibody-positive	11 non-diabetic	GEO GSE148073 / CELLxGENE 51544e44	open	raw/fasolino2022			include	human	T1D
+melton2025	melton2025	pancreas	snRNA	12 T1D, 9 autoantibody-positive	11 non-diabetic	GEO GSE273597	open	raw/melton2025			include	human	T1D
+mia_nod	hrovatin2023	islet	scRNA	6 NOD samples (14-16 weeks)	3 NOD samples (8 weeks)	GEO GSE211799 (study NOD_elimination, GSE117770)	open	raw/hrovatin2023			include	mouse	NOD
+mia_stz	hrovatin2023	islet	scRNA	1 mSTZ sample (pool of 3 mice)	1 control sample	GEO GSE211799 (study STZ, GSE128565)	open	raw/hrovatin2023			include	mouse	STZ
+mia_dbdb	hrovatin2023	islet	scRNA	2 db/db samples	2 control samples	GEO GSE211799 (study VSG, GSE174194)	open	raw/hrovatin2023			include	mouse	db/db
+hfd2026		islet	scRNA	9 high-fat-diet mice (8, 16, 24 weeks)	12 chow mice	GEO GSE329967	open	raw/hfd2026			include	mouse	HFD
+chen2020stz		islet	scRNA (mSTRT-seq)	9 single-high-dose STZ mice	3 untreated mice	GEO GSE137909	open	raw/chen2020stz			include	mouse	STZ

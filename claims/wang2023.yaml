@@ -1,0 +1,1035 @@
+- id: wang2023-C01
+  paper: wang2023
+  statement: Beta cells make up a smaller share of islet nuclei in T2D donors than in non-diabetic donors.
+  quote: Relative beta cell numbers were significantly reduced in T2D compared with nondiabetic donor islets
+  location: Fig. 1d; Results 'T2D affects chromatin state in beta cells'
+  centrality: main
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: composition
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: P = 0.006, ANOVA with age, sex, BMI and islet index as covariates; 11 nondiabetic, 8 pre-T2D, 15 T2D donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: ANOVA on per-donor relative abundance with covariates
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Composition from snATAC cell-type annotation (promoter accessibility at marker genes); three groups tested jointly, the non-diabetic vs T2D contrast is the one stated.
+- id: wang2023-C02
+  paper: wang2023
+  statement: Alpha cells make up a larger share of islet nuclei in T2D donors than in non-diabetic donors.
+  quote: relative alpha cell numbers were increased
+  location: Fig. 1d; Results 'T2D affects chromatin state in beta cells'
+  centrality: main
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Alpha
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: P = 0.007, ANOVA with covariates; 11 nondiabetic, 8 pre-T2D, 15 T2D donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: ANOVA on per-donor relative abundance with covariates
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: snATAC-based composition.
+- id: wang2023-C03
+  paper: wang2023
+  statement: Delta and gamma (PP) cell shares do not differ between non-diabetic, pre-T2D and T2D donor islets.
+  quote: relative delta or gamma cell numbers were similar between groups
+  location: Fig. 1d; Results
+  centrality: secondary
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Delta
+  - PP
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: not significant, ANOVA; 11 nondiabetic, 8 pre-T2D, 15 T2D donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: ANOVA on per-donor relative abundance with covariates
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'No-difference claim (null): delta and gamma cell composition unchanged. Gamma is PP in this project.'
+- id: wang2023-C04
+  paper: wang2023
+  statement: 3,097 cCREs gain accessibility in beta cells of T2D donors compared with non-diabetic donors.
+  quote: 3,097 and 3,614 cCREs gained and lost accessibility in T2D, respectively
+  location: Fig. 1e; Supplementary Table 3a; Results
+  centrality: headline
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: chromatin
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 3a (differential cCREs, T2D vs non-diabetic beta cells)
+  reported_stat: 3,097 cCREs up, FDR < 0.1 (BH); 11 nondiabetic, 8 pre-T2D, 15 T2D donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: DESeq2 on beta-cell pseudobulk per donor, covariates age, BMI, sex, islet index, TSS fraction, total reads
+  testable_with: atac
+  test_template: chromatin_da
+  requires: ''
+  notes: Coordinates hg19. Chromatin-only claim, no gene named. The same cCRE set is also tested in HPAP (see next claims).
+- id: wang2023-C05
+  paper: wang2023
+  statement: 3,614 cCREs lose accessibility in beta cells of T2D donors compared with non-diabetic donors.
+  quote: 3,097 and 3,614 cCREs gained and lost accessibility in T2D, respectively
+  location: Fig. 1e; Supplementary Table 3a; Results
+  centrality: headline
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: chromatin
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 3a
+  reported_stat: 3,614 cCREs down, FDR < 0.1 (BH); 11 nondiabetic, 8 pre-T2D, 15 T2D donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: DESeq2 on beta-cell pseudobulk per donor with covariates
+  testable_with: atac
+  test_template: chromatin_da
+  requires: ''
+  notes: Companion of the gain claim; 6,711 differential cCREs in total.
+- id: wang2023-C06
+  paper: wang2023
+  statement: Beta-cell differential cCREs from the T2D vs non-diabetic contrast show the same direction in an independent islet snATAC cohort (HPAP) for most cCREs.
+  quote: showed consistent changes in an independent cohort
+  location: Extended Data Fig. 3; Results
+  centrality: secondary
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: chromatin
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 3a
+  reported_stat: 78.8% (5,291/6,711) concordant, P < 2.2e-16, binomial test; HPAP 13 non-diabetic, 2 pre-T2D, 5 T2D donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: binomial test on direction concordance
+  testable_with: atac
+  test_template: chromatin_da
+  requires: ''
+  notes: Replication within the paper using public HPAP snATAC (reused data of another source). Direction NA because the claim is concordance of cCRE directions, not one direction.
+- id: wang2023-C07
+  paper: wang2023
+  statement: No beta-cell cCREs differ between non-diabetic and pre-T2D donors and only a few between pre-T2D and T2D donors.
+  quote: No beta cell differential cCREs were identified between nondiabetic and pre-T2D donors
+  location: Supplementary Table 3b-h; Results
+  centrality: main
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: chromatin
+  direction: NA
+  comparison: prediabetic vs non-diabetic
+  genes: []
+  gene_source: 'Supplementary Table 3b (3c-h: donor-number adjusted)'
+  reported_stat: 0 differential cCREs (FDR < 0.1); few for pre-T2D vs T2D; 11 non-diabetic vs 8 pre-T2D donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: DESeq2 with covariates, also after adjusting donor numbers
+  testable_with: atac
+  test_template: chromatin_da
+  requires: ''
+  notes: No-difference claim (null) for prediabetic vs non-diabetic; the pre-T2D vs T2D contrast has few cCREs, count in Supplementary Table 3b.
+- id: wang2023-C08
+  paper: wang2023
+  statement: Beta-cell cCREs that change in T2D also change in the same direction in pre-T2D donors relative to non-diabetic donors, suggesting intermediate accessibility in pre-T2D.
+  quote: 92% of cCREs that gained
+  location: Fig. 1e; Results
+  centrality: secondary
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: ''
+  claim_type: chromatin
+  direction: associated_pos
+  comparison: prediabetic vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 3a
+  reported_stat: 92% (2,855/3,097) of gained and 88% (3,175/3,614) of lost cCREs concordant, P < 2.2e-16, binomial
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: binomial test on direction concordance
+  testable_with: atac
+  test_template: chromatin_da
+  requires: ''
+  notes: Concordance of direction with the T2D vs non-diabetic cCRE set; not a per-cCRE significant change in pre-T2D (see the null claim).
+- id: wang2023-C09
+  paper: wang2023
+  statement: Alpha, delta and gamma cells have no or very few cCREs differing between T2D and non-diabetic donors, so T2D effects on chromatin are weaker in non-beta endocrine cells.
+  quote: We found no or very few regulated cCREs
+  location: Extended Data Fig. 4; Supplementary Table 4; Results
+  centrality: secondary
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Alpha
+  - Delta
+  - PP
+  cell_state: ''
+  claim_type: chromatin
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 4
+  reported_stat: FDR < 0.1; also after downsampling; 11 nondiabetic, 8 pre-T2D, 15 T2D donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: DESeq2 on cell-type pseudobulk per donor
+  testable_with: atac
+  test_template: chromatin_da
+  requires: ''
+  notes: 'No-difference claim (null): few differential cCREs in alpha, delta and gamma cells.'
+- id: wang2023-C10
+  paper: wang2023
+  statement: 'Two beta cell subtypes exist in human islets, defined by chromatin accessibility: beta-1 enriched in non-diabetic and beta-2 enriched in T2D donors.'
+  quote: two beta cell subtypes that change in abundance in T2D
+  location: Fig. 2b,c; Supplementary Table 5; Results 'Machine learning identifies two beta cell subtypes'
+  centrality: headline
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1; beta-2
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: Supplementary Table 5 (cCREs / classifier features)
+  reported_stat: classifier accuracy ~60% for non-diabetic and T2D donors, ~5% for pre-T2D; leave-one-donor-out XGBoost; 90,290 beta cells
+  unit_of_analysis: cells (classifier on single beta cells, evaluated per donor)
+  method: XGBoost classifier on beta-cell chromatin accessibility, leave-one-donor-out, reiterative training
+  testable_with: atac
+  test_template: chromatin_da
+  requires: ''
+  notes: 'Subtype labels come from the ATAC classifier; RNA-side markers are in Supplementary Table 6a,b (see expression claims). Beta cells: 35,103 non-diabetic, 19,682 pre-T2D, 35,505 T2D.'
+- id: wang2023-C11
+  paper: wang2023
+  statement: Alpha and delta cells from non-diabetic, pre-T2D and T2D donors cannot be told apart by chromatin accessibility, so there is no disease-associated alpha or delta subtype shift.
+  quote: alpha and delta cells from nondiabetic, pre-T2D and T2D donors are indistinguishable
+  location: Extended Data Fig. 5f-i; Results
+  centrality: secondary
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Alpha
+  - Delta
+  cell_state: ''
+  claim_type: chromatin
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: prediction accuracies close to random
+  unit_of_analysis: cells (classifier evaluated per donor)
+  method: XGBoost leave-one-donor-out classifier
+  testable_with: atac
+  test_template: chromatin_da
+  requires: ''
+  notes: No-difference claim (null).
+- id: wang2023-C12
+  paper: wang2023
+  statement: The beta-2 subtype makes up a larger share of beta cells in T2D than in non-diabetic donors.
+  quote: beta-2 cells were the more abundant subtype in T2D
+  location: Fig. 2b,c; Results
+  centrality: headline
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-2
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 6a (beta-2 higher genes), Supplementary Table 5
+  reported_stat: 71.7 +/- 3.8% beta-2 in T2D vs 32.7 +/- 2.8% in non-diabetic, P < 0.001 ANOVA with age, sex, BMI, islet index; 11 nondiabetic, 8 pre-T2D, 15 T2D donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: ANOVA on per-donor subtype fraction with covariates
+  testable_with: rna
+  test_template: composition_donor
+  requires: beta-1/beta-2 markers (Supplementary Table 6a,b) in RNA data
+  notes: Subtype defined by ATAC classifier; an RNA re-test must use the multiome-derived markers. Validated in HPAP snATAC (13 non-diabetic, 5 T2D; Extended Data Fig. 6e,f) and in three scRNA cohorts (Extended
+    Data Fig. 8).
+- id: wang2023-C13
+  paper: wang2023
+  statement: The beta-1 subtype makes up a smaller share of beta cells in T2D than in non-diabetic donors.
+  quote: beta-1 cells were the predominant subtype in the nondiabetic state
+  location: Fig. 2b,c; Results
+  centrality: main
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1
+  claim_type: state_enrichment
+  direction: depleted
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 6b (beta-1 higher genes)
+  reported_stat: 28.3 +/- 3.7% beta-1 in T2D vs 67.2 +/- 2.8% in non-diabetic; 11 nondiabetic, 8 pre-T2D, 15 T2D donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: ANOVA on per-donor subtype fraction with covariates
+  testable_with: rna
+  test_template: composition_donor
+  requires: beta-1/beta-2 markers in RNA data
+  notes: Mirror of the beta-2 claim (fractions sum to 100%).
+- id: wang2023-C14
+  paper: wang2023
+  statement: The beta-2 share of beta cells rises mostly between pre-T2D and T2D, not between non-diabetic and pre-T2D donors.
+  quote: the subtype shift mostly occurred between pre-T2D and T2D
+  location: Fig. 2c; Results
+  centrality: main
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-2
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: T2D vs prediabetic
+  genes: []
+  gene_source: Supplementary Table 6a
+  reported_stat: ANOVA with covariates; 8 pre-T2D vs 15 T2D donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: ANOVA on per-donor subtype fraction with covariates
+  testable_with: rna
+  test_template: composition_donor
+  requires: beta-1/beta-2 markers in RNA data; prediabetic donors
+  notes: The prediabetic vs non-diabetic difference is described as small, so this claim states the T2D vs prediabetic step.
+- id: wang2023-C15
+  paper: wang2023
+  statement: Across donors, the fraction of beta-2 cells correlates positively with HbA1c.
+  quote: beta-2 cell abundance positively correlated with hemoglobin A1c
+  location: Fig. 2d; Results
+  centrality: main
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-2
+  claim_type: clinical_association
+  direction: associated_pos
+  comparison: along HbA1c
+  genes: []
+  gene_source: Supplementary Table 6a
+  reported_stat: Pearson's R = 0.78, n = 34 donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: two-sided Pearson correlation across donors
+  testable_with: rna
+  test_template: pathology_correlation
+  requires: HbA1c; beta-1/beta-2 markers in RNA data
+  notes: Correlation spans non-diabetic, pre-T2D and T2D donors together, so it partly reflects the group difference.
+- id: wang2023-C16
+  paper: wang2023
+  statement: The beta-2 fraction is unrelated to sex, BMI and islet index and shows only a nominal small positive correlation with age.
+  quote: unrelated to sex, body mass index (BMI) or the islet index
+  location: Extended Data Fig. 6a-d; Results
+  centrality: secondary
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-2
+  claim_type: clinical_association
+  direction: NA
+  comparison: along BMI
+  genes: []
+  gene_source: ''
+  reported_stat: n = 34 donors; ANOVA (sex) and Pearson (BMI, islet index, age)
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: ANOVA / Pearson correlation
+  testable_with: rna
+  test_template: pathology_correlation
+  requires: BMI, sex; beta-1/beta-2 markers in RNA data
+  notes: No-difference claim (null) for BMI and sex. Age effect is nominal and small.
+- id: wang2023-C17
+  paper: wang2023
+  statement: Beta-2 cells express INS and insulin-secretion genes (SYT1, GCK) and the transcription factor PAX6 at higher levels than beta-1 cells.
+  quote: higher expression and chromatin accessibility in beta-2 cells compared with beta-1 cells
+  location: Fig. 3b,c; Supplementary Table 6a; Results
+  centrality: main
+  modality:
+  - multiome-RNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-2 vs beta-1
+  claim_type: de_gene
+  direction: up
+  comparison: within cells / between clusters
+  genes:
+  - INS
+  - SYT1
+  - GCK
+  - PAX6
+  gene_source: Supplementary Table 6a (genes higher in beta-2, FDR < 0.15)
+  reported_stat: FDR < 0.15, paired t-test of beta-2 vs beta-1 pseudobulk; n = 20 multiome donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: paired two-sided t-test on per-donor subtype pseudobulk (TPM), BH
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'Comparison is beta-2 vs beta-1 (ATAC-defined subtypes within donors), not a disease contrast. Multiome donors: text says 6 non-diabetic, 8 pre-T2D, 8 T2D; Fig. 1/3 legends say 6/8/6 (20 donors).'
+- id: wang2023-C18
+  paper: wang2023
+  statement: Beta-1 cells express the transcription factors HNF1A and HNF4A at higher levels than beta-2 cells.
+  quote: Beta-1 cells expressed higher levels of the TFs HNF1A and HNF4A
+  location: Fig. 3b,c; Supplementary Table 6b; Results
+  centrality: main
+  modality:
+  - multiome-RNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1 vs beta-2
+  claim_type: de_gene
+  direction: up
+  comparison: within cells / between clusters
+  genes:
+  - HNF1A
+  - HNF4A
+  gene_source: Supplementary Table 6b (genes higher in beta-1)
+  reported_stat: FDR < 0.15; n = 20 donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: paired two-sided t-test on subtype pseudobulk, BH
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Direction is relative to beta-1 (case group of the comparison beta-1 vs beta-2).
+- id: wang2023-C19
+  paper: wang2023
+  statement: HNF4G, HNF1A and HNF4A have higher promoter accessibility and expression in beta-1 than beta-2 cells, whereas TCF4 and NFIA are higher in beta-2 cells.
+  quote: promoter chromatin accessibility and expression were higher in beta-1 cells than in beta-2 cells
+  location: Extended Data Fig. 9c-f; Results
+  centrality: secondary
+  modality:
+  - multiome-RNA
+  - multiome-ATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1 vs beta-2
+  claim_type: de_gene
+  direction: NA
+  comparison: within cells / between clusters
+  genes:
+  - HNF1A
+  - HNF4A
+  - HNF4G
+  - TCF4
+  - NFIA
+  gene_source: Supplementary Table 6a,b
+  reported_stat: n = 20 donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: paired comparisons of subtype pseudobulk
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Mixed directions (HNF genes up in beta-1, TCF4 and NFIA up in beta-2); a re-test needs per-gene orientation.
+- id: wang2023-C20
+  paper: wang2023
+  statement: HNF1A and HNF4A motifs are enriched at cCREs more accessible in beta-1 than beta-2 cells.
+  quote: HNF1A and HNF4A motifs were enriched at cCREs with higher accessibility in beta-1 cells
+  location: Fig. 3d; Supplementary Table 7; Results
+  centrality: secondary
+  modality:
+  - multiome-ATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1 vs beta-2
+  claim_type: chromatin
+  direction: enriched
+  comparison: within cells / between clusters
+  genes:
+  - HNF1A
+  - HNF4A
+  gene_source: Supplementary Table 7 (motif enrichment)
+  reported_stat: HOMER enrichment against all beta-cell cCREs
+  unit_of_analysis: cCREs
+  method: HOMER de novo and known motif enrichment
+  testable_with: atac
+  test_template: chromatin_da
+  requires: beta-1/beta-2 labels in ATAC data
+  notes: Motif analysis on differential cCREs between ATAC-defined subtypes.
+- id: wang2023-C21
+  paper: wang2023
+  statement: NEUROD1, E2A and NF1 motifs are enriched at cCREs more accessible in beta-2 than beta-1 cells.
+  quote: NEUROD1, E2A and NF1 motifs were enriched at cCREs more accessible in beta-2 cells
+  location: Fig. 3d; Supplementary Table 7; Results
+  centrality: secondary
+  modality:
+  - multiome-ATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-2 vs beta-1
+  claim_type: chromatin
+  direction: enriched
+  comparison: within cells / between clusters
+  genes:
+  - NEUROD1
+  - TCF3
+  - NFIA
+  gene_source: Supplementary Table 7
+  reported_stat: HOMER enrichment against all beta-cell cCREs
+  unit_of_analysis: cCREs
+  method: HOMER motif enrichment
+  testable_with: atac
+  test_template: chromatin_da
+  requires: beta-1/beta-2 labels in ATAC data
+  notes: E2A is encoded by TCF3; NF1 motif is a family motif (NFIA listed as the family member discussed in the paper).
+- id: wang2023-C22
+  paper: wang2023
+  statement: The beta-1 and beta-2 subtypes are recovered in three independent human islet scRNA-seq cohorts using the subtype DE genes, with beta-2 more abundant in T2D donors.
+  quote: We further validated the beta cell subtypes using human islet single-cell RNA sequencing
+  location: Extended Data Fig. 8a-i; Results
+  centrality: main
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1; beta-2
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: Supplementary Table 6a,b; donor tables Supplementary Table 14b-d
+  reported_stat: three public cohorts (ref. 5, 11, 23 of the paper); P values in Extended Data Fig. 8
+  unit_of_analysis: cells clustered, abundance per donor
+  method: clustering of beta cells on subtype DE genes; abundance per donor by disease group
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Re-analysis of public scRNA cohorts (donors reclassified as ND / pre-T2D / T2D by the authors, Supplementary Table 14). The cohorts are probably Segerstolpe 2016, Xin 2016 and Lawlor 2017 (refs
+    not read).
+- id: wang2023-C23
+  paper: wang2023
+  statement: Beta-2 cells show higher insulin exocytosis than beta-1 cells at high glucose in non-diabetic donors (Patch-seq).
+  quote: higher exocytosis in beta-2 cells than in beta-1 cells in high glucose
+  location: Fig. 3e-g; Results
+  centrality: main
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-2 vs beta-1
+  claim_type: other
+  direction: up
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: ''
+  reported_stat: 26 beta-1 cells (10 donors) vs 20 beta-2 cells (9 donors) at 10 mM glucose
+  unit_of_analysis: cells
+  method: Patch-seq exocytosis, ANOVA
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Electrophysiology, no expression statement.
+- id: wang2023-C24
+  paper: wang2023
+  statement: Genes positively regulated by HNF1A, HNF4A and HNF4G (TF-gene modules) are expressed higher in beta-1 than in beta-2 cells.
+  quote: gene modules positively and negatively regulated by HNF1A, HNF4A and HNF4G
+  location: Fig. 4b,c; Supplementary Table 8; Results
+  centrality: main
+  modality:
+  - multiome-RNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1 vs beta-2
+  claim_type: de_pathway
+  direction: up
+  comparison: within cells / between clusters
+  genes:
+  - SLC2A2
+  - SOCS6
+  - S100A10
+  - ITPR1
+  gene_source: Supplementary Table 8 (TF-gene modules, full target lists)
+  reported_stat: GSA P < 0.05 and enrichment score > 0.6; n = 20 donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: gene set analysis (GSA) of TF-gene modules between subtype pseudobulk profiles
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: 'Direction relative to beta-1 (positively regulated targets up in beta-1). Modules are multiome-inferred; negatively regulated targets go the opposite way. Example genes named: SLC2A2, SOCS6, S100A10,
+    ITPR1.'
+- id: wang2023-C25
+  paper: wang2023
+  statement: Genes positively regulated by NEUROD1, NFIA and TCF4 (TF-gene modules) are expressed higher in beta-2 than in beta-1 cells.
+  quote: gene modules positively and negatively regulated by NEUROD1, NFIA and TCF4
+  location: Fig. 4b,c; Supplementary Table 8; Results
+  centrality: main
+  modality:
+  - multiome-RNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-2 vs beta-1
+  claim_type: de_pathway
+  direction: up
+  comparison: within cells / between clusters
+  genes:
+  - SLC30A8
+  - RFX6
+  - ABCC8
+  - INS
+  - GCK
+  - PCSK1
+  gene_source: Supplementary Table 8
+  reported_stat: GSA P < 0.05 and enrichment score > 0.6; n = 20 donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: gene set analysis of TF-gene modules
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Direction relative to beta-2.
+- id: wang2023-C26
+  paper: wang2023
+  statement: Beta-1 and beta-2 cells both show lower insulin exocytosis in T2D than in pre-T2D donors (Patch-seq).
+  quote: beta-1 and beta-2 cells both exhibited decreased exocytosis in T2D compared with pre-T2D donors
+  location: Fig. 5a,b; Results
+  centrality: main
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1; beta-2
+  claim_type: other
+  direction: down
+  comparison: T2D vs prediabetic
+  genes: []
+  gene_source: ''
+  reported_stat: 'beta-1: 35 cells/7 T2D donors vs 91 cells/14 pre-T2D; beta-2: 131 cells/14 T2D vs 57 cells/14 pre-T2D; ANOVA with age, sex, BMI'
+  unit_of_analysis: cells
+  method: ANOVA on Patch-seq exocytosis with covariates
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Electrophysiology, no expression statement.
+- id: wang2023-C27
+  paper: wang2023
+  statement: Exocytosis at stimulatory glucose does not differ between non-diabetic and pre-T2D donors in beta-1 or beta-2 cells (Patch-seq).
+  quote: There was no difference in exocytosis at stimulatory glucose between nondiabetic and pre-T2D donors
+  location: Fig. 5a,b; Results
+  centrality: secondary
+  modality:
+  - scRNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1; beta-2
+  claim_type: other
+  direction: NA
+  comparison: prediabetic vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: ANOVA with covariates; beta-1 68 vs 91 cells, beta-2 43 vs 57 cells
+  unit_of_analysis: cells
+  method: ANOVA on Patch-seq exocytosis
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: No-difference claim (null); electrophysiology.
+- id: wang2023-C28
+  paper: wang2023
+  statement: Beta-1 and beta-2 cells each have cCREs with differential accessibility between non-diabetic, pre-T2D and T2D donors.
+  quote: differentially accessible cCREs in beta-1 and beta-2 cells between nondiabetic, pre-T2D and T2D donors
+  location: Extended Data Fig. 10a,b; Supplementary Table 9; Results
+  centrality: secondary
+  modality:
+  - multiome-ATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1; beta-2
+  claim_type: chromatin
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 9
+  reported_stat: counts only in Supplementary Table 9; n = 11/8/15 donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: DESeq2-type pseudobulk differential accessibility per subtype
+  testable_with: atac
+  test_template: chromatin_da
+  requires: beta-1/beta-2 labels in ATAC data
+  notes: 'Direction NA: the text gives no direction or count; use Supplementary Table 9.'
+- id: wang2023-C29
+  paper: wang2023
+  statement: The stress-response transcription factors XBP1 and ELF3 are downregulated, and ETV6, TFEB and ATF6 upregulated, in T2D beta cells of both subtypes.
+  quote: TFs downregulated (XBP1 and ELF3) and upregulated (ETV6, TFEB and ATF6) in T2D
+  location: Fig. 5c,d,g; Extended Data Fig. 10e-g; Results
+  centrality: main
+  modality:
+  - multiome-RNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1; beta-2
+  claim_type: de_gene
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes:
+  - XBP1
+  - ELF3
+  - ETV6
+  - TFEB
+  - ATF6
+  gene_source: Supplementary Table 10 (TF-gene modules in T2D beta-1 and beta-2)
+  reported_stat: n = 6 non-diabetic, 8 pre-T2D, 6 T2D multiome donors (legend)
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: gene set analysis P < 0.05, enrichment score; TF expression change per subtype
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'Mixed directions: XBP1, ELF3 down; ETV6, TFEB, ATF6 up in T2D. DBP is also named as a regulator but its direction is not stated in text. Candidates for a per-gene split during testing.'
+- id: wang2023-C30
+  paper: wang2023
+  statement: Genes encoding mitochondrial electron transport chain proteins (NDUFS6, NDUFS8, ATP5G2), STX5 and ribosomal and translation genes (RPL3, EEF2, EIF3I) are downregulated in T2D beta cells.
+  quote: T2D-downregulated modules included genes encoding mitochondrial electron transport chain proteins
+  location: Fig. 5c-e; Extended Data Fig. 10c,d; Results
+  centrality: main
+  modality:
+  - multiome-RNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1; beta-2
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - NDUFS6
+  - NDUFS8
+  - ATP5G2
+  - STX5
+  - RPL3
+  - EEF2
+  - EIF3I
+  gene_source: Supplementary Table 10, Supplementary Table 11
+  reported_stat: gene set analysis P < 0.05; n = 6 non-diabetic vs 6 T2D multiome donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: gene set analysis on per-donor pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Changes shown in both beta-1 and beta-2 cells; test on all beta cells is a coarser version. ATP5G2 is ATP5MC2 in current nomenclature.
+- id: wang2023-C31
+  paper: wang2023
+  statement: The cAMP-signalling regulators PDE4B and PDE7A are upregulated in T2D beta cells.
+  quote: Gene modules with increased expression in T2D included negative regulators of cAMP signaling
+  location: Fig. 5c,d,f; Results
+  centrality: main
+  modality:
+  - multiome-RNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1; beta-2
+  claim_type: de_gene
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes:
+  - PDE4B
+  - PDE7A
+  gene_source: Supplementary Table 10
+  reported_stat: gene set analysis P < 0.05; n = 6 vs 6 donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: gene set analysis on per-donor pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Both beta-1 and beta-2 cells.
+- id: wang2023-C32
+  paper: wang2023
+  statement: The KATP subunit ABCC9, the P4-ATPases ATP8A1 and ATP8A2 and the lipogenic enzymes ELOVL6 and ELOVL7 are upregulated in T2D beta cells.
+  quote: upregulation of regulators of insulin secretion, including KATP channel subunits (ABCC9)
+  location: Fig. 5c,d,f; Results
+  centrality: secondary
+  modality:
+  - multiome-RNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1; beta-2
+  claim_type: de_gene
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes:
+  - ABCC9
+  - ATP8A1
+  - ATP8A2
+  - ELOVL6
+  - ELOVL7
+  gene_source: Supplementary Table 10
+  reported_stat: gene set analysis P < 0.05; n = 6 vs 6 donors
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: gene set analysis on per-donor pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Both subtypes.
+- id: wang2023-C33
+  paper: wang2023
+  statement: T2D-regulated genes in beta cells are enriched in protein translation and quality control, cAMP signalling, oxidative phosphorylation, vesicle trafficking and lipid metabolism.
+  quote: protein translation and protein quality control, cAMP signaling, oxidative phosphorylation
+  location: Fig. 5c,d; Extended Data Fig. 10c,d; Supplementary Table 11; Results
+  centrality: secondary
+  modality:
+  - multiome-RNA
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1; beta-2
+  claim_type: de_pathway
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 11 (pathway enrichment of T2D-regulated modules)
+  reported_stat: enrichment of up and down modules
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: pathway enrichment of TF-gene modules
+  testable_with: rna
+  test_template: geneset_shift
+  requires: member genes from Supplementary Table 11
+  notes: 'Direction NA: text gives processes without a single direction (translation and oxphos genes down, cAMP regulators up). Pathway names alone are not enough to test.'
+- id: wang2023-C34
+  paper: wang2023
+  statement: T2D risk variants are enriched in cCREs with higher activity in beta-1 cells than in the beta-cell background.
+  quote: We observed enrichment of T2D risk variants in cCREs with increased activity
+  location: Fig. 6a; Results
+  centrality: headline
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1
+  claim_type: genetic_enrichment
+  direction: enriched
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: Supplementary Table 12 (fine-mapped variants in subtype cCREs)
+  reported_stat: log(OR) = 1.33, P = 1.8e-3; 4,653 beta-1 cCREs
+  unit_of_analysis: cCREs / variants
+  method: permutation test of fine-mapped T2D variants against all beta-cell cCREs
+  testable_with: atac
+  test_template: genetic_enrichment
+  requires: beta-1 cCRE set (Supplementary Table 5/6) and T2D fine-mapped variants
+  notes: Genetic claim on ATAC-defined subtype cCREs; needs peak-level data.
+- id: wang2023-C35
+  paper: wang2023
+  statement: T2D risk variants are enriched in cCREs with higher activity in beta-2 cells than in the beta-cell background.
+  quote: We observed enrichment of T2D risk variants in cCREs with increased activity
+  location: Fig. 6a; Results
+  centrality: headline
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-2
+  claim_type: genetic_enrichment
+  direction: enriched
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: Supplementary Table 12
+  reported_stat: log(OR) = 1.75, P = 1.5e-4; 3,029 beta-2 cCREs
+  unit_of_analysis: cCREs / variants
+  method: permutation test of fine-mapped T2D variants against all beta-cell cCREs
+  testable_with: atac
+  test_template: genetic_enrichment
+  requires: beta-2 cCRE set and T2D fine-mapped variants
+  notes: Companion of the beta-1 claim.
+- id: wang2023-C36
+  paper: wang2023
+  statement: cCREs that change in T2D within beta-1 or beta-2 cells are not significantly enriched for T2D risk variants (nominal enrichment only for beta-2 cCREs with higher activity in T2D).
+  quote: We did not observe significant enrichment of these cCREs for T2D risk variants
+  location: Fig. 6 text; Results
+  centrality: secondary
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1; beta-2
+  claim_type: genetic_enrichment
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: P < 0.05 only nominal for beta-2 cCREs more active in T2D
+  unit_of_analysis: donors (pseudobulk per donor)
+  method: permutation test
+  testable_with: atac
+  test_template: genetic_enrichment
+  requires: ''
+  notes: No-difference claim (null).
+- id: wang2023-C37
+  paper: wang2023
+  statement: T2D risk variants are enriched in beta-1-defining cCREs bound by HNF4A and HNF4G (nominally HNF1A).
+  quote: significant enrichment for cCREs defining beta-1 identity bound by HNF4A and HNF4G
+  location: Fig. 6b; Results
+  centrality: main
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1
+  claim_type: genetic_enrichment
+  direction: enriched
+  comparison: within cells / between clusters
+  genes:
+  - HNF4A
+  - HNF4G
+  - HNF1A
+  gene_source: Supplementary Table 12
+  reported_stat: HNF4A log(OR) 1.32, P = 8.1e-3; HNF4G 1.32, P = 8.0e-3; HNF1A 1.07, P = 0.033 (nominal)
+  unit_of_analysis: cCREs / variants
+  method: permutation test
+  testable_with: atac
+  test_template: genetic_enrichment
+  requires: TF motif / binding annotation of beta-1 cCREs
+  notes: No enrichment in beta-1 cCREs not bound by these TFs.
+- id: wang2023-C38
+  paper: wang2023
+  statement: T2D risk variants are enriched in beta-2-defining cCREs bound by TCF4, NEUROD1 and NFIA.
+  quote: significant enrichment for cCREs defining beta-2 identity bound by TCF4, NEUROD1 and NFIA
+  location: Fig. 6b; Results
+  centrality: main
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-2
+  claim_type: genetic_enrichment
+  direction: enriched
+  comparison: within cells / between clusters
+  genes:
+  - TCF4
+  - NEUROD1
+  - NFIA
+  gene_source: Supplementary Table 12
+  reported_stat: log(OR) 1.86 (P = 1.6e-4), 1.81 (P = 3.8e-4), 1.97 (P = 5.9e-4) for TCF4, NEUROD1, NFIA
+  unit_of_analysis: cCREs / variants
+  method: permutation test
+  testable_with: atac
+  test_template: genetic_enrichment
+  requires: TF motif / binding annotation of beta-2 cCREs
+  notes: ''
+- id: wang2023-C39
+  paper: wang2023
+  statement: T2D risk alleles at fine-mapped variants in beta-1-defining cCREs more often reduce beta-1 accessibility than expected by chance.
+  quote: T2D risk alleles were significantly more likely to reduce beta-1 accessibility than expected
+  location: Fig. 6c; Supplementary Table 12; Results
+  centrality: secondary
+  modality:
+  - snATAC
+  region:
+  - islet
+  cell_type:
+  - Beta
+  cell_state: beta-1
+  claim_type: genetic_enrichment
+  direction: NA
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: Supplementary Table 12
+  reported_stat: observed 0.86 vs expected 0.50, binomial P = 0.013 (fine-mapped); genome-wide 0.59, P = 0.043
+  unit_of_analysis: variants
+  method: allelic imbalance mapping, binomial test
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Needs genotypes with allele-specific reads; not testable in standard expression or peak count data. The beta-2 counterpart (0.69 genome-wide, P = 0.011; fine-mapped P = 0.51 not significant) is
+    left out for the same reason.

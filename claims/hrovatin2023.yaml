@@ -1,0 +1,1556 @@
+- id: hrovatin2023-C01
+  paper: hrovatin2023
+  statement: Schwann cells are present in mouse islet scRNA-seq datasets (617 of 301,796 atlas cells), although no individual
+    original study annotated them.
+  quote: Schwann cells (617 out of 301,796 atlas cells) were present across the studies
+  location: Results 'An integrated atlas'; Extended Data Fig. 1d, 2
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Schwann
+  cell_state: ''
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - Cryab
+  - Plp1
+  - Sox10
+  gene_source: Methods, marker list (text); atlas annotation in GEO GSE211799 / GitHub
+  reported_stat: 617 of 301,796 cells
+  unit_of_analysis: cells
+  method: manual re-annotation of the integrated embedding using marker genes
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Mouse cell-type annotation of the atlas, not a disease claim. Markers are the authors' Methods list (Cryab, Plp1,
+    Sox10).
+- id: hrovatin2023-C02
+  paper: hrovatin2023
+  statement: Activated and quiescent stellate cells are distinct islet populations that can be resolved in the integrated
+    mouse atlas.
+  quote: none of the original annotations distinguished between activated and quiescent stellate cells
+  location: Results 'An integrated atlas'; Fig. 2e; Extended Data Fig. 1d, 2
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Stellate
+  cell_state: stellate-activated; stellate-quiescent
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - Col1a2
+  - Bicc1
+  - Pdgfra
+  - Ndufa4l2
+  - Acta2
+  - Cspg4
+  - Rgs5
+  gene_source: 'Methods, marker list (text; activated: Col1a2, Bicc1, Pdgfra; quiescent: Ndufa4l2, Acta2, Cspg4, Rgs5)'
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: manual re-annotation of the integrated embedding using marker genes
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Quiescent stellate markers overlap pericyte markers (Extended Data Fig. 1 notes that 'pericyte' was renamed 'stellate
+    activated').
+- id: hrovatin2023-C03
+  paper: hrovatin2023
+  statement: Alpha-cell-specific postnatal marker genes Wnk3, Nxph1 are newly identified in mouse islets (higher in alpha
+    cells than in other postnatal islet cell types).
+  quote: we detected several new cell-type-specific genes at different developmental stages
+  location: Fig. 3a; Results 'Embryonic and postnatal endocrine cell type markers'; Supplementary Table 3
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: state_existence
+  direction: up
+  comparison: within cells / between clusters (alpha vs other postnatal islet cell types)
+  genes:
+  - Wnk3
+  - Nxph1
+  gene_source: Supplementary Table 3 (embryonic and postnatal cell-type markers)
+  reported_stat: edgeR LRT, FDR < 0.05 and logFC > 1.5 versus all other cell types; 52 postnatal samples
+  unit_of_analysis: metadata-based pseudobulk per sample, sex and cell type (samples may pool animals)
+  method: edgeR GLM (robust dispersion), sample and sex covariates, one-vs-rest from pairwise contrasts
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Known markers shared with human (e.g. alpha Ttr, Gcg, Irx2, Slc7a2; beta Ins1, Ins2, G6pc2, Iapp; delta Sst, Rbp4;
+    PP Ppy) were also reported; this claim covers the newly named genes only. Marker lists for postnatal samples pool all
+    postnatal datasets, including diabetes models.
+- id: hrovatin2023-C04
+  paper: hrovatin2023
+  statement: Beta-cell-specific postnatal marker genes Cytip, Spock2 are newly identified in mouse islets (higher in beta
+    cells than in other postnatal islet cell types).
+  quote: we detected several new cell-type-specific genes at different developmental stages
+  location: Fig. 3a; Results 'Embryonic and postnatal endocrine cell type markers'; Supplementary Table 3
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: state_existence
+  direction: up
+  comparison: within cells / between clusters (beta vs other postnatal islet cell types)
+  genes:
+  - Cytip
+  - Spock2
+  gene_source: Supplementary Table 3 (embryonic and postnatal cell-type markers)
+  reported_stat: edgeR LRT, FDR < 0.05 and logFC > 1.5 versus all other cell types; 52 postnatal samples
+  unit_of_analysis: metadata-based pseudobulk per sample, sex and cell type (samples may pool animals)
+  method: edgeR GLM (robust dispersion), sample and sex covariates, one-vs-rest from pairwise contrasts
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Known markers shared with human (e.g. alpha Ttr, Gcg, Irx2, Slc7a2; beta Ins1, Ins2, G6pc2, Iapp; delta Sst, Rbp4;
+    PP Ppy) were also reported; this claim covers the newly named genes only. Marker lists for postnatal samples pool all
+    postnatal datasets, including diabetes models.
+- id: hrovatin2023-C05
+  paper: hrovatin2023
+  statement: Delta-cell-specific postnatal marker genes Slc2a3, Nrsn1, Spock3 are newly identified in mouse islets (higher
+    in delta cells than in other postnatal islet cell types).
+  quote: we detected several new cell-type-specific genes at different developmental stages
+  location: Fig. 3a; Results 'Embryonic and postnatal endocrine cell type markers'; Supplementary Table 3
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Delta
+  cell_state: ''
+  claim_type: state_existence
+  direction: up
+  comparison: within cells / between clusters (delta vs other postnatal islet cell types)
+  genes:
+  - Slc2a3
+  - Nrsn1
+  - Spock3
+  gene_source: Supplementary Table 3 (embryonic and postnatal cell-type markers)
+  reported_stat: edgeR LRT, FDR < 0.05 and logFC > 1.5 versus all other cell types; 52 postnatal samples
+  unit_of_analysis: metadata-based pseudobulk per sample, sex and cell type (samples may pool animals)
+  method: edgeR GLM (robust dispersion), sample and sex covariates, one-vs-rest from pairwise contrasts
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Known markers shared with human (e.g. alpha Ttr, Gcg, Irx2, Slc7a2; beta Ins1, Ins2, G6pc2, Iapp; delta Sst, Rbp4;
+    PP Ppy) were also reported; this claim covers the newly named genes only. Marker lists for postnatal samples pool all
+    postnatal datasets, including diabetes models.
+- id: hrovatin2023-C06
+  paper: hrovatin2023
+  statement: PP-cell-specific postnatal marker genes Vsig1 are newly identified in mouse islets (higher in gamma (PP) cells
+    than in other postnatal islet cell types).
+  quote: we detected several new cell-type-specific genes at different developmental stages
+  location: Fig. 3a; Results 'Embryonic and postnatal endocrine cell type markers'; Supplementary Table 3
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: PP
+  cell_state: ''
+  claim_type: state_existence
+  direction: up
+  comparison: within cells / between clusters (gamma (PP) vs other postnatal islet cell types)
+  genes:
+  - Vsig1
+  gene_source: Supplementary Table 3 (embryonic and postnatal cell-type markers)
+  reported_stat: edgeR LRT, FDR < 0.05 and logFC > 1.5 versus all other cell types; 52 postnatal samples
+  unit_of_analysis: metadata-based pseudobulk per sample, sex and cell type (samples may pool animals)
+  method: edgeR GLM (robust dispersion), sample and sex covariates, one-vs-rest from pairwise contrasts
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Known markers shared with human (e.g. alpha Ttr, Gcg, Irx2, Slc7a2; beta Ins1, Ins2, G6pc2, Iapp; delta Sst, Rbp4;
+    PP Ppy) were also reported; this claim covers the newly named genes only. Marker lists for postnatal samples pool all
+    postnatal datasets, including diabetes models.
+- id: hrovatin2023-C07
+  paper: hrovatin2023
+  statement: Spock3, reported as a human alpha-cell marker, is consistently upregulated in mouse delta cells across datasets.
+  quote: in mice, we observed consistent upregulation in δ-cells across datasets
+  location: Results 'Embryonic and postnatal endocrine cell type markers'; Fig. 3a
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Delta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: within cells / between clusters (delta vs other postnatal islet cell types; mouse, contrasted with human alpha-cell
+    reports)
+  genes:
+  - Spock3
+  gene_source: Supplementary Table 3
+  reported_stat: postnatal marker FDR < 0.05, logFC > 1.5
+  unit_of_analysis: metadata-based pseudobulk per sample, sex and cell type (samples may pool animals)
+  method: edgeR GLM one-vs-rest
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Mouse delta-cell claim; the species contrast (human alpha) is an aside citing other studies and cannot be tested
+    from this paper's data. A human islet dataset can show whether SPOCK3 is alpha- rather than delta-enriched.
+- id: hrovatin2023-C08
+  paper: hrovatin2023
+  statement: Rbp4 protein is expressed across the whole islet at postnatal day 9 and cannot reliably distinguish delta cells,
+    although its RNA is a delta-cell marker.
+  quote: is expressed across the whole islet and could thus not be used to reliably distinguish
+  location: Extended Data Fig. 3c; Results 'Embryonic and postnatal endocrine cell type markers'
+  centrality: secondary
+  modality: imaging
+  region: islet
+  cell_type: Delta
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: within cells / between clusters (delta vs other islet cells, protein)
+  genes:
+  - Rbp4
+  gene_source: text
+  reported_stat: representative images from three independent animals
+  unit_of_analysis: animals (n = 3, representative images)
+  method: immunohistochemistry
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Protein-level immunostaining; no expression test. Authors attribute high beta-cell Rbp4 to P9 immaturity.
+- id: hrovatin2023-C09
+  paper: hrovatin2023
+  statement: Embryonic and postnatal endocrine cell-type marker sets overlap only partially, so separate marker sets are needed
+    by developmental stage.
+  quote: The identified embryonic and postnatal markers only partially overlapped
+  location: Extended Data Fig. 3a; Supplementary Table 3
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Endocrine (other)
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: embryonic vs postnatal endocrine markers
+  genes: []
+  gene_source: Supplementary Table 3
+  reported_stat: ''
+  unit_of_analysis: pseudobulk samples (4 embryonic, 52 postnatal)
+  method: edgeR one-vs-rest per stage
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: 'Needs embryonic islet data; none in the postnatal case-control datasets. Not a null claim: it is a partial-overlap
+    statement.'
+- id: hrovatin2023-C10
+  paper: hrovatin2023
+  statement: A large share of embryonic delta cells map to the postnatal delta-cell cluster (E P-like group) with lower Hhex
+    and lower Fev-lineage marker expression than other embryonic delta cells.
+  quote: a large proportion of embryonic δ-cells mapped to the postnatal δ-cell cluster
+  location: Fig. 3b,c; Extended Data Fig. 3d,e
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Delta
+  cell_state: E P-like delta
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters (embryonic delta E P-like vs E)
+  genes:
+  - Hhex
+  gene_source: text (Fig. 3c)
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: integrated embedding, cell group comparison
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Embryonic data only (E12.5-E15.5, 4 samples).
+- id: hrovatin2023-C11
+  paper: hrovatin2023
+  statement: Beta cells of mSTZ-treated and db/db mice map together on the atlas embedding, separately from NOD diabetic beta
+    cells, which map to their own region.
+  quote: β-cells from mSTZ-induced (multiple low doses) and db/db models mapped together
+  location: Fig. 4a; Results 'Transcriptomic similarity of db/db and STZ'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: mSTZ and db/db vs NOD (each vs its own control)
+  genes: []
+  gene_source: ''
+  reported_stat: visual UMAP of 102,143 beta cells
+  unit_of_analysis: cells
+  method: scArches/scVI integrated embedding
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Embedding statement; the testable version is the concordance of mSTZ, db/db and NOD differential expression (see
+    the gene-set and DEG claims). Not a null claim.
+- id: hrovatin2023-C12
+  paper: hrovatin2023
+  statement: Single-high-dose STZ-treated beta cells from the external Feng dataset map onto the region of mSTZ and db/db
+    beta cells of the atlas, and their controls onto healthy beta cells.
+  quote: STZ-treated cells mapped onto the region with mSTZ and db/db model samples
+  location: Fig. 4c; Results 'Transcriptomic similarity of db/db and STZ'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: STZ vs control (external Feng dataset, GSE137909)
+  genes: []
+  gene_source: ''
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: scArches reference mapping
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Reference mapping onto the authors' atlas; independent mouse dataset GSE137909. Not a null claim.
+- id: hrovatin2023-C13
+  paper: hrovatin2023
+  statement: In mSTZ beta cells several maturity and insulin-related genes are downregulated compared with healthy control
+    beta cells.
+  quote: In the mSTZ and db/db models multiple maturity and insulin-related genes were downregulated
+  location: Fig. 4d; Results 'Transcriptomic similarity of db/db and STZ'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: STZ vs control
+  genes: []
+  gene_source: Fig. 4d (gene panel not listed in the text; maturity and insulin-related genes, e.g. Mafa)
+  reported_stat: mean expression per cell group, no test; 1 mSTZ vs 1 control sample (1,496 vs 5,795 cells)
+  unit_of_analysis: cells (1 sample per group)
+  method: descriptive dot/heatmap of average expression
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Multiple low-dose STZ (mSTZ) dataset GSE128565; one control and one mSTZ sample, so the comparison rests on one sample
+    per group. Gene panel only in the figure.
+- id: hrovatin2023-C14
+  paper: hrovatin2023
+  statement: In db/db beta cells several maturity and insulin-related genes are downregulated compared with healthy db/+ control
+    beta cells.
+  quote: In the mSTZ and db/db models multiple maturity and insulin-related genes were downregulated
+  location: Fig. 4d; Results 'Transcriptomic similarity of db/db and STZ'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: db/db vs control (db/+)
+  genes: []
+  gene_source: Fig. 4d (gene panel not listed in the text)
+  reported_stat: mean expression per cell group, no test; 2 db/db vs 2 control samples
+  unit_of_analysis: cells (2 samples per group)
+  method: descriptive dot/heatmap of average expression
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: db/db dataset GSE174194. The paper calls the controls 'healthy control'; control genotype assumed to be db/+ as in
+    the db/db dataset description. Same sentence as the mSTZ claim; split by model.
+- id: hrovatin2023-C15
+  paper: hrovatin2023
+  statement: In NOD diabetic beta cells immune-modulation genes (e.g. B2m) are upregulated compared with beta cells of healthy
+    NOD mice.
+  quote: in the NOD model immune modulation genes were upregulated
+  location: Fig. 4d; Results 'Transcriptomic similarity of db/db and STZ'; Extended Data Fig. 10a
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: NOD vs control (diabetic 14-16 wk vs healthy 8 wk NOD)
+  genes:
+  - B2m
+  gene_source: Fig. 4d (gene panel not listed in the text)
+  reported_stat: mean expression per cell group, no test; NOD diabetic 6 samples (3,191 cells) vs healthy 3 samples (548 cells)
+  unit_of_analysis: cells (3 vs 6 samples)
+  method: descriptive average expression
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'NOD 8-16wNOD dataset (GSE117770, Thompson et al.): healthy = 8-week samples, diabetic = 14- and 16-week, so age
+    and disease are confounded (authors say so). Control group is the same strain at an earlier age, not a control strain.'
+- id: hrovatin2023-C16
+  paper: hrovatin2023
+  statement: Gene sets upregulated in human T1D beta cells (immune gene sets) are more strongly upregulated in NOD diabetic
+    beta cells than in db/db and mSTZ beta cells.
+  quote: Human T1D is marked by the upregulation of immune gene sets
+  location: Fig. 4e; Results 'Transcriptomic similarity of db/db and STZ'; Supplementary Table 4
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: NOD vs control (human T1D gene sets scored in mouse beta cells)
+  genes: []
+  gene_source: Supplementary Table 4 (32 genes upregulated in human T1D across datasets and enriched gene sets)
+  reported_stat: two-sided Mann-Whitney U on cells, logFC of medians; NOD healthy 3 vs diabetic 6 samples
+  unit_of_analysis: cells (cell-level Mann-Whitney)
+  method: score_genes gene set activity, Mann-Whitney U on cells
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: 'Gene sets derived from human T1D vs non-diabetic beta cells (3 human T1D datasets); per-dataset thresholds FDR <
+    0.25, logFC > 0.5. Mouse-to-human claim: the human sets are tested in mouse; the human derivation itself is re-analysed
+    public data (GSE148073, GSE83139, GSE124742 patch-seq).'
+- id: hrovatin2023-C17
+  paper: hrovatin2023
+  statement: Gene sets associated with human T2D (hormone metabolism, stress of metabolic compensation) are upregulated in
+    db/db beta cells compared with control beta cells.
+  quote: human T2D is associated with changes in hormone metabolism and stress related to metabolic compensation
+  location: Fig. 4e; Results 'Transcriptomic similarity of db/db and STZ'; Supplementary Table 4
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: db/db vs control (db/+) (human T2D gene sets scored in mouse beta cells)
+  genes: []
+  gene_source: Supplementary Table 4 (59 genes upregulated in human T2D across datasets and enriched gene sets)
+  reported_stat: Mann-Whitney U on cells; db/db 2 vs control 2 samples
+  unit_of_analysis: cells (cell-level Mann-Whitney)
+  method: score_genes gene set activity, Mann-Whitney U on cells
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Human T2D sets derived from 7 human datasets, re-analysed public data.
+- id: hrovatin2023-C18
+  paper: hrovatin2023
+  statement: Gene sets associated with human T2D are upregulated in mSTZ beta cells compared with control beta cells.
+  quote: the mSTZ model reflects key molecular changes of human T2D, but not T1D
+  location: Fig. 4e; Results 'Transcriptomic similarity of db/db and STZ'; Supplementary Table 4
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: STZ vs control (human T2D gene sets scored in mouse beta cells)
+  genes: []
+  gene_source: Supplementary Table 4 (59 T2D genes and gene sets)
+  reported_stat: Mann-Whitney U on cells; 1 mSTZ vs 1 control sample
+  unit_of_analysis: cells (one sample per group)
+  method: score_genes gene set activity, Mann-Whitney U on cells
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: One mSTZ and one control sample; mSTZ = multiple low-dose STZ.
+- id: hrovatin2023-C19
+  paper: hrovatin2023
+  statement: Human T2D-associated gene sets are not upregulated in NOD diabetic beta cells compared with healthy NOD beta
+    cells.
+  quote: which were upregulated in db/db and mSTZ but not in the NOD model
+  location: Fig. 4e; Results 'Transcriptomic similarity of db/db and STZ'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: NA
+  comparison: NOD vs control (human T2D gene sets scored in mouse beta cells)
+  genes: []
+  gene_source: Supplementary Table 4 (T2D gene sets)
+  reported_stat: Mann-Whitney U on cells; NOD 3 vs 6 samples
+  unit_of_analysis: cells (cell-level Mann-Whitney)
+  method: score_genes gene set activity, Mann-Whitney U on cells
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: No-difference claim (T2D sets unchanged in NOD); null pattern.
+- id: hrovatin2023-C20
+  paper: hrovatin2023
+  statement: Human T1D immune gene sets are not (or only weakly) upregulated in mSTZ beta cells compared with control beta
+    cells.
+  quote: while lacking upregulation of T1D-related immune pathways
+  location: Discussion; Fig. 4e
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: NA
+  comparison: STZ vs control (human T1D gene sets scored in mouse beta cells)
+  genes: []
+  gene_source: Supplementary Table 4 (T1D gene sets)
+  reported_stat: Mann-Whitney U on cells; 1 vs 1 sample
+  unit_of_analysis: cells (one sample per group)
+  method: score_genes gene set activity, Mann-Whitney U on cells
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Results text says T1D sets are 'much more strongly upregulated in NOD than db/db and mSTZ', so a weak change is not
+    excluded; the Discussion phrase is 'lacking upregulation'. Null-pattern claim.
+- id: hrovatin2023-C21
+  paper: hrovatin2023
+  statement: Beta cells of the STZ model transcriptionally resemble beta cells of the db/db model and human T2D more than
+    those of the NOD model and human T1D.
+  quote: β-cells in the streptozotocin model transcriptionally correlate with those in human type 2 diabetes
+  location: Abstract; Fig. 4e; Discussion
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: associated_pos
+  comparison: STZ vs control, concordance with db/db vs control and human T2D vs non-diabetic (versus NOD vs control and human
+    T1D vs non-diabetic)
+  genes: []
+  gene_source: Supplementary Table 4
+  reported_stat: gene set scores per model, Mann-Whitney on cells; embedding overlap
+  unit_of_analysis: cells (cell-level test, 1-3 samples per group)
+  method: gene set scoring plus embedding
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Mouse versus human similarity statement. Testable only in mouse datasets with STZ, db/db and NOD beta cells scored
+    with the human gene sets; human datasets themselves cannot test it. Summary of the model-specific gene-set claims above.
+- id: hrovatin2023-C22
+  paper: hrovatin2023
+  statement: B2m, a mouse NOD beta-cell marker of T1D, is significantly upregulated in beta cells of human T1D donors compared
+    with non-diabetic donors in all human T1D datasets.
+  quote: were significantly upregulated in all human samples associated with those phenotypes
+  location: Extended Data Fig. 6e,f; Results 'Markers of beta-cell states'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T1D vs non-diabetic (human beta cells, one-vs-rest)
+  genes:
+  - B2m
+  gene_source: Extended Data Fig. 6e,f; Supplementary Table 12 (human datasets)
+  reported_stat: one-sided t-test on cells, P < 0.05, per dataset; 10 human datasets
+  unit_of_analysis: cells (cell-level one-sided t-tests per dataset)
+  method: scanpy one-vs-rest t-test
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Human data (re-analysed public datasets); mouse-to-human claim, testable in human beta cells. Authors' wording lists
+    T1D marker B2m and immature marker Rbp4 together.
+- id: hrovatin2023-C23
+  paper: hrovatin2023
+  statement: Rbp4, a mouse immature-beta-cell marker, is upregulated in beta cells of young (immature) human donors compared
+    with adult donors.
+  quote: were significantly upregulated in all human samples associated with those phenotypes
+  location: Extended Data Fig. 6e,f; Results 'Markers of beta-cell states'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: immature (age 18 y or younger) vs adult non-diabetic (human beta cells)
+  genes:
+  - Rbp4
+  gene_source: Extended Data Fig. 6e,f; Supplementary Table 12
+  reported_stat: one-sided t-test on cells, P < 0.05, per dataset
+  unit_of_analysis: cells (cell-level one-sided t-tests per dataset)
+  method: scanpy one-vs-rest t-test
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: donor age
+  notes: 'Human data. Age groups per OLS HsapDv: immature 18 y or younger, adult 19-64 y.'
+- id: hrovatin2023-C24
+  paper: hrovatin2023
+  statement: Most other mouse beta-cell state markers (known and atlas-derived) do not translate to human datasets.
+  quote: not all mouse markers directly translate to human data
+  location: Extended Data Fig. 6e,f; Results 'Markers of beta-cell states'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: state_existence
+  direction: NA
+  comparison: mouse beta-cell state markers tested in human beta cells (state vs rest)
+  genes: []
+  gene_source: Extended Data Fig. 6e,f; Supplementary Table 5
+  reported_stat: ''
+  unit_of_analysis: cells (cell-level tests per dataset)
+  method: one-sided t-tests per human dataset
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Weak, non-specific negative claim; recorded because the paper draws the cross-species conclusion. Marker identities
+    are in Supplementary Table 5 and Extended Data Fig. 6.
+- id: hrovatin2023-C25
+  paper: hrovatin2023
+  statement: Beta cells from db/db and mSTZ models share one coarse state (db/db + mSTZ) that is distinct from the NOD diabetic
+    state, and both are separate from healthy adult beta cells.
+  quote: We resolved populations of healthy adult, immature, aged (separated by sex), NOD diabetes model
+  location: Fig. 5a; Results 'Markers of beta-cell states conserved across datasets'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: db/db + mSTZ; NOD diabetic (14-16wNOD)
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: db/db and mSTZ vs control (shared coarse state); NOD vs control
+  genes: []
+  gene_source: Supplementary Table 5 (coarse-state markers)
+  reported_stat: Leiden clusters on 102,143 beta cells; sample proportions per state in Extended Data Fig. 5c
+  unit_of_analysis: cells (state fractions per sample)
+  method: Leiden clustering, annotated by sample metadata
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Quote is the start of the sentence, which continues 'mixed db/db and mSTZ diabetes models'. States are metadata-defined,
+    so state membership partly reflects the dataset of origin. db/db and mSTZ are pooled into one state by the authors.
+- id: hrovatin2023-C26
+  paper: hrovatin2023
+  statement: Prss53 is a new marker of the healthy adult beta-cell state, conserved across datasets.
+  quote: we identified a new marker of healthy adult state Prss53
+  location: Fig. 5c; Results 'Markers of beta-cell states conserved across datasets'; Supplementary Table 5
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: healthy adult
+  claim_type: state_existence
+  direction: up
+  comparison: within cells / between clusters (healthy adult beta state vs other coarse states)
+  genes:
+  - Prss53
+  gene_source: Supplementary Table 5
+  reported_stat: FDR < 0.1, logFC > 0 against all other cell groups in every dataset (t-test on cells)
+  unit_of_analysis: cells (dataset-by-cluster groups; 52 samples before grouping)
+  method: scanpy rank_genes_groups t-test per dataset, intersect across datasets
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Quote starts 'we identified'. Marker lists of the other coarse states (immature, aged male/female, NOD diabetic,
+    db/db + mSTZ) are also in Supplementary Table 5.
+- id: hrovatin2023-C27
+  paper: hrovatin2023
+  statement: The immature-beta-cell marker Cd81 is also highly expressed in the db/db + mSTZ diabetes-model state, consistent
+    with beta-cell dedifferentiation in these models.
+  quote: certain immature marker genes that were also highly expressed in the db/db + mSTZ state
+  location: Fig. 5b; Results 'Markers of beta-cell states conserved across datasets'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: db/db + mSTZ
+  claim_type: de_gene
+  direction: up
+  comparison: db/db and mSTZ vs control (pooled by authors as one state)
+  genes:
+  - Cd81
+  gene_source: text (Fig. 5b)
+  reported_stat: dot plot, no test
+  unit_of_analysis: cells
+  method: descriptive dot plot
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Pooled db/db and mSTZ state; text names Cd81 as the example, other immature genes only in Fig. 5b.
+- id: hrovatin2023-C28
+  paper: hrovatin2023
+  statement: 'Beta cells in the mSTZ model form two populations: an immature-like mSTZ state and a stressed db/db + mSTZ state
+    that also contains db/db model cells.'
+  quote: We observed two populations of β-cells in the mSTZ model
+  location: Fig. 5e; Extended Data Fig. 5d, 8b,d
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: mSTZ; db/db + mSTZ
+  claim_type: state_existence
+  direction: exists
+  comparison: STZ vs control (two beta-cell populations within the mSTZ model)
+  genes: []
+  gene_source: Supplementary Table 6 (gene programs GP2-4, GP8, GP23)
+  reported_stat: fine states from gene-programme clustering
+  unit_of_analysis: cells (one mSTZ sample)
+  method: clustering on gene programme activity
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Only one mSTZ diabetic sample without treatment in the atlas (plus treated mSTZ samples). The more immature state
+    is specific to mSTZ, the more stressed state also contains db/db cells.
+- id: hrovatin2023-C29
+  paper: hrovatin2023
+  statement: The db/db + mSTZ beta-cell state has higher activity of gene programmes containing diabetes markers and ER-stress
+    genes (GP2, GP3, GP4) than the immature mSTZ state.
+  quote: The db/db + mSTZ state had higher activity of multiple GPs
+  location: Extended Data Fig. 8b,d; Results 'beta-cell heterogeneity within biological conditions'; Supplementary Table 6
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: db/db + mSTZ vs mSTZ
+  claim_type: de_pathway
+  direction: up
+  comparison: db/db + mSTZ state vs mSTZ state (within diabetes-model beta cells)
+  genes: []
+  gene_source: Supplementary Table 6 (gene programmes, members and enrichment)
+  reported_stat: ''
+  unit_of_analysis: cells (per-dataset GP differences)
+  method: gene-programme activity comparison between fine states
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Needs the authors' gene programmes (GP2-4). The mSTZ state higher in GP8 and GP23 (immaturity) is the reverse contrast.
+- id: hrovatin2023-C30
+  paper: hrovatin2023
+  statement: Population markers reported for immune-attack-susceptible NOD beta cells (Rui et al.) co-localise with known
+    beta-cell maturity genes across the fine beta-cell states of the atlas.
+  quote: the population markers reported by Rui et al. colocalized with known maturity genes in MIA
+  location: Fig. 5f; Supplementary Table 7
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: state_existence
+  direction: associated_pos
+  comparison: within cells / between clusters (immune-attack-susceptible markers vs maturity genes)
+  genes: []
+  gene_source: Supplementary Table 7 (literature markers)
+  reported_stat: ''
+  unit_of_analysis: cells (fine states)
+  method: average expression per fine state
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Correlation of marker groups across beta-cell states, mouse data only.
+- id: hrovatin2023-C31
+  paper: hrovatin2023
+  statement: Markers previously reported to mark the same beta-cell population, such as maturity or dedifferentiation markers,
+    separate into several groups with distinct expression across beta-cell states.
+  quote: Some markers previously reported as marking the same β-cell population
+  location: Fig. 5f; Supplementary Table 7
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: within cells / between clusters (literature marker groups)
+  genes: []
+  gene_source: Supplementary Table 7
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: average expression per fine state
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Not a null claim. Literature-based marker reappraisal.
+- id: hrovatin2023-C32
+  paper: hrovatin2023
+  statement: In healthy adult beta cells the expression of gene group 1 (metabolic stress recovery, ATP production) is negatively
+    correlated with groups 3 and 5 (maturity and insulin production).
+  quote: The negative correlation between the expression of group 1 and groups 3 and 5
+  location: Fig. 5g; Extended Data Fig. 9; Supplementary Table 8
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: state_existence
+  direction: associated_neg
+  comparison: within cells / between clusters (healthy adult beta cells, gene group 1 vs groups 3 and 5)
+  genes: []
+  gene_source: Supplementary Table 8 (five gene groups of variable genes conserved across healthy samples)
+  reported_stat: ''
+  unit_of_analysis: cells within healthy samples
+  method: correlation of gene-group activity across cells
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Group 1 includes mitochondria-associated genes, Ucn3, Ftl1, Cd63, Scg2, Nupr1, Atp2a2, Atf5 (text).
+- id: hrovatin2023-C33
+  paper: hrovatin2023
+  statement: Gene group 1 (metabolic stress recovery genes) has the lowest activity in beta cells of the diabetes models compared
+    with healthy beta cells, indicating impaired stress recovery.
+  quote: group 1 showed the lowest activity in the diabetes model β-cells
+  location: Extended Data Fig. 9b; Results 'beta-cell dysfunction patterns within healthy samples'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: down
+  comparison: diabetes models vs healthy (NOD, db/db and mSTZ pooled coarse clusters; authors pooled T1D and T2D models)
+  genes: []
+  gene_source: Supplementary Table 8
+  reported_stat: mean group activity per coarse cluster, no test
+  unit_of_analysis: cells (coarse-cluster means)
+  method: gene-group score, normalised across clusters
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Authors pool all diabetes-model clusters (T1D NOD and T2D db/db, mSTZ) in this statement; it will not map to a single
+    contrast (kept as written).
+- id: hrovatin2023-C34
+  paper: hrovatin2023
+  statement: Healthy adult beta cells with high expression of gene group 4 (senescence genes) co-localise with aged beta cells.
+  quote: healthy adult cells most highly expressing these genes colocalized with aged cells
+  location: Extended Data Fig. 9d; Fig. 5g; Supplementary Table 8
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: aged (2 y) vs adult (healthy beta cells)
+  genes: []
+  gene_source: Supplementary Table 8 (group 4)
+  reported_stat: localisation on UMAP; aged dataset 3 libraries
+  unit_of_analysis: 'cells (aged: 3 pooled libraries)'
+  method: gene-group score on embedding
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Shared with human healthy-heterogeneity markers Fos, Herpud1, Rgs4 (group 4). Aged samples are pools of 2 male +
+    2 female Fltp-lineage mice sorted into three libraries.
+- id: hrovatin2023-C35
+  paper: hrovatin2023
+  statement: The overlap of beta-cell DEGs between the NOD (T1D) model and the db/db + mSTZ (T2D) model is relatively low,
+    and these DEGs are distinct from those of other endocrine cell types.
+  quote: DEGs in the β-cell T1D model and T2D model had a relatively low overlap
+  location: Fig. 6b; Results 'Diabetes response of beta-cells is highly complex'; Supplementary Table 9
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: NOD vs control compared with db/db + mSTZ (pooled by authors) vs control
+  genes: []
+  gene_source: Supplementary Table 9 (endocrine-cell DEGs per model)
+  reported_stat: edgeR LRT FDR < 0.05, |logFC| > 1, relative expression > 0.1; healthy 10 samples, T1D model 6, T2D model
+    3
+  unit_of_analysis: metadata-based pseudobulk per disease group, sample, dataset, sex and cell type (samples may pool animals)
+  method: edgeR GLM (robust dispersion), dataset and sex covariates, two-sided LRT
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Non-directional overlap claim (direction NA is not a null claim). db/db and mSTZ pooled in the T2D model group by
+    the authors. Number of DEGs is only in Supplementary Table 9 and Supplementary Fig. 2 (text says 'a large number').
+- id: hrovatin2023-C36
+  paper: hrovatin2023
+  statement: DEGs of the NOD (T1D) and db/db + mSTZ (T2D) models overlap more strongly in alpha, PP (gamma) and delta cells
+    than in beta cells, and overlap across these cell types.
+  quote: DEGs overlapped more strongly between T1D model and T2D model within α-, γ- and δ-cells
+  location: Fig. 6b; Results 'Diabetes response of beta-cells is highly complex'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Alpha; PP; Delta
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: NOD vs control compared with db/db + mSTZ (pooled by authors) vs control
+  genes: []
+  gene_source: Supplementary Table 9
+  reported_stat: edgeR FDR < 0.05, |logFC| > 1
+  unit_of_analysis: metadata-based pseudobulk per disease group, sample, dataset, sex and cell type (samples may pool animals)
+  method: edgeR GLM, joint model, two-sided LRT
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Non-directional overlap claim. Interpreted by the authors as residual stress from beta-cell disruption.
+- id: hrovatin2023-C37
+  paper: hrovatin2023
+  statement: Genes upregulated in both diabetes model types in alpha, PP and delta cells are enriched for ER stress.
+  quote: Upregulated genes were enriched for ER stress
+  location: Results 'Diabetes response of beta-cells is highly complex'; Supplementary Table 9
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha; PP; Delta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: NOD vs control and db/db + mSTZ vs control (shared direction)
+  genes: []
+  gene_source: Supplementary Table 9 (enrichment sheets)
+  reported_stat: hypeR FDR < 0.25
+  unit_of_analysis: metadata-based pseudobulk per disease group, sample, dataset, sex and cell type (samples may pool animals)
+  method: edgeR DEGs, hypeR enrichment (GO, KEGG, Reactome)
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Shared same-direction DEGs of both models.
+- id: hrovatin2023-C38
+  paper: hrovatin2023
+  statement: Genes downregulated in both diabetes model types in alpha, PP and delta cells are enriched for membrane depolarisation
+    and ion transport.
+  quote: downregulated genes were enriched for gene sets related to membrane depolarization and ion transport
+  location: Results 'Diabetes response of beta-cells is highly complex'; Supplementary Table 9
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha; PP; Delta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: down
+  comparison: NOD vs control and db/db + mSTZ vs control (shared direction)
+  genes: []
+  gene_source: Supplementary Table 9
+  reported_stat: hypeR FDR < 0.25
+  unit_of_analysis: metadata-based pseudobulk per disease group, sample, dataset, sex and cell type (samples may pool animals)
+  method: edgeR DEGs, hypeR enrichment
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Shared same-direction DEGs of both models.
+- id: hrovatin2023-C39
+  paper: hrovatin2023
+  statement: Gcg expression is downregulated in Alpha cells of both the NOD and the db/db + mSTZ diabetes models compared
+    with controls.
+  quote: contained hormone genes (Gcg in α-cells, Ppy in γ-cells and Sst in δ-cells)
+  location: Results 'Diabetes response of beta-cells is highly complex'; Supplementary Table 9
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: NOD vs control and db/db + mSTZ vs control (shared direction)
+  genes:
+  - Gcg
+  gene_source: Supplementary Table 9
+  reported_stat: edgeR FDR < 0.05, |logFC| > 1; healthy 10, T1D model 6, T2D model 3 samples
+  unit_of_analysis: metadata-based pseudobulk per disease group, sample, dataset, sex and cell type (samples may pool animals)
+  method: edgeR GLM (robust dispersion), dataset and sex covariates
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Sentence says downregulated genes 'contained hormone genes'; one claim per cell type. Ambient hormone RNA was filtered
+    by requiring relative expression > 0.1 in the cell type.
+- id: hrovatin2023-C40
+  paper: hrovatin2023
+  statement: Ppy expression is downregulated in PP cells of both the NOD and the db/db + mSTZ diabetes models compared with
+    controls.
+  quote: contained hormone genes (Gcg in α-cells, Ppy in γ-cells and Sst in δ-cells)
+  location: Results 'Diabetes response of beta-cells is highly complex'; Supplementary Table 9
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: PP
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: NOD vs control and db/db + mSTZ vs control (shared direction)
+  genes:
+  - Ppy
+  gene_source: Supplementary Table 9
+  reported_stat: edgeR FDR < 0.05, |logFC| > 1; healthy 10, T1D model 6, T2D model 3 samples
+  unit_of_analysis: metadata-based pseudobulk per disease group, sample, dataset, sex and cell type (samples may pool animals)
+  method: edgeR GLM (robust dispersion), dataset and sex covariates
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Sentence says downregulated genes 'contained hormone genes'; one claim per cell type. Ambient hormone RNA was filtered
+    by requiring relative expression > 0.1 in the cell type.
+- id: hrovatin2023-C41
+  paper: hrovatin2023
+  statement: Sst expression is downregulated in Delta cells of both the NOD and the db/db + mSTZ diabetes models compared
+    with controls.
+  quote: contained hormone genes (Gcg in α-cells, Ppy in γ-cells and Sst in δ-cells)
+  location: Results 'Diabetes response of beta-cells is highly complex'; Supplementary Table 9
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Delta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: NOD vs control and db/db + mSTZ vs control (shared direction)
+  genes:
+  - Sst
+  gene_source: Supplementary Table 9
+  reported_stat: edgeR FDR < 0.05, |logFC| > 1; healthy 10, T1D model 6, T2D model 3 samples
+  unit_of_analysis: metadata-based pseudobulk per disease group, sample, dataset, sex and cell type (samples may pool animals)
+  method: edgeR GLM (robust dispersion), dataset and sex covariates
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Sentence says downregulated genes 'contained hormone genes'; one claim per cell type. Ambient hormone RNA was filtered
+    by requiring relative expression > 0.1 in the cell type.
+- id: hrovatin2023-C42
+  paper: hrovatin2023
+  statement: NOD diabetic beta cells upregulate antigen-processing genes (B2m, Tap2, MHC class II members; group T1-up3) specifically
+    in the diabetic state.
+  quote: Group T1-up3 was NOD diabetic cells (state 14–16wNOD) specific
+  location: Fig. 6a; Results 'Diabetes-unique and cross-condition dysfunction'; Supplementary Table 10
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: T1-up3
+  claim_type: de_pathway
+  direction: up
+  comparison: NOD vs control (along the healthy-to-diseased MELD process)
+  genes:
+  - B2m
+  - Tap2
+  gene_source: Supplementary Table 10 (DEG groups T1/T2 with membership and enrichment)
+  reported_stat: diffxpy Wald, FDR < 0.05, logFC > 1; 9 NOD samples
+  unit_of_analysis: cells (diffxpy Wald test on cells; dataset as covariate in db/db + mSTZ); samples, each possibly pooling
+    several animals, are not modelled as replicates
+  method: MELD continuous disease score, diffxpy Wald test on cells
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: DEGs defined along a MELD trajectory (cell-level), not between sample groups. NOD healthy = 8 wk, diabetic = 14-16
+    wk.
+- id: hrovatin2023-C43
+  paper: hrovatin2023
+  statement: NOD diabetic beta cells upregulate innate-immune-response genes (Stat1, Stat2, Gbp7, immunoproteasome members;
+    group T1-up2), which are also high in immature beta cells.
+  quote: T1-up2 was, in addition to NOD diabetic cells, also highly expressed in immature cells
+  location: Fig. 6a; Supplementary Table 10
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: T1-up2
+  claim_type: de_pathway
+  direction: up
+  comparison: NOD vs control (along the healthy-to-diseased MELD process)
+  genes:
+  - Stat1
+  - Stat2
+  - Gbp7
+  gene_source: Supplementary Table 10
+  reported_stat: diffxpy Wald, FDR < 0.05, logFC > 1
+  unit_of_analysis: cells (diffxpy Wald test on cells; dataset as covariate in db/db + mSTZ); samples, each possibly pooling
+    several animals, are not modelled as replicates
+  method: MELD score, diffxpy Wald test on cells
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Authors link this to beta-cell regulation by immune cells not restricted to diabetes.
+- id: hrovatin2023-C44
+  paper: hrovatin2023
+  statement: NOD diabetic beta cells upregulate senescence-related genes (group T1-up4), shared with aged female beta cells.
+  quote: in the NOD diabetes model, we also observed upregulation of senescence-related genes
+  location: Fig. 6a; Supplementary Table 10
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: T1-up4
+  claim_type: de_pathway
+  direction: up
+  comparison: NOD vs control (along the healthy-to-diseased MELD process)
+  genes: []
+  gene_source: Supplementary Table 10
+  reported_stat: diffxpy Wald, FDR < 0.05, logFC > 1
+  unit_of_analysis: cells (diffxpy Wald test on cells; dataset as covariate in db/db + mSTZ); samples, each possibly pooling
+    several animals, are not modelled as replicates
+  method: MELD score, diffxpy Wald test on cells
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Gene list in Supplementary Table 10 only. Shared with aged females (see sex claims); the authors also state senescence
+    genes are upregulated in aged and T1D-model cells (Discussion).
+- id: hrovatin2023-C45
+  paper: hrovatin2023
+  statement: The NOD-downregulated gene group T1-down1 (including Pyy and Npy) is highly expressed in immature states and
+    reflects an age confound between healthy 8-week and diabetic 14-16-week NOD mice.
+  quote: likely representing a confounding effect of age
+  location: Fig. 6a; Results 'Diabetes-unique and cross-condition dysfunction'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: T1-down1
+  claim_type: de_pathway
+  direction: down
+  comparison: NOD vs control (along the healthy-to-diseased MELD process)
+  genes:
+  - Pyy
+  - Npy
+  gene_source: Supplementary Table 10
+  reported_stat: ''
+  unit_of_analysis: cells (diffxpy Wald test on cells; dataset as covariate in db/db + mSTZ); samples, each possibly pooling
+    several animals, are not modelled as replicates
+  method: MELD score, diffxpy Wald test on cells
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: 'Caveat on the NOD design: healthy (8 wk) and diseased (14-16 wk) NOD samples differ in age.'
+- id: hrovatin2023-C46
+  paper: hrovatin2023
+  statement: Genes downregulated across db/db + mSTZ beta cells (group T2-down3) are enriched for insulin secretion and steroid
+    metabolism.
+  quote: downregulated across all T2D model cell states and was higher across healthy cell states
+  location: Fig. 6a; Supplementary Table 10
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: T2-down3
+  claim_type: de_pathway
+  direction: down
+  comparison: db/db and mSTZ vs control (pooled by authors; along the MELD process)
+  genes: []
+  gene_source: Supplementary Table 10
+  reported_stat: diffxpy Wald, FDR < 0.05, logFC > 1; 15 db/db and mSTZ samples
+  unit_of_analysis: cells (diffxpy Wald test on cells; dataset as covariate in db/db + mSTZ); samples, each possibly pooling
+    several animals, are not modelled as replicates
+  method: MELD score (mean of dataset scores), diffxpy Wald with dataset covariate
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: db/db and mSTZ pooled in one model by the authors.
+- id: hrovatin2023-C47
+  paper: hrovatin2023
+  statement: NOD and db/db + mSTZ beta cells share upregulated genes (group T1-up1 overlap), including Gc, Fabp5, Spp1 and
+    Vgf.
+  quote: the overlap containing multiple genes previously associated with diabetes (Gc, Fabp5, Spp1 and Vgf)
+  location: Fig. 6a; Extended Data Fig. 10d; Supplementary Table 10
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: T1-up1
+  claim_type: de_gene
+  direction: up
+  comparison: NOD vs control and db/db + mSTZ vs control (shared direction)
+  genes:
+  - Gc
+  - Fabp5
+  - Spp1
+  - Vgf
+  gene_source: Supplementary Table 10
+  reported_stat: diffxpy Wald, FDR < 0.05, logFC > 1
+  unit_of_analysis: cells (diffxpy Wald test on cells; dataset as covariate in db/db + mSTZ); samples, each possibly pooling
+    several animals, are not modelled as replicates
+  method: MELD score, diffxpy Wald
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Shared between two separate models; the db/db + mSTZ model is pooled by the authors.
+- id: hrovatin2023-C48
+  paper: hrovatin2023
+  statement: NOD diabetic beta cells downregulate cross-species conserved beta-cell and CREB-target genes (Atf3, Btg2, Ddit3,
+    Egr4, Fosb, Jun; Per1, C2cd4b, Nr4a2, Fos, Dusp1; Egr1, Hspa1b, Dnajb1).
+  quote: These groups contained multiple cross-species conserved β-cell genes (Atf3, Btg2, Ddit3, Egr4, Fosb and Jun)
+  location: Fig. 6a,b; Extended Data Fig. 10d; Supplementary Table 10
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: T1-down4
+  claim_type: de_gene
+  direction: down
+  comparison: NOD vs control (along the healthy-to-diseased MELD process)
+  genes:
+  - Atf3
+  - Btg2
+  - Ddit3
+  - Egr4
+  - Fosb
+  - Jun
+  - Per1
+  - C2cd4b
+  - Nr4a2
+  - Fos
+  - Dusp1
+  - Egr1
+  - Hspa1b
+  - Dnajb1
+  gene_source: Supplementary Table 10
+  reported_stat: diffxpy Wald, FDR < 0.05, logFC > 1
+  unit_of_analysis: cells (diffxpy Wald test on cells; dataset as covariate in db/db + mSTZ); samples, each possibly pooling
+    several animals, are not modelled as replicates
+  method: MELD score, diffxpy Wald
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: These immediate-early genes can be dissociation artefacts; the authors do not discuss this. Gene names from the sentences
+    on groups T1-down4 / T2-down2.
+- id: hrovatin2023-C49
+  paper: hrovatin2023
+  statement: db/db + mSTZ beta cells downregulate the same immediate-early and stress-management genes (group T2-down2; Atf3,
+    Btg2, Ddit3, Egr4, Fosb, Jun, Fos, Dusp1, Egr1, Hspa1b), indicating a compromised beta-cell phenotype across diabetes
+    models.
+  quote: This indicates that the β-cell phenotype is compromised across diabetes models
+  location: Fig. 6a,b; Extended Data Fig. 10d; Supplementary Table 10
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: T2-down2
+  claim_type: de_gene
+  direction: down
+  comparison: db/db and mSTZ vs control (pooled by authors; along the MELD process)
+  genes:
+  - Atf3
+  - Btg2
+  - Ddit3
+  - Egr4
+  - Fosb
+  - Jun
+  - Per1
+  - C2cd4b
+  - Nr4a2
+  - Fos
+  - Dusp1
+  - Egr1
+  - Hspa1b
+  - Dnajb1
+  gene_source: Supplementary Table 10
+  reported_stat: diffxpy Wald, FDR < 0.05, logFC > 1; 15 samples
+  unit_of_analysis: cells (diffxpy Wald test on cells; dataset as covariate in db/db + mSTZ); samples, each possibly pooling
+    several animals, are not modelled as replicates
+  method: MELD score (mean of dataset scores), diffxpy Wald with dataset covariate
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: db/db and mSTZ pooled by the authors. Same caveat on immediate-early genes.
+- id: hrovatin2023-C50
+  paper: hrovatin2023
+  statement: Stress-response genes of group T1-down3 (Txnip, Herpud1) are downregulated in NOD diabetic beta cells but remain
+    highly expressed in db/db and mSTZ beta cells, i.e. the opposite pattern between models.
+  quote: was, in addition to healthy cells, also highly expressed in db/db and mSTZ model cells
+  location: Fig. 6a; Supplementary Table 10
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: T1-down3
+  claim_type: de_gene
+  direction: down
+  comparison: NOD vs control (versus db/db and mSTZ vs control)
+  genes:
+  - Txnip
+  - Herpud1
+  gene_source: Supplementary Table 10
+  reported_stat: diffxpy Wald, FDR < 0.05, logFC > 1
+  unit_of_analysis: cells (diffxpy Wald test on cells; dataset as covariate in db/db + mSTZ); samples, each possibly pooling
+    several animals, are not modelled as replicates
+  method: MELD score, diffxpy Wald
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Quote begins mid-sentence ('T1-down3 ... was'). Cross-model discordance claim.
+- id: hrovatin2023-C51
+  paper: hrovatin2023
+  statement: Dgkb, whose human ortholog is associated with T2D, is upregulated in db/db + mSTZ beta cells.
+  quote: was upregulated in our db/db + mSTZ analysis
+  location: Results 'Diabetes-unique and cross-condition dysfunction'; Supplementary Table 10
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: db/db and mSTZ vs control (pooled by authors)
+  genes:
+  - Dgkb
+  gene_source: Supplementary Table 10
+  reported_stat: diffxpy Wald, FDR < 0.05, logFC > 1
+  unit_of_analysis: cells (diffxpy Wald test on cells; dataset as covariate in db/db + mSTZ); samples, each possibly pooling
+    several animals, are not modelled as replicates
+  method: MELD score, diffxpy Wald
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Quote is the end of the sentence on Dgkb (ortholog associated with human T2D); authors say certain diabetes hallmark
+    genes translate across species.
+- id: hrovatin2023-C52
+  paper: hrovatin2023
+  statement: Nucb2 is upregulated at RNA and protein level in islets of NOD mice compared with healthy controls.
+  quote: Protein and RNA levels of Nucb2 were upregulated in both NOD and db/db islets
+  location: Fig. 6d,e; Results 'Diabetes-unique and cross-condition dysfunction'
+  centrality: main
+  modality: scRNA; imaging
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: NOD vs control
+  genes:
+  - Nucb2
+  gene_source: Supplementary Table 10; Fig. 6d
+  reported_stat: RNA from DEG analysis; protein by immunohistochemistry, three independent animals
+  unit_of_analysis: 'cells (diffxpy Wald test on cells; dataset as covariate in db/db + mSTZ); samples, each possibly pooling
+    several animals, are not modelled as replicates; protein: animals (n = 3, qualitative)'
+  method: diffxpy Wald (RNA); immunostaining (protein)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Protein validation used 8-week NOD females (3) versus healthy adult C57BL/6J (3 males, 3 females); not a matched
+    control.
+- id: hrovatin2023-C53
+  paper: hrovatin2023
+  statement: Nucb2 is upregulated at RNA and protein level in islets of db/db mice compared with db/+ controls.
+  quote: Protein and RNA levels of Nucb2 were upregulated in both NOD and db/db islets
+  location: Fig. 6d,e
+  centrality: main
+  modality: scRNA; imaging
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: db/db vs control (db/+)
+  genes:
+  - Nucb2
+  gene_source: Supplementary Table 10; Fig. 6d
+  reported_stat: 'RNA from DEG analysis; protein: three animals'
+  unit_of_analysis: 'cells (diffxpy Wald test on cells; dataset as covariate in db/db + mSTZ); samples, each possibly pooling
+    several animals, are not modelled as replicates; protein: animals (n = 3, qualitative)'
+  method: diffxpy Wald (RNA); immunostaining (protein)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Protein validation in 8-week male db/db (3); healthy db/db control. Split by model from the same sentence as the
+    NOD claim.
+- id: hrovatin2023-C54
+  paper: hrovatin2023
+  statement: Fkbp11 and Mt3 are upregulated at RNA and protein level in db/db islets compared with controls.
+  quote: Fkbp11 and Mt3 in the db/db islets
+  location: Fig. 6d,e
+  centrality: secondary
+  modality: scRNA; imaging
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: db/db vs control (db/+)
+  genes:
+  - Fkbp11
+  - Mt3
+  gene_source: Supplementary Table 10; Fig. 6d
+  reported_stat: 'RNA from DEG analysis; protein: three animals'
+  unit_of_analysis: 'cells (diffxpy Wald test on cells; dataset as covariate in db/db + mSTZ); samples, each possibly pooling
+    several animals, are not modelled as replicates; protein: animals (n = 3, qualitative)'
+  method: diffxpy Wald (RNA); immunostaining (protein)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Proposed as new T2D-model dysfunction markers together with Nucb2. Quote is the clause 'Fkbp11 and Mt3 in the db/db
+    islets'.
+- id: hrovatin2023-C55
+  paper: hrovatin2023
+  statement: Most db/db + mSTZ DEG groups (except T2-down1 and T2-down5) change in the expected direction in STZ-treated beta
+    cells of the independent Feng dataset.
+  quote: most T2-groups had the expected expression direction in the STZ model cells
+  location: Extended Data Fig. 10b; Results 'Diabetes-unique and cross-condition dysfunction'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: STZ vs control (external mouse dataset GSE137909) for db/db + mSTZ DEG groups
+  genes: []
+  gene_source: Supplementary Table 10
+  reported_stat: group activity per cell, healthy vs diabetic cells
+  unit_of_analysis: cells
+  method: score_genes group activity
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Direction written as 'up' = diabetic group activity changes as in the discovery data; mixed up and down groups. T2-down1
+    and T2-down5 did not differ in Feng. Single high dose STZ.
+- id: hrovatin2023-C56
+  paper: hrovatin2023
+  statement: NOD and db/db + mSTZ DEG groups do not show the expected activity differences between diabetic and healthy human
+    samples consistently across human datasets.
+  quote: we did not observe the expected DEG group activity differences between healthy and diabetic samples
+  location: Extended Data Fig. 10b
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: NA
+  comparison: T1D vs non-diabetic and T2D vs non-diabetic (human beta cells, mouse DEG groups)
+  genes: []
+  gene_source: Supplementary Table 10
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: score_genes group activity in 3 human T1D and 7 human T2D datasets
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Mouse-to-human claim, a negative (no-consistent-difference) statement; tested in human datasets with the authors'
+    DEG groups.
+- id: hrovatin2023-C57
+  paper: hrovatin2023
+  statement: A shared intermediate beta-cell state (D-inter.) lies between the healthy adult state and both the NOD diabetic
+    and the db/db + mSTZ diabetic states in the PAGA graph.
+  quote: led in both cases via an intermediate state (D-inter.)
+  location: Fig. 6f; Results 'A shared progression state in type 1 and 2 diabetes model beta-cells'
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: D-inter.
+  claim_type: trajectory
+  direction: exists
+  comparison: along the authors' healthy to diabetic-model PAGA trajectory (NOD and db/db + mSTZ)
+  genes: []
+  gene_source: Fig. 6g; Supplementary Table 6 (GPs)
+  reported_stat: ''
+  unit_of_analysis: cells (fine states)
+  method: PAGA on fine beta-cell states
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: The sample with the largest share of D-inter. cells is a treated mSTZ sample (GLP-1 + estrogen + insulin), so the
+    state may reflect treatment (the authors say so). Needs a diabetic-model dataset with intermediate cells.
+- id: hrovatin2023-C58
+  paper: hrovatin2023
+  statement: Genes downregulated in both NOD and db/db + mSTZ (89 genes) are enriched for response to extracellular stimuli
+    and AP-1 transcription factor regulation, and already differ between healthy and the intermediate state.
+  quote: shared downregulated genes (89 genes) were strongly enriched for response to extracellular stimuli
+  location: Fig. 6g; Results 'A shared progression state'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: D-inter.
+  claim_type: de_pathway
+  direction: down
+  comparison: NOD vs control and db/db + mSTZ vs control (shared direction), healthy vs D-inter. vs diabetic
+  genes: []
+  gene_source: Fig. 6g; Supplementary Table 10
+  reported_stat: 89 shared downregulated genes; hypeR FDR < 0.25
+  unit_of_analysis: cells (fine-state means)
+  method: shared DEGs, hypeR enrichment
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Shared-DEG gene list derived from Supplementary Table 10 (genes down in both NOD and db/db + mSTZ).
+- id: hrovatin2023-C59
+  paper: hrovatin2023
+  statement: No beta-cell genes are differentially expressed between male and female beta cells at postnatal day 16, except
+    Y-chromosome genes.
+  quote: In P16 mice we did not observe any DEGs, except for sex-linked Y-chromosome genes
+  location: Results 'Sex differences in beta-cells'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: female vs male (P16 beta cells)
+  genes:
+  - Ddx3y
+  - Eif2s3y
+  - Uty
+  gene_source: text
+  reported_stat: diffxpy Wald FDR < 0.05, |logFC| > 1; 3 samples per group, pooled animals
+  unit_of_analysis: cells (sex and sample as covariates; 3 samples per group pooled animals)
+  method: diffxpy two-sided Wald test
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: No-difference claim; null pattern. P16 dataset GSE161966.
+- id: hrovatin2023-C60
+  paper: hrovatin2023
+  statement: Aged (2-year) female beta cells upregulate 116 genes and male beta cells 26 genes compared with the other sex,
+    and the sexes separate into two distinct states.
+  quote: More DEGs were observed in aged mice (26 male and 116 female upregulated genes
+  location: Fig. 5a; Supplementary Table 11; Results 'Sex differences in beta-cells'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: female vs male (aged 2 y beta cells)
+  genes: []
+  gene_source: Supplementary Table 11 (sex DEGs and DEG groups)
+  reported_stat: diffxpy Wald FDR < 0.05, |logFC| > 1; 3 libraries per group (pooled 2 male + 2 female animals per FACS sort,
+    pooled across sexes)
+  unit_of_analysis: cells (sex and sample as covariates; samples pool animals)
+  method: diffxpy two-sided Wald test
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'Aged dataset GSE211795: Fltp-lineage mice, two male and two female pooled before FACS, sorted into three populations;
+    sex assigned per cell by Y-chromosome genes, so sex is a per-cell label within each library. Direction up = female (116
+    genes); the male 26 up genes are the reverse.'
+- id: hrovatin2023-C61
+  paper: hrovatin2023
+  statement: Male-DEG group male4 (dedifferentiation, immaturity and other endocrine cell genes) is highly expressed in the
+    T2D (db/db + mSTZ) model beta-cell state.
+  quote: Group male4, which was highly expressed in T2D model state
+  location: Fig. 6c; Supplementary Table 11
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: male4
+  claim_type: de_pathway
+  direction: up
+  comparison: male vs female (aged beta cells); activity in db/db + mSTZ vs control
+  genes: []
+  gene_source: Supplementary Table 11
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: gene group scores across coarse states
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: 'Authors conclude male beta cells lean toward loss of identity and female beta cells toward compensation (female1:
+    pregnancy-related genes, Chgb, Mapk4, Gpx3, also high in T2D state; female4: 78 genes of insulin regulation and glucose
+    metabolism, aged-female specific).'
+- id: hrovatin2023-C62
+  paper: hrovatin2023
+  statement: Female-DEG group female4 (78 genes involved in insulin regulation and glucose metabolism) is specifically expressed
+    in aged female beta cells.
+  quote: a group expressed specifically in aged female cells (female4, 78 genes
+  location: Fig. 6c; Supplementary Table 11
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: female4
+  claim_type: de_pathway
+  direction: up
+  comparison: female vs male (aged beta cells)
+  genes: []
+  gene_source: Supplementary Table 11
+  reported_stat: 78 genes
+  unit_of_analysis: cells (3 pooled libraries per sex group)
+  method: diffxpy DEGs, hierarchical clustering
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Sex DEG groups defined within the aged dataset only.

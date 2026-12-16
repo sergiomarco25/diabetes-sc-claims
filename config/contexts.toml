@@ -1,26 +1,67 @@
 # Claim contexts and the store's contrast vocabulary (oktopy.contexts, oktopy.build_store).
 # A claim's comparison text (lower case) is matched against `rules` in order; the first match gives its contrast code
 # (claims/contrast_overrides.tsv takes precedence). Codes are those of config/contrasts.toml plus non-group codes
-# (a stage or pathology covariate, `within`, `not_available`) labelled in [contrast_labels].
+# (a continuous covariate, `within`, `not_available`) labelled in [contrast_labels].
+# Diabetes field, 2026-12-16: type 1 and type 2 are never mapped to the same contrast, and a comparison that pools
+# mouse models, or pools type 1 and type 2 models, is not_available (the authors' pooling stays in the claim text).
 
-# Check that this catches how your field's papers phrase "no difference" (list the matches after `oktopy contexts`)
-null_pattern = 'not significantly|no significant|not changed|unchanged|no difference|not (?:reduced|increased|altered|different|depleted|enriched)|comparable|did not differ|does not differ|no change|do not differ|do(?:es)? not change|no selective|\bno\b[^.;]{0,80}\b(?:changes|differs)\b'
+null_pattern = 'not significantly|no significant|not changed|unchanged|no difference|not (?:reduced|increased|altered|different|depleted|enriched|lost|detected)|comparable|did not differ|does not differ|no change|do not differ|do(?:es)? not change|\bno\b[^.;]{0,80}\b(?:changes|difference|differs|shift|loss|enrichment)\b|\bsimilar (?:in|between|across)\b|no increase|no decrease|remains? (?:stable|unchanged)|preserved'
 
 rules = [
-    ["^case vs control", "case_vs_control"],
-    ["within|vs other|subpopulations|markers", "within"],
+    # experiments and measures no dataset of this project reproduces
+    ["shrna|knockdown|knockout|\\bko\\b|crispr|overexpress|in vitro|culture|transplant|engraft|organoid|electrophysiolog|patch|exocytosis|insulin secretion|cytof|imaging mass|immunofluorescence|classifier|machine learning|bulk rna-seq|flow cytometr|histolog", "not_available"],
+    # comparisons between two cohorts, species or published studies
+    ["human vs mouse|tested in human|scored in mouse|external (?:feng )?(?:mouse )?dataset|previously reported|earlier studies", "not_available"],
+    # the authors' pooled models (db/db + mSTZ as one "T2D model", or T1D and T2D models together): never pooled here
+    ["pooled by authors|db/db \\+ mstz|db/db and mstz|mstz and db/db|diabetes models vs healthy|nod, db/db and mstz|shared direction|paga trajectory|shared coarse state", "not_available"],
+    # autoantibody titre, donor age, sex, obesity: measures the harmonised data do not carry
+    ["anti-gad titer|autoantibody titer|immature \\(age|child vs|female vs male|male vs female|obese vs lean|within t2d donors|within aab\\+ donors|across donor groups|hpap\\d+", "not_available"],
+    # continuous measures the data do carry
+    ["along hba1c|along bmi|along beta-cell proportion", "hba1c"],
+    # human disease contrasts (type 1 and type 2 kept apart)
+    ["t2d vs prediabetic", "T2D_vs_preT2D"],
+    ["prediabetic vs non-diabetic|pre-?t2d vs non-diabetic", "preT2D_vs_control"],
+    ["^t2d vs (?:non-diabetic|nd|control|healthy)", "T2D_vs_control"],
+    ["^t1d vs (?:non-diabetic|nd|control|healthy)", "T1D_vs_control"],
+    ["^aab\\+ vs (?:non-diabetic|nd|control|healthy)", "AAb_vs_control"],
+    ["t1d vs aab\\+|aab\\+ vs t1d", "not_available"],
+    # mouse models, each on its own
+    ["nod\\.(?:rag1|ifngr1)", "not_available"],
+    ["^nod[^;]*vs (?:control|nor|b6|nod)|nod vs control", "NOD_vs_control"],
+    ["along nod age|nod \\d+ wk|nod 2 wk", "NOD_vs_control"],
+    ["^(?:m)?stz vs control|single-high-dose stz", "STZ_vs_control"],
+    ["db/db vs control", "dbdb_vs_control"],
+    ["high-fat|\\bhfd\\b", "HFD_vs_control"],
+    ["aged \\(2 y\\) vs adult|embryonic vs postnatal|\\bb6 \\d+ wk", "not_available"],
+    # marker, subpopulation and trajectory statements inside one group of cells
+    ["within cells|between clusters|between cell types|vs other|vs rest|one-vs-rest|pseudotime|trajector|marker|activated vs non-activated|\\bvs \\w+-\\d", "within"],
 ]
 
 # a claim cell type -> the cell classes tested ("All": the pseudobulk of all cells)
 [cell_class_expand]
 All = ["ALL"]
+"Endocrine (other)" = ["Beta", "Alpha", "Delta", "PP", "Epsilon"]
 
 # a claim region -> the harmonised dataset regions it covers
 [region_map]
+islet = ["islet"]
+pancreas = ["pancreas", "islet"]
+pancreatic_lymph_node = ["pancreatic_lymph_node"]
+blood = ["blood"]
 
 # contrast code -> [kind, case group, reference group]
 [contrast_labels]
-case_vs_control = ["case_control", "case", "control"]
+T1D_vs_control = ["case_control", "type 1 diabetes", "non-diabetic"]
+AAb_vs_control = ["case_control", "autoantibody-positive", "non-diabetic"]
+T2D_vs_control = ["case_control", "type 2 diabetes", "non-diabetic"]
+preT2D_vs_control = ["case_control", "prediabetes", "non-diabetic"]
+T2D_vs_preT2D = ["case_control", "type 2 diabetes", "prediabetes"]
+NOD_vs_control = ["case_control", "NOD (mouse)", "control (mouse)"]
+STZ_vs_control = ["case_control", "streptozotocin (mouse)", "control (mouse)"]
+dbdb_vs_control = ["case_control", "db/db (mouse)", "control (mouse)"]
+obob_vs_control = ["case_control", "ob/ob (mouse)", "control (mouse)"]
+HFD_vs_control = ["case_control", "high-fat diet (mouse)", "chow (mouse)"]
+hba1c = ["continuous", "higher HbA1c", "lower HbA1c"]
 within = ["within", "", ""]
 not_available = ["not_available", "", ""]
 "" = ["unassigned", "", ""]

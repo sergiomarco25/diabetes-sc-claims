@@ -1,0 +1,624 @@
+- id: lawlor2017-C01
+  paper: lawlor2017
+  statement: Beta cells have a signature of 61 genes, including NKX6-1, DLK1, ADCYAP1, MAFA, SLC2A2 and SIX3, expressed more than in other endocrine cells.
+  quote: previously reported beta-specific genes like NKX6-1, DLK1, and ADCYAP1
+  location: Fig. 3C; Supplemental Table S7
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - NKX6-1
+  - DLK1
+  - ADCYAP1
+  - MAFA
+  - SLC2A2
+  - SIX3
+  gene_source: 'Supplemental Table S7 (cell-type signature genes: 61 beta)'
+  reported_stat: 61 beta signature genes, FDR 5%; ND single cells only (380 cells after removing "multiple"; 168 beta, 138 alpha, 16 delta, 12 PP/gamma)
+  unit_of_analysis: cells (ND donors)
+  method: pairwise edgeR between endocrine cell types, intersected; FDR < 5%
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Only some genes are named in the text; the full 61 are in Table S7. 154 endocrine signature genes in total (61 beta, 51 alpha, 17 delta, 25 gamma).
+- id: lawlor2017-C02
+  paper: lawlor2017
+  statement: Alpha cells have a signature of 51 genes, including IRX2, LOXL4, DPP4 and ADORA2A.
+  quote: alpha cell–specific genes like IRX2, LOXL4, and DPP4
+  location: Fig. 3C; Supplemental Table S7
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - IRX2
+  - LOXL4
+  - DPP4
+  - ADORA2A
+  - FAP
+  gene_source: Supplemental Table S7 (51 alpha)
+  reported_stat: 51 alpha signature genes, FDR 5%
+  unit_of_analysis: cells (ND donors)
+  method: pairwise edgeR between endocrine cell types, intersected; FDR < 5%
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: FAP is shared with stellate cells (Table S7).
+- id: lawlor2017-C03
+  paper: lawlor2017
+  statement: Delta cells have a signature of 17 genes, including HHEX and BCHE, plus the receptors LEPR, GHSR, ERBB4 and DRD2 among the top 100 delta-versus-other endocrine DE genes.
+  quote: Among delta cell signature genes, we detected exclusive expression of HHEX
+  location: Fig. 3C, 4B; Supplemental Table S7
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Delta
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - HHEX
+  - BCHE
+  - LEPR
+  - GHSR
+  - ERBB4
+  - DRD2
+  gene_source: Supplemental Table S7 (17 delta); Supplemental Table S6 (pairwise)
+  reported_stat: 17 delta signature genes; top 100 DE genes at FDR < 5%; LEPR in 79/102 SST+ cells by in situ
+  unit_of_analysis: cells (ND donors)
+  method: pairwise edgeR between endocrine cell types, intersected; FDR < 5%
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'Only 16 ND delta cells. Abstract: delta cells specifically express leptin, ghrelin and dopamine receptors. In situ on donors P3 and P4.'
+- id: lawlor2017-C04
+  paper: lawlor2017
+  statement: PP/gamma cells have a signature of 25 genes, including CTD-2008P7.8, CNTNAP5, ID4, FEV, TPH1, SLC6A4 and CHRM3.
+  quote: PP/gamma cell–specific transcriptomes included CTD-2008P7.8
+  location: Fig. 3C; Supplemental Table S7
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: PP
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - CTD-2008P7.8
+  - CNTNAP5
+  - ID4
+  - FEV
+  - TPH1
+  - SLC6A4
+  - CHRM3
+  gene_source: Supplemental Table S7 (25 gamma)
+  reported_stat: 25 gamma signature genes, FDR 5%; 12 ND PP cells
+  unit_of_analysis: cells (ND donors)
+  method: pairwise edgeR between endocrine cell types, intersected; FDR < 5%
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Twelve ND PP cells.
+- id: lawlor2017-C05
+  paper: lawlor2017
+  statement: Stellate cells have a signature of 109 genes, specific against acinar and ductal cells.
+  quote: as well as 202 exocrine genes (109 stellate, 31 acinar, 62 ductal)
+  location: Fig. 3C; Supplemental Table S7
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Stellate
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - COL1A1
+  gene_source: Supplemental Table S7 (109 stellate)
+  reported_stat: 109 stellate signature genes, FDR 5%; 19 stellate cells in total
+  unit_of_analysis: cells
+  method: pairwise edgeR between exocrine cell types, intersected
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Marker gene COL1A1 used to classify; genes not named in the text.
+- id: lawlor2017-C06
+  paper: lawlor2017
+  statement: Acinar cells have a signature of 31 genes specific against stellate and ductal cells.
+  quote: as well as 202 exocrine genes (109 stellate, 31 acinar, 62 ductal)
+  location: Fig. 3C; Supplemental Table S7
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Acinar
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - PRSS1
+  gene_source: Supplemental Table S7 (31 acinar)
+  reported_stat: 31 acinar signature genes; 24 acinar cells
+  unit_of_analysis: cells
+  method: pairwise edgeR between exocrine cell types, intersected
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: PRSS1 is the classifying marker.
+- id: lawlor2017-C07
+  paper: lawlor2017
+  statement: Ductal cells have a signature of 62 genes specific against stellate and acinar cells.
+  quote: as well as 202 exocrine genes (109 stellate, 31 acinar, 62 ductal)
+  location: Fig. 3C; Supplemental Table S7
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - KRT19
+  gene_source: Supplemental Table S7 (62 ductal)
+  reported_stat: 62 ductal signature genes; 27 ductal cells
+  unit_of_analysis: cells
+  method: pairwise edgeR between exocrine cell types, intersected
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: KRT19 is the classifying marker.
+- id: lawlor2017-C08
+  paper: lawlor2017
+  statement: Insulin signalling, oxidative phosphorylation, MODY and glycolysis/gluconeogenesis KEGG pathways are enriched in beta cells relative to other endocrine cells.
+  quote: insulin signaling, oxidative phosphorylation, maturity-onset diabetes of the young (MODY), and glycolysis/gluconeogenesis KEGG pathways
+  location: Results "Differential expression analyses..."; Supplemental Table S8
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: beta vs other endocrine cells (ND, within cells / between cell types)
+  genes: []
+  gene_source: Supplemental Table S8 (GSEA KEGG per cell type)
+  reported_stat: gage FDR < 0.05
+  unit_of_analysis: cells (ND donors)
+  method: gage KEGG enrichment, each cell type vs aggregate of others
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: KEGG member genes from the standard human KEGG collection.
+- id: lawlor2017-C09
+  paper: lawlor2017
+  statement: Beta-cell GSIS genes SLC2A2, G6PC2, PFKFB2 and GPD1 (and the mitochondrial transporter SLC25A34) are specifically expressed in beta cells, and pyruvate carboxylase PC is not expressed in human
+    beta cells.
+  quote: GSIS pathway genes associated with glucose sensing and uptake displayed highly beta cell–specific expression
+  location: Fig. 4A
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - SLC2A2
+  - G6PC2
+  - PFKFB2
+  - GPD1
+  - SLC25A34
+  - PC
+  gene_source: Fig. 4A
+  reported_stat: beta enrichment by ANOVA/THSD
+  unit_of_analysis: cells (ND donors)
+  method: ANOVA with Tukey HSD, fold change > 4
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: The PC absence in beta cells is a null for beta cells ("complete absence") and is bundled here with the enriched genes.
+- id: lawlor2017-C10
+  paper: lawlor2017
+  statement: HADH (a congenital hyperinsulinism gene) is expressed in both beta and delta cells, not only in beta cells.
+  quote: Robust expression of HADH in both beta and delta cells
+  location: Fig. 4C, 4E-F
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type:
+  - Beta
+  - Delta
+  cell_state: ''
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between cell types
+  genes:
+  - HADH
+  gene_source: Fig. 4C
+  reported_stat: 'in situ: 41/306 SST+ cells co-expressed HADH; 386/457 INS+/HADH+ cells; 16 ND delta cells'
+  unit_of_analysis: cells (ND donors)
+  method: single-cell RNA-seq plus ViewRNA in situ (donor P4)
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: ''
+- id: lawlor2017-C11
+  paper: lawlor2017
+  statement: UCP2, a congenital hyperinsulinism gene, is enriched in delta cells.
+  quote: was enriched in delta cells (Fig. 4C)
+  location: Fig. 4C
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Delta
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - UCP2
+  gene_source: Fig. 4C
+  reported_stat: ''
+  unit_of_analysis: cells (ND donors)
+  method: ANOVA with Tukey HSD
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: ''
+- id: lawlor2017-C12
+  paper: lawlor2017
+  statement: ARX is expressed in both alpha and PP/gamma cells.
+  quote: alpha and PP/gamma cell expression of the ARX transcription factor
+  location: Results "unexpected overlap..."; Supplemental Table S10
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type:
+  - Alpha
+  - PP
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - ARX
+  gene_source: Supplemental Table S10
+  reported_stat: ''
+  unit_of_analysis: cells (ND donors)
+  method: ANOVA with Tukey HSD, fold change > 4
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: ''
+- id: lawlor2017-C13
+  paper: lawlor2017
+  statement: PDX1 is moderately expressed in delta cells (four of 16 delta cells at 16 CPM or more) in addition to beta cells.
+  quote: four of 16 delta cells with expression ≥16 CPM
+  location: Results "Single-cell transcriptomes link rare and common diabetes genetic risk genes"; Fig. 4C
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type:
+  - Beta
+  - Delta
+  cell_state: ''
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between cell types
+  genes:
+  - PDX1
+  gene_source: Fig. 4C
+  reported_stat: 4/16 delta cells
+  unit_of_analysis: cells
+  method: expression thresholds
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Small delta cell count.
+- id: lawlor2017-C14
+  paper: lawlor2017
+  statement: Of 1683 previously reported beta-specific genes only 115 are expressed more than fourfold higher in beta than in other endocrine cells, and of 1853 alpha-specific genes 75 are alpha-enriched;
+    37 beta- and 33 alpha-specific genes are also expressed in delta and PP/gamma cells.
+  quote: Only 115/1683 previously reported beta-specific genes were expressed greater than fourfold higher in beta cells
+  location: Fig. 3D-F; Supplemental Table S10
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type:
+  - Beta
+  - Alpha
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - MAFA
+  - SLC2A2
+  - SIX3
+  - DLK1
+  - IRX2
+  - DPP4
+  - ADORA2A
+  gene_source: Supplemental Table S10 (literature gene sets)
+  reported_stat: 115/1683 beta, 75/1853 alpha; FDR < 0.05
+  unit_of_analysis: cells (ND donors)
+  method: ANOVA with Tukey HSD, fold change > 4
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Re-analysis of gene lists from Dorrell 2011, Bramswig 2013, Nica 2013, Blodgett 2015; named genes are those confirmed as signature genes.
+- id: lawlor2017-C15
+  paper: lawlor2017
+  statement: Delta and beta cells have the highest numbers of cell-type-specific islet eQTL target genes, and ten T2D/T1D GWAS genes (incl. MEG3, IAPP) are uniquely expressed in beta cells and five T2D
+    GWAS genes (incl. HHEX) in delta cells.
+  quote: beta and delta cells possessed the highest numbers of cell-type–specific eQTL genes
+  location: Results "Single-cell transcriptomes link rare and common diabetes genetic risk genes"; Supplemental Table S11
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type:
+  - Beta
+  - Delta
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - MEG3
+  - IAPP
+  - HHEX
+  gene_source: Supplemental Table S11 (eQTL, monogenic and GWAS gene lists); S12 (GWAS locus genes)
+  reported_stat: 68 of 536 eQTL genes enriched >= 4-fold in an endocrine cell type
+  unit_of_analysis: cells (ND donors)
+  method: counting genes with >= 4-fold cell-type enrichment
+  testable_with: rna
+  test_template: genetic_enrichment
+  requires: ''
+  notes: Counting of expressed genes from curated lists, no enrichment test against a background.
+- id: lawlor2017-C16
+  paper: lawlor2017
+  statement: Beta cells show no subpopulations matching previously reported human (ST8SIA1/CD9) or mouse (Fltp) beta cell subtypes, and few proliferating islet cells.
+  quote: We did not find evidence of beta cell subpopulations
+  location: Results "Unsupervised analyses..."; Supplemental Fig. S9, Table S5
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: state_existence
+  direction: NA
+  comparison: within cells / between cell types
+  genes:
+  - ST8SIA1
+  - CD9
+  gene_source: Supplemental Table S5 (cell cycle)
+  reported_stat: 168 ND beta cells
+  unit_of_analysis: cells
+  method: t-SNE and hierarchical clustering with Dorrell 2016 genes and mouse Fltp orthologs
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'No-difference claim: no beta cell subpopulation. Conflicts with Segerstolpe 2016 beta cell clusters.'
+- id: lawlor2017-C17
+  paper: lawlor2017
+  statement: Beta cells make up a smaller share of single cells in T2D than in non-diabetic islets, but the difference does not differ significantly from the expected proportions.
+  quote: did not differ significantly from expected cell-type proportions
+  location: Fig. 5B; Results "Comparison of T2D and ND..."
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Fig. 5B
+  reported_stat: chi-squared P = 0.2733 over cell-type table; 5 ND vs 3 T2D donors
+  unit_of_analysis: cells (chi-squared on pooled counts)
+  method: chi-squared test on pooled cell counts
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'No-difference claim: cell-type proportions not significantly different; authors describe a non-significant trend of fewer beta cells in T2D. Cell-capture bias (Fluidigm C1, doublet removal).'
+- id: lawlor2017-C18
+  paper: lawlor2017
+  statement: No new or distinct cell populations and no increase in hormone-negative cells appear in T2D islets, giving no transcriptional evidence of de-differentiation.
+  quote: we did not identify significant shifts in islet cell populations
+  location: Results "Comparison of T2D and ND..."; Supplemental Fig. S22
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: unsupervised clustering and cell-type counts
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: No-difference claim. Related de-differentiation gene claim is separate.
+- id: lawlor2017-C19
+  paper: lawlor2017
+  statement: De-differentiation genes FOXO1, NANOG and POU5F1 do not differ between T2D and non-diabetic beta cells or other islet cell types, and NEUROG3 and MYCL are not detected.
+  quote: did not differ significantly between T2D and ND islet cell types
+  location: Supplemental Fig. S22; Results "Comparison of T2D and ND..."
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes:
+  - FOXO1
+  - NANOG
+  - POU5F1
+  - NEUROG3
+  - MYCL
+  gene_source: Supplemental Fig. S22
+  reported_stat: not significant; NEUROG3, MYCL not detected
+  unit_of_analysis: cells (donor-blocked only by sex); 5 ND and 3 T2D donors
+  method: edgeR on single-cell counts, sex as blocking factor, FDR < 5%
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: No-difference claim for beta cells and bulk islets.
+- id: lawlor2017-C20
+  paper: lawlor2017
+  statement: INS expression is lower (1.4-fold) and STX1A expression lower (log2FC -1.52) in beta cells of T2D donors versus non-diabetic donors.
+  quote: T2D beta cells exhibited a 1.4-fold decreased INS expression
+  location: Fig. 5C; Supplemental Table S6
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - INS
+  - STX1A
+  gene_source: Supplemental Table S6 (T2D vs ND beta; 248 DEGs)
+  reported_stat: STX1A log2FC -1.5178; FDR < 5%; 248 beta DEGs
+  unit_of_analysis: cells (donor-blocked only by sex); 5 ND and 3 T2D donors
+  method: edgeR on single-cell counts, sex as blocking factor, FDR < 5%
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Cell-level edgeR with sex as blocking factor, 5 ND vs 3 T2D donors; donor not modelled.
+- id: lawlor2017-C21
+  paper: lawlor2017
+  statement: DLK1 is upregulated in beta cells of T2D donors versus non-diabetic donors (log2FC 2.01).
+  quote: we detected elevated DLK1 expression in T2D beta cells
+  location: Fig. 5C; Supplemental Table S6; Supplemental Fig. S24C-D
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes:
+  - DLK1
+  gene_source: Supplemental Table S6
+  reported_stat: log2FC 2.010, FDR < 5%
+  unit_of_analysis: cells (donor-blocked only by sex); 5 ND and 3 T2D donors
+  method: edgeR on single-cell counts, sex as blocking factor, FDR < 5%
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Authors report about fourfold DLK1 induction also in T2D beta cells of Wang 2016 and Segerstolpe 2016 (re-analysis, Table S13).
+- id: lawlor2017-C22
+  paper: lawlor2017
+  statement: CD36 is upregulated in alpha cells of T2D donors versus non-diabetic donors (log2FC 2.30).
+  quote: increased expression of fatty acid translocase gene CD36 (log2FC 2.296)
+  location: Fig. 5D; Supplemental Table S6
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes:
+  - CD36
+  gene_source: Supplemental Table S6 (T2D vs ND alpha; 138 DEGs)
+  reported_stat: log2FC 2.296, FDR < 5%
+  unit_of_analysis: cells (donor-blocked only by sex); 5 ND and 3 T2D donors
+  method: edgeR on single-cell counts, sex as blocking factor, FDR < 5%
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: About twofold CD36 induction also seen in Wang 2016 and Segerstolpe 2016 alpha cells (re-analysis).
+- id: lawlor2017-C23
+  paper: lawlor2017
+  statement: GDA is downregulated in alpha cells of T2D donors versus non-diabetic donors (log2FC -1.06).
+  quote: decreased expression of the guanine deaminase gene, GDA (log2FC −1.062)
+  location: Fig. 5D; Supplemental Table S6
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - GDA
+  gene_source: Supplemental Table S6
+  reported_stat: log2FC -1.062, FDR < 5%
+  unit_of_analysis: cells (donor-blocked only by sex); 5 ND and 3 T2D donors
+  method: edgeR on single-cell counts, sex as blocking factor, FDR < 5%
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: ''
+- id: lawlor2017-C24
+  paper: lawlor2017
+  statement: LAPTM4B is upregulated in delta cells of T2D donors versus non-diabetic donors (log2FC 2.87).
+  quote: increased LAPTM4B expression (log2FC 2.871)
+  location: Fig. 5E; Supplemental Table S6
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Delta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes:
+  - LAPTM4B
+  gene_source: Supplemental Table S6 (T2D vs ND delta; 24 DEGs)
+  reported_stat: log2FC 2.871, FDR < 5%
+  unit_of_analysis: cells (donor-blocked only by sex); 5 ND and 3 T2D donors
+  method: edgeR on single-cell counts, sex as blocking factor, FDR < 5%
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Few delta cells; authors also see higher LAPTM4B in T2D delta cells of Segerstolpe 2016 (log2FC 1.203).
+- id: lawlor2017-C25
+  paper: lawlor2017
+  statement: RCOR1 is strongly downregulated in delta cells of T2D donors versus non-diabetic donors (log2FC -10.1).
+  quote: drastically reduced RCOR1 expression (log2FC −10.128)
+  location: Fig. 5E; Supplemental Table S6
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Delta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - RCOR1
+  gene_source: Supplemental Table S6
+  reported_stat: log2FC -10.128, FDR < 5%
+  unit_of_analysis: cells (donor-blocked only by sex); 5 ND and 3 T2D donors
+  method: edgeR on single-cell counts, sex as blocking factor, FDR < 5%
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Extreme fold change from a handful of delta cells.

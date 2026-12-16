@@ -1,5 +1,5 @@
 # Claim schema of this project: required fields, controlled vocabularies and field descriptions (oktopy.schema).
-# Set `region` and `cell_type` to this field's values, then run `oktopy schema` (writes claims/schema/*.json).
+# Diabetes field (2026-12-16): islet and pancreas regions; endocrine, exocrine, stromal and immune classes.
 version = "1.0.0"
 required = ["id", "paper", "statement", "location", "centrality", "modality", "region", "cell_type", "claim_type",
     "direction", "comparison", "unit_of_analysis", "testable_with", "test_template"]
@@ -9,8 +9,8 @@ list_fields = ["cell_type", "modality", "region"]
 centrality = ["headline", "main", "secondary"]
 modality = ["snRNA", "scRNA", "multiome-RNA", "snATAC", "multiome-ATAC", "spatial-Visium", "spatial-Xenium",
     "spatial-GeoMx", "spatial-other", "imaging"]
-region = ["multiple"]
-cell_type = ["All"]
+region = ["islet", "pancreas", "pancreatic_lymph_node", "blood", "multiple"]
+cell_type = ["Beta", "Alpha", "Delta", "PP", "Epsilon", "Endocrine (other)", "Acinar", "Ductal", "Stellate", "Endothelial", "Pericytes", "Schwann", "Macrophages", "Monocytes", "Dendritic cells", "Mast cells", "T cells", "NK cells", "B cells", "Plasma cells", "Immune (other)", "All"]
 claim_type = ["composition", "de_gene", "de_pathway", "state_existence", "state_enrichment", "genetic_enrichment",
     "communication", "pathology_association", "trajectory", "chromatin", "spatial_colocalisation",
     "clinical_association", "other"]

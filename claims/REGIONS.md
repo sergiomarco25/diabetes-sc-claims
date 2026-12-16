@@ -1,15 +1,17 @@
 # Region glossary
 
-One row per region code of `config/schema.toml` and `config/harmonise.toml`. Papers name regions in many ways
-(Brodmann areas, gyri, abbreviations); claims and datasets must agree on what a code means, or a claim is tested in the
-wrong tissue. Fill it before extracting claims, and check every claim's region against it.
+One row per region code of `config/schema.toml` and `config/harmonise.toml`. Islet papers name tissue by preparation
+(isolated islets, whole pancreas, laser-captured islets) rather than by anatomy; claims and datasets must agree on what
+a code means. Mouse islets are `islet`.
 
-| code | full name | also called (in papers and datasets) | Brodmann area / atlas | datasets |
+| code | full name | also called (in papers and datasets) | definition | datasets |
 |---|---|---|---|---|
-| `example` | Example region | the names papers use | area | datasets with it |
+| `islet` | Isolated pancreatic islets | islets, human islets, dispersed islet cells, islet cells | Islets isolated by enzymatic digestion and purification (from organ donors, or from mice), dissociated to cells or nuclei; carry exocrine and ductal contaminants | (filled as datasets are added) |
+| `pancreas` | Whole pancreas tissue | pancreas, pancreatic tissue, snRNA of frozen pancreas | Pancreas tissue without islet isolation (mostly acinar and ductal cells) | (none yet) |
+| `pancreatic_lymph_node` | Pancreatic lymph node | pLN | Lymph nodes draining the pancreas | (none yet) |
+| `blood` | Peripheral blood | PBMC | Peripheral blood cells | (none yet) |
 
 Notes:
-- A Brodmann area is not a synonym for a gyrus name: check the area (for example, area 10 is frontopolar cortex,
-  not dorsolateral prefrontal cortex).
-- When a dataset's region is broader or narrower than a claim's, map it in `config/contexts.toml` `[region_map]`
-  and say so here; the rating counts other-region evidence as indirect.
+- Islet isolation enriches endocrine cells: the share of a class among all islet cells depends on islet purity, so
+  composition claims about acinar or ductal cells in `islet` data are about the preparation, not the gland.
+- A claim on `pancreas` tested in `islet` data (or the reverse) is indirect.

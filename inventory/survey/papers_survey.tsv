@@ -1,0 +1,25 @@
+paper_id	pmid	pmcid	doi	species	contrasts	donors	accession	reuses_data_of	include_reason
+segerstolpe2016	27667667	PMC5069352	10.1016/j.cmet.2016.08.020	human	T2D vs ND	6 ND, 4 T2D (to verify)	E-MTAB-5061	none	foundational Smart-seq2 T2D DE
+lawlor2017	27864352	PMC5287227	10.1101/gr.212720.116	human	T2D vs ND	to verify; 638 cells	GSE86469	none	early T2D cell-type DE (Stitzel lab)
+xin2016	27667665	none	10.1016/j.cmet.2016.08.018	human	T2D vs ND	12 ND, 6 T2D (to verify)	GSE81608	none	245-gene T2D DE list (no PMC full text)
+wang2016	27364731	PMC5033269	10.2337/db16-0405	human	T2D, T1D vs ND; child vs adult	small (to verify)	GSE83139	none	partial dedifferentiation in T2D
+baron2016	27667365	PMC5228327	10.1016/j.cels.2016.08.011	human+mouse	healthy atlas	4 human	GSE84133	none	reference only
+muraro2016	27693023	PMC5092539	10.1016/j.cels.2016.09.002	human	healthy atlas	4 ND	GSE85241	none	reference only
+mawla2019	31221802	PMC6609986	10.2337/dbi18-0019	human+mouse	review	-	-	early studies	which claims disagree
+fang2019	30865899	PMC6573026	10.1016/j.celrep.2019.02.043	human	T2D vs ND; obese vs lean	9 donors	GSE101207 (to verify)	none	T2D/obesity beta trajectory genes
+camunassoler2020	32302527	PMC7398125	10.1016/j.cmet.2020.04.005	human	T2D vs ND	34 donors, patch-seq	GSE124742;GSE164875	none	function-linked gene sets
+avrahami2020	32739450	PMC7471622	10.1016/j.molmet.2020.101057	human	T2D vs ND	to verify	to verify	partly HPAP	less mature alpha/beta in T2D
+fasolino2022	35228745	PMC8938904	10.1038/s42255-022-00531-x	human	T1D, AAb+ vs ND	24 (to verify split)	GSE148073 (HPAP)	none	key T1D paper: ductal MHC-II, beta changes
+elgamal2023	37582230	PMC10588282	10.2337/db23-0130	human	T1D, AAb+, T2D vs ND	65 donors	HPAP	fasolino2022	integrated HPAP map, 1,701 DEGs
+wang2023	37231096	PMC10550816	10.1038/s41588-023-01397-9	human	T2D, preT2D vs ND	34 donors (multiome)	GSE200044 (to verify)	none	beta subtypes and stress in T2D
+shapira2022	36206763	PMC9742126	10.1016/j.cmet.2022.09.013	human	perspective	-	HPAP	-	exclude (not primary)
+bandesh2026	41986506	PMC13226668	10.1038/s44318-026-00744-w	human	T2D, preT2D vs ND	17 ND / 14 preT2D / 17 T2D	GSE221156	none	largest single-lab T2D cohort; 511 beta DEGs
+qadir2024	39567827	PMC11649919	10.1038/s44318-024-00313-z	human	T2D vs ND by sex	52 donors (37 HPAP)	HPAP + new	elgamal2023	sex-specific T2D beta claims
+patil2024	38677282	PMC11148720	10.1016/j.xcrm.2024.101535	human	T1D, AAb+ vs ND	HPAP	HPAP	fasolino2022	shared T1D signature
+mereu2026	42586061	none (preprint PMC12622017)	10.1016/j.cmet.2026.07.023	human	T2D vs ND	57 donors	to verify	to verify	newest T2D atlas
+vu2026_pankbase	42327171	PMC13278015	10.64898/2026.06.02.729719	human	ND, AAb+, preT2D, T1D, T2D	140 donors	pankbase.org	HPAP, IIDP, Prodo	replication dataset, not a claim source (preprint)
+kang2023	37127706	PMC10150516	10.1186/s13073-023-01179-2	human	snRNA vs scRNA	to verify	to verify	none	low priority
+hrovatin2023	37697055	PMC10513934	10.1038/s42255-023-00876-x	mouse	NOD, db/db, STZ, ageing	9 datasets, 56 samples	GSE211799 + reused	sachs2020 and others	Mouse Islet Atlas
+zakharov2020	32251514	PMC7971127	10.1084/jem.20192362	mouse	NOD time course vs B6	to verify	GSE141784 (to verify)	none	NOD immune staging
+sachs2020	32694693	none	10.1038/s42255-020-0171-3	mouse	STZ +- treatment	to verify	in MIA	none	beta dedifferentiation in STZ
+singh2025	40568114	PMC12190480	10.1101/2025.05.29.656754	mouse	HFD 8/16/24 wk vs chow	to verify	to verify	none	preprint HFD

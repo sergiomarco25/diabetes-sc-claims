@@ -1,0 +1,1143 @@
+- id: zakharov2020-C01
+  paper: zakharov2020
+  statement: T cells make up a growing share of NOD islet cells from 4 to 8 to 15 weeks of age (present from 4 weeks, expanding
+    with progression).
+  quote: exhibited strong expansion as diabetes progressed
+  location: Fig. 1E,F; Results 'Single-cell analysis reveals complex immune cell heterogeneity'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: along NOD age (4, 8, 15 wk)
+  genes: []
+  gene_source: Table S1-S4 (cluster markers); cell identity from Fig. 1D, Fig. S1C
+  reported_stat: fraction relative to all sorted islet cells per time point; no test; flow cytometry agreement (Fig. 1G,H)
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: cluster fractions per library
+  testable_with: rna
+  test_template: composition_donor
+  requires: NOD age or insulitis stage
+  notes: Sorted CD45+, CD45-CD31+ and CD45-CD90+ cells recombined, so fractions are relative to the sorted islet populations
+    (no endocrine cells), not whole islets. One library per time point, so the age trend has no replicate-level support in
+    the scRNA data. Sentence names T, B and cDC together ('most of the intra-islet infiltrate'); split by cell type.
+- id: zakharov2020-C02
+  paper: zakharov2020
+  statement: B cells make up a growing share of NOD islet cells from 4 to 8 to 15 weeks of age (present from 4 weeks, expanding
+    with progression).
+  quote: increasing by week 15
+  location: Fig. 1E,F; Results 'Single-cell analysis reveals complex immune cell heterogeneity'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: B cells
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: along NOD age (4, 8, 15 wk)
+  genes: []
+  gene_source: Table S1-S4 (cluster markers); cell identity from Fig. 1D, Fig. S1C
+  reported_stat: fraction relative to all sorted islet cells per time point; no test; flow cytometry agreement (Fig. 1G,H)
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: cluster fractions per library
+  testable_with: rna
+  test_template: composition_donor
+  requires: NOD age or insulitis stage
+  notes: Sorted CD45+, CD45-CD31+ and CD45-CD90+ cells recombined, so fractions are relative to the sorted islet populations
+    (no endocrine cells), not whole islets. One library per time point, so the age trend has no replicate-level support in
+    the scRNA data. Sentence names T, B and cDC together ('most of the intra-islet infiltrate'); split by cell type.
+- id: zakharov2020-C03
+  paper: zakharov2020
+  statement: conventional DCs (cDCs) make up a growing share of NOD islet cells from 4 to 8 to 15 weeks of age (present from
+    4 weeks, expanding with progression).
+  quote: exhibited strong expansion as diabetes progressed
+  location: Fig. 1E,F; Results 'Single-cell analysis reveals complex immune cell heterogeneity'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Dendritic cells
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: along NOD age (4, 8, 15 wk)
+  genes: []
+  gene_source: Table S1-S4 (cluster markers); cell identity from Fig. 1D, Fig. S1C
+  reported_stat: fraction relative to all sorted islet cells per time point; no test; flow cytometry agreement (Fig. 1G,H)
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: cluster fractions per library
+  testable_with: rna
+  test_template: composition_donor
+  requires: NOD age or insulitis stage
+  notes: Sorted CD45+, CD45-CD31+ and CD45-CD90+ cells recombined, so fractions are relative to the sorted islet populations
+    (no endocrine cells), not whole islets. One library per time point, so the age trend has no replicate-level support in
+    the scRNA data. Sentence names T, B and cDC together ('most of the intra-islet infiltrate'); split by cell type.
+- id: zakharov2020-C04
+  paper: zakharov2020
+  statement: At 2 weeks of age NOD islets contain only resident macrophages among immune cells, and the other immune populations
+    are present from 4 weeks.
+  quote: examination of islets from 2-wk-old mice showed only the resident macrophages
+  location: Results 'Single-cell analysis reveals complex immune cell heterogeneity'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: composition
+  direction: exists
+  comparison: NOD 2 wk vs 4 wk and older
+  genes: []
+  gene_source: ''
+  reported_stat: data not shown in a figure panel
+  unit_of_analysis: not stated
+  method: observation (flow or scRNA, not specified)
+  testable_with: metadata
+  test_template: composition_donor
+  requires: ''
+  notes: The 2-week sample is not one of the three scRNA-seq libraries; no data shown. Macrophages described as the only cells
+    resident in islets since birth.
+- id: zakharov2020-C05
+  paper: zakharov2020
+  statement: Minor lymphoid populations (gamma-delta T, NK, NKT cells, ILCs) are present in NOD islets and expand only to
+    a very minor degree, more noticeably at 15 weeks.
+  quote: the minor lymphoid cells expanded to a very minor degree
+  location: Fig. 2A-D; Results 'Lymphoid immune cell populations'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: T cells; NK cells; Immune (other)
+  cell_state: gamma-delta T; NK; NKT; ILC
+  claim_type: composition
+  direction: up
+  comparison: along NOD age (4, 8, 15 wk)
+  genes:
+  - Cd3e
+  - Eomes
+  - Ncr1
+  - Klra8
+  - Klra1
+  gene_source: Fig. 2C (violin markers); Table S1-S2
+  reported_stat: fractions of islet cells per time point; flow cytometry confirmed ILC2, ILC3, gamma-delta T and NK presence
+    (Fig. 2E,F)
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: cluster fractions per library
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Gamma-delta T identified by Tcrg-C1/C2 with Cd3e; NK by Eomes, Ncr1, Klra8, Klra1; NKT Cd3e+ Klra1+ and Cd4-Cd8a-Klra8-Eomes-.
+    Small numbers.
+- id: zakharov2020-C06
+  paper: zakharov2020
+  statement: NOD islets contain a low number of plasma cells (high immunoglobulin heavy chain constant region and J chain
+    genes).
+  quote: a low number of plasma cells
+  location: Fig. S1C,D; Results 'Lymphoid immune cell populations'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Plasma cells
+  cell_state: ''
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - Jchain
+  gene_source: Fig. S1C (marker heatmap; not in a supplementary table)
+  reported_stat: plasma cell group < 200 cells
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: Seurat clusters, Wilcoxon markers
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Text names immunoglobulin constant region and J chain genes; Jchain is the mouse symbol for J chain.
+- id: zakharov2020-C07
+  paper: zakharov2020
+  statement: NOD islets contain cycling B cells with upregulated cell-cycle transcriptional programmes alongside non-cycling
+    B cells.
+  quote: cycling B cells (Fig. 2 G), having up-regulated cell cycle–related transcriptional programs
+  location: Fig. 2G-I; Results 'Lymphoid immune cell populations'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: B cells
+  cell_state: Bcell-1 (cycling)
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: Fig. 2I (proliferation markers); Fig. 2H hallmark pathways of the Bcell-1 signature
+  reported_stat: hypergeometric hallmark MSigDB, Benjamini-Hochberg
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: Seurat B-cell reclustering, hypergeometric pathway analysis
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Gene list only in figure (no B-cell supplementary table).
+- id: zakharov2020-C08
+  paper: zakharov2020
+  statement: Memory CD4 T cells and cytotoxic CD8 T cells are already present in NOD islets at the earliest time point (4
+    weeks), together with regulatory T cell subsets.
+  quote: Memory CD4 and cytotoxic CD8 T cells appeared early in islets
+  location: Abstract; Fig. 3D,E; Fig. 4D,E
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: ''
+  claim_type: state_existence
+  direction: exists
+  comparison: NOD 4 wk (earliest time point)
+  genes:
+  - Il7r
+  - Itgb1
+  - Gzma
+  - Gzmb
+  gene_source: Table S1 (CD4), Table S2 (CD8)
+  reported_stat: fractions per time point; flow confirmation of selected markers (Fig. S2F,G)
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: PAGODA2 pathway-overdispersion clustering; Wilcoxon DE
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Abstract phrase; the Results say the CD4 memory sets CD4-7 and CD4-8 increase at 15 weeks and the Discussion says
+    effector/memory CD4 T cells were found at 4 weeks. 4-week sample is one pooled library.
+- id: zakharov2020-C09
+  paper: zakharov2020
+  statement: Foxp3+ regulatory CD4 T cells (set CD4-3, Foxp3, Tnfrsf18, Ikzf2, Arl5a) are present in NOD islets at all stages
+    from 4 weeks.
+  quote: were present in the islets at all stages
+  location: Fig. 3A,B,D,E; Fig. S2B,E; Table S1
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: CD4-3(Foxp3)
+  claim_type: state_existence
+  direction: exists
+  comparison: along NOD age (4, 8, 15 wk)
+  genes:
+  - Foxp3
+  - Tnfrsf18
+  - Ikzf2
+  - Arl5a
+  gene_source: Table S1 (CD4 subset DE genes)
+  reported_stat: Wilcoxon, adj. P < 0.05, logFC > 0.3 (signatures); 2,649 CD4 T cells
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: PAGODA2 clustering, Wilcoxon rank sum, Benjamini-Hochberg
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Sentence refers to both Foxp3+ Treg and Tr1 populations; Foxp3 protein confirmed by flow cytometry (Fig. S2F).
+- id: zakharov2020-C10
+  paper: zakharov2020
+  statement: Tr1-like CD4 T cells (set CD4-6, Lag3 and Il10) that are Foxp3-negative or low and co-express Il10 and Ifng are
+    present in NOD islets from 4 weeks.
+  quote: CD4-6(Lag3, IL10) was negative/low for Foxp3 and coexpressed genes encoding IL-10 and IFN-γ
+  location: Fig. 3B; Results 'CD4 T cells contain a mixture of effector and regulatory phenotypes'; Table S1
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: CD4-6(Lag3, IL10)
+  claim_type: state_existence
+  direction: exists
+  comparison: along NOD age (4, 8, 15 wk)
+  genes:
+  - Lag3
+  - Il10
+  - Ifng
+  - Foxp3
+  gene_source: Table S1
+  reported_stat: Wilcoxon, adj. P < 0.05, logFC > 0.3
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: PAGODA2 clustering, Wilcoxon rank sum
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Identified as type 1 regulatory (Tr1) cells.
+- id: zakharov2020-C11
+  paper: zakharov2020
+  statement: Anergic CD4 T cells (set CD4-2, Tnfsf8; Ctla4, Pdcd1, Lag3, Lgals1, Cd200, Folr4) expand in NOD islets by 15
+    weeks.
+  quote: This anergic set expanded by the 15-wk time point
+  location: Fig. 3A,E,G; Table S1
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: CD4-2(Tnfsf8)
+  claim_type: composition
+  direction: up
+  comparison: along NOD age (4, 8, 15 wk)
+  genes:
+  - Tnfsf8
+  - Ctla4
+  - Pdcd1
+  - Lag3
+  - Lgals1
+  - Cd200
+  - Folr4
+  gene_source: Table S1
+  reported_stat: fraction of islet cells per time point; FR4 confirmed by flow
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: cluster fractions per library
+  testable_with: rna
+  test_template: composition_donor
+  requires: NOD age or insulitis stage
+  notes: Folr4 is also written Izumo1r in the text.
+- id: zakharov2020-C12
+  paper: zakharov2020
+  statement: Effector/memory CD4 T cells (CD4-7 central memory, Itgb1+ Ccr7+; CD4-8 effector memory, Itgb1+ Cxcr6+ Ly6c1+
+    Id2+) increase in NOD islets at 15 weeks.
+  quote: These sets increased at week 15
+  location: Fig. 3A,E,H; Table S1
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: CD4-7(Itgb1,Ccr7); CD4-8(Itgb1,Cxcr6)
+  claim_type: composition
+  direction: up
+  comparison: along NOD age (4, 8, 15 wk)
+  genes:
+  - Itgb1
+  - Ccr7
+  - Cxcr6
+  - Ly6c1
+  - Id2
+  - Il7r
+  - Klf2
+  gene_source: Table S1
+  reported_stat: fraction of islet cells per time point; protein confirmation by flow (Fig. S2G)
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: cluster fractions per library
+  testable_with: rna
+  test_template: composition_donor
+  requires: NOD age or insulitis stage
+  notes: Sentence continues 'when beta-cell mass starts decreasing'.
+- id: zakharov2020-C13
+  paper: zakharov2020
+  statement: An effector cycling CD4 T cell set (CD4-1,4,5, Ptma) is consistently found in NOD islets at all time points.
+  quote: The effector cycling set CD4-1,4,5(Ptma) was consistently found at all times
+  location: Fig. 3E; Fig. S2D
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: CD4-1,4,5(Ptma)
+  claim_type: state_existence
+  direction: exists
+  comparison: along NOD age (4, 8, 15 wk)
+  genes:
+  - Ptma
+  gene_source: Table S1
+  reported_stat: hypergeometric hallmark pathways (Fig. S2D)
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: PAGODA2 clustering, Wilcoxon rank sum
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Clusters 1, 4 and 5 were merged by the authors based on shared effector pathways.
+- id: zakharov2020-C14
+  paper: zakharov2020
+  statement: A naive CD4 T cell set (CD4-0, Lef1) is present in NOD islets.
+  quote: (expressed Lef1)
+  location: Fig. 3A,B; Table S1
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: CD4-0(Lef1)
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - Lef1
+  - Ccr7
+  gene_source: Table S1
+  reported_stat: ''
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: PAGODA2 clustering, Wilcoxon rank sum
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Authors suggest it may include nonspecific T cells entering inflamed islets. Quote is a short parenthetical (3 words).
+- id: zakharov2020-C15
+  paper: zakharov2020
+  statement: Islet CD4 T cells show regulatory/anergic and effector/memory phenotypes together at every time point from 4
+    to 15 weeks.
+  quote: the islets contained regulatory/anergic cells together with effector/memory ones
+  location: Fig. 3D,E; Results 'CD4 T cells contain a mixture'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: ''
+  claim_type: state_existence
+  direction: exists
+  comparison: along NOD age (4, 8, 15 wk)
+  genes: []
+  gene_source: Table S1
+  reported_stat: ''
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: PAGODA2 clustering
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Summary of the CD4 findings; seven CD4 populations (CD4-0, 1/4/5, 2, 3, 6, 7, 8).
+- id: zakharov2020-C16
+  paper: zakharov2020
+  statement: Cytotoxic CD8 T cells (set CD8-2, Gzma; Gzmb, Gzmk, Klrc1, Klrc2, Klre1, Klrk1) are present in NOD islets already
+    at 4 weeks.
+  quote: already contained the CD8-2(Gzma) population
+  location: Fig. 4D-F; Table S2
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: CD8-2(Gzma)
+  claim_type: state_existence
+  direction: exists
+  comparison: NOD 4 wk
+  genes:
+  - Gzma
+  - Gzmb
+  - Gzmk
+  - Klrc1
+  - Klrc2
+  - Klre1
+  - Klrk1
+  gene_source: Table S2 (CD8 subset DE genes)
+  reported_stat: Wilcoxon, adj. P < 0.05, logFC > 0.25-0.3; 1,873 CD8 T cells
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: PAGODA2 clustering, Wilcoxon rank sum
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Authors infer priming in the draining pancreatic lymph node.
+- id: zakharov2020-C17
+  paper: zakharov2020
+  statement: CD8 T cells in NOD islets expand 7-fold at 8 weeks and 22-fold at 15 weeks relative to 4 weeks, with large changes
+    in composition.
+  quote: the CD8 T cells expanded 7- and 22-fold, respectively
+  location: Fig. 4E
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: CD8
+  claim_type: composition
+  direction: up
+  comparison: along NOD age (4, 8, 15 wk)
+  genes: []
+  gene_source: ''
+  reported_stat: 7-fold (8 wk) and 22-fold (15 wk) vs 4 wk, as fraction of islet cells
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: cluster fractions per library
+  testable_with: rna
+  test_template: composition_donor
+  requires: NOD age or insulitis stage
+  notes: Fold-changes are cell fractions of sorted islet cells in three pooled libraries; no test.
+- id: zakharov2020-C18
+  paper: zakharov2020
+  statement: The cytotoxic CD8 T cell set CD8-2 (Gzma) does not increase in absolute abundance at 15 weeks in NOD islets,
+    unlike the other CD8 sets.
+  quote: the only set that did not increase at 15 wk was the CTL group
+  location: Fig. 4E
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: CD8-2(Gzma)
+  claim_type: composition
+  direction: NA
+  comparison: NOD 15 wk vs 4 wk
+  genes:
+  - Gzma
+  gene_source: Table S2
+  reported_stat: fraction of islet cells per time point
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: cluster fractions per library
+  testable_with: rna
+  test_template: composition_donor
+  requires: NOD age or insulitis stage
+  notes: No-change claim (absolute abundance, null pattern). Quote begins 'Strikingly,' in the source sentence ('Strikingly,
+    the only set that did not increase at 15 wk was the CTL group').
+- id: zakharov2020-C19
+  paper: zakharov2020
+  statement: The cytotoxic CD8-2 (Gzma) set makes up a markedly smaller share of CD8 T cells in NOD islets at 15 weeks than
+    at 4 weeks.
+  quote: its abundance relative to the total CD8 cohort dramatically dropped
+  location: Fig. 4E (right)
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: CD8-2(Gzma)
+  claim_type: composition
+  direction: down
+  comparison: NOD 15 wk vs 4 wk (share of CD8 T cells)
+  genes:
+  - Gzma
+  gene_source: Table S2
+  reported_stat: relative frequency within CD8 T cells
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: cluster fractions per library
+  testable_with: rna
+  test_template: composition_donor
+  requires: NOD age or insulitis stage
+  notes: Relative-frequency companion of the previous claim.
+- id: zakharov2020-C20
+  paper: zakharov2020
+  statement: Early effector (CD8-1, Xcl1) and memory (CD8-4; Il7r, Cd28, Ifng, Cd40lg) CD8 T cell sets emerge in NOD islets
+    at 8 and 15 weeks, together with exhausted cells.
+  quote: the emergence of the early effector CD8-1(Xcl1) and memory CD8-4
+  location: Fig. 4E,G; Table S2
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: CD8-1(Xcl1); CD8-4
+  claim_type: composition
+  direction: up
+  comparison: along NOD age (4, 8, 15 wk)
+  genes:
+  - Xcl1
+  - Il7r
+  - Cd28
+  - Ifng
+  - Cd40lg
+  gene_source: Table S2
+  reported_stat: fraction of islet cells per time point
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: cluster fractions per library
+  testable_with: rna
+  test_template: composition_donor
+  requires: NOD age or insulitis stage
+  notes: Quote from 'These changes were characterized by the emergence of the early effector CD8-1(Xcl1) and memory CD8-4
+    ...'.
+- id: zakharov2020-C21
+  paper: zakharov2020
+  statement: Two exhausted CD8 T cell populations (CD8-0 Lag3/Pdcd1 and CD8-8 Tcf7/Tox) arise in NOD islets at later stages,
+    both expressing Pdcd1, Lag3 and Tox.
+  quote: Both were positive for markers associated with the exhausted phenotype
+  location: Fig. 4B,C,H; Fig. S3F,G; Table S2
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: CD8-0(Lag3, Pdcd1); CD8-8(Tcf7, Tox)
+  claim_type: state_existence
+  direction: exists
+  comparison: along NOD age (4, 8, 15 wk)
+  genes:
+  - Pdcd1
+  - Lag3
+  - Tox
+  - Tcf7
+  gene_source: Table S2
+  reported_stat: GSEA vs published exhausted CD8 signatures, FDR < 0.01
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: PAGODA2 clustering, Wilcoxon, GSEA
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Exhausted populations appear at 8-15 wk per the text ('at the same time, the exhausted cells').
+- id: zakharov2020-C22
+  paper: zakharov2020
+  statement: Tcf7 is strongly upregulated in exhausted CD8 T cells CD8-8 (Tcf7, Tox) compared with the other exhausted population
+    CD8-0 (Lag3, Pdcd1).
+  quote: differentiated by the Tcf7 transcript, which was strongly up-regulated in CD8-8(Tcf7, Tox)
+  location: Fig. S3F; Table S2
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: T cells
+  cell_state: CD8-8(Tcf7, Tox) vs CD8-0(Lag3, Pdcd1)
+  claim_type: de_gene
+  direction: up
+  comparison: within cells / between clusters (CD8-8 vs CD8-0)
+  genes:
+  - Tcf7
+  gene_source: Fig. S3F (volcano); Table S2
+  reported_stat: Wilcoxon, BH, log fold cutoff 0.25
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: Wilcoxon rank sum
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Quote includes the text 'Both were ... but were differentiated by the Tcf7 transcript'; verbatim part is the clause
+    cited.
+- id: zakharov2020-C23
+  paper: zakharov2020
+  statement: Both cDC1 (Xcr1, Cd24a, Irf8, Batf3) and cDC2 (Sirpa) are present in NOD islets at 4 weeks and expand with disease
+    progression, with cDC2 predominant at all stages.
+  quote: cDC2 was the predominant set at all stages
+  location: Fig. 5A-C; Fig. 5J
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Dendritic cells
+  cell_state: cDC1; cDC2
+  claim_type: composition
+  direction: up
+  comparison: along NOD age (4, 8, 15 wk)
+  genes:
+  - Xcr1
+  - Cd24a
+  - Irf8
+  - Batf3
+  - Sirpa
+  gene_source: Table S3 (cDC subset DE genes)
+  reported_stat: 2,031 cDCs; fractions of islet cells per time point; flow confirmation (3 biological replicates, 2 experiments)
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: Seurat clustering with inflammation signal regressed, Wilcoxon
+  testable_with: rna
+  test_template: composition_donor
+  requires: NOD age or insulitis stage
+  notes: Quote covers the cDC2 predominance; the earlier sentence 'Both were present at 4 wk and expanded during progression'
+    covers expansion.
+- id: zakharov2020-C24
+  paper: zakharov2020
+  statement: 'cDC2 cells in NOD islets comprise three populations: Ccr7+ (migratory), Mgl2+ (Ccl17+, CD301b+) and Ltb+ (the
+    largest over the time course).'
+  quote: 'comprising three populations: cDC2(Ccr7), cDC2(Mgl2), and cDC2(Ltb)'
+  location: Fig. 5D,E; Table S3
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Dendritic cells
+  cell_state: cDC2(Ccr7); cDC2(Mgl2); cDC2(Ltb)
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - Ccr7
+  - Mgl2
+  - Ccl17
+  - Ltb
+  - Havcr2
+  gene_source: Table S3
+  reported_stat: Wilcoxon, BH
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: Seurat clustering, Wilcoxon rank sum
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: cDC2(Mgl2) is Emr1 (F4/80)-negative and Mafb-negative, so not a macrophage.
+- id: zakharov2020-C25
+  paper: zakharov2020
+  statement: A fraction of both cDC1 and cDC2 in NOD islets carries an IFN-gamma-inducible inflammatory signature (Cxcl9,
+    Ly6a, Gbp2), and the proportion of activated cDCs increases over time.
+  quote: The proportion of these activated cDCs was similar between cDC1 and cDC2
+  location: Fig. 5G-I
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Dendritic cells
+  cell_state: inflamed cDC
+  claim_type: composition
+  direction: up
+  comparison: along NOD age (4, 8, 15 wk)
+  genes:
+  - Cxcl9
+  - Ly6a
+  - Gbp2
+  - Ifitm3
+  - Cd40
+  - Ifitm2
+  - Gbp4
+  - Zbp1
+  - Stat1
+  - Isg15
+  gene_source: Fig. 5G (heatmap; no supplementary table)
+  reported_stat: Wilcoxon, BH, LFC > 0.3
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: inflammatory signature extracted after removing subtype signal
+  testable_with: rna
+  test_template: composition_donor
+  requires: NOD age or insulitis stage
+  notes: Increase over time is from the same sentence ('and increased as diabetes progressed over time'); signature genes
+    from Methods (PC loadings) and Fig. 5G.
+- id: zakharov2020-C26
+  paper: zakharov2020
+  statement: Islet macrophages from 12-week-old NOD mice upregulate 1,216 genes (MHC-I and II, costimulatory molecules, chemokines,
+    Ciita, Stat1) compared with 4-week-old NOD macrophages.
+  quote: We found 1,216 differentially expressed genes up-regulated in the 12-wk sample
+  location: Fig. 6C,E; Results 'Inflammation-induced program of activation in islet macrophages'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: NOD 12 wk vs NOD 4 wk (macrophages, bulk RNA-seq)
+  genes:
+  - H2-Ab1
+  - H2-Aa
+  - H2-Eb1
+  - H2-Q4
+  - H2-Q6
+  - H2-K1
+  - B2m
+  - Cd40
+  - Cd86
+  - Ccl2
+  - Ccl5
+  - Ccl7
+  - Ccl8
+  - Cxcl9
+  - Cxcl13
+  - Cd274
+  - Lag3
+  - Ciita
+  - Stat1
+  - Stat3
+  - Hif1a
+  - Klf4
+  - Fos
+  - Fosb
+  gene_source: Fig. 6C,E (top 300 genes heatmap); no supplementary table lists this bulk DE result
+  reported_stat: DESeq2 Wald, adj. P < 0.05, fold change > 2; 3-4 biological replicates, 6-14 mice per replicate
+  unit_of_analysis: biological replicates of FACS-purified macrophages (3-4 per condition, each from 6-14 pooled mice)
+  method: DESeq2 negative binomial GLM, Wald test, Benjamini-Hochberg
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: NOD age or insulitis stage
+  notes: Bulk RNA-seq of FACS-sorted macrophages (CD45+ B220- CD90- CD11c+ F4/80+); the modality vocabulary has no bulk code,
+    scRNA is used as the nearest and the claim is testable on macrophage pseudobulk. Sentence in quote begins 'We found';
+    12 wk NOD is the latest stage (vs 4 wk).
+- id: zakharov2020-C27
+  paper: zakharov2020
+  statement: Hallmark pathways upregulated in 12-week versus 4-week NOD islet macrophages are IFN-gamma response, IL-2/STAT5
+    and IL-6/STAT3 signalling.
+  quote: Many of the elevated responses were downstream of IFN-γ signaling, IL-2/STAT5, and IL-6/STAT3 axis
+  location: Fig. 6D
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: NOD 12 wk vs NOD 4 wk (macrophages, bulk RNA-seq)
+  genes: []
+  gene_source: Fig. 6D (hallmark MSigDB hypergeometric; DEGs from Fig. 6C)
+  reported_stat: hypergeometric, Benjamini-Hochberg
+  unit_of_analysis: biological replicates (3-4 per condition, 6-14 mice each)
+  method: DESeq2 DEGs then hypergeometric hallmark enrichment
+  testable_with: rna
+  test_template: geneset_shift
+  requires: NOD age or insulitis stage
+  notes: Bulk RNA-seq; see the previous claim.
+- id: zakharov2020-C28
+  paper: zakharov2020
+  statement: Islet macrophages of age-matched non-diabetic C57BL/6J (B6) mice show no autoimmune-related transcriptional changes
+    over the 4 to 12 week time course.
+  quote: The B6 control group exhibited no autoimmune-related changes
+  location: Fig. 6B,E
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: B6 12 wk vs B6 4 wk (macrophages, bulk RNA-seq)
+  genes: []
+  gene_source: Fig. 6E
+  reported_stat: PCA; DESeq2
+  unit_of_analysis: biological replicates (3-4 per condition, 6-14 mice each)
+  method: DESeq2 / PCA
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: No-difference claim for B6 control (null pattern); bulk RNA-seq.
+- id: zakharov2020-C29
+  paper: zakharov2020
+  statement: Islet macrophage subset Mac-3 (Cxcl9) is the only macrophage set that expands continuously during NOD disease
+    progression (about four-fold from 4 to 15 weeks).
+  quote: the only one that showed continuous strong expansion during T1D progression
+  location: Fig. 7C,D; Table S4
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages
+  cell_state: Mac-3(Cxcl9)
+  claim_type: composition
+  direction: up
+  comparison: along NOD age (4, 8, 15 wk)
+  genes:
+  - Cxcl9
+  - Il12b
+  - Cd40
+  - H2-Q6
+  - H2-Q4
+  - H2-K1
+  - H2-Aa
+  - H2-DMa
+  - H2-DMb1
+  - H2-DMb2
+  - Psmb8
+  - Psme1
+  - Psme2
+  - Psmb9
+  - Tap1
+  - Tap2
+  - Tapbp
+  gene_source: Table S4 (macrophage subset DE genes)
+  reported_stat: about four-fold relative increase 4 to 15 wk; 5,975 macrophages
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: cluster fractions per library; Wilcoxon markers
+  testable_with: rna
+  test_template: composition_donor
+  requires: NOD age or insulitis stage
+  notes: Called a highly pathogenic cluster promoting autoimmunity (interpretation).
+- id: zakharov2020-C30
+  paper: zakharov2020
+  statement: The Mac-3 (Cxcl9) macrophage subset expresses higher levels of Il12b, Cd40, MHC class I and II genes and antigen-processing
+    genes than other macrophage sets.
+  quote: the elevated expression of genes encoding several cytokines, costimulatory molecules
+  location: Fig. 7B,I; Fig. S4F; Table S4
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages
+  cell_state: Mac-3(Cxcl9)
+  claim_type: de_gene
+  direction: up
+  comparison: within cells / between clusters (Mac-3 vs other macrophage sets)
+  genes:
+  - Il12b
+  - Cd40
+  - H2-Q6
+  - H2-Q4
+  - H2-K1
+  - H2-Aa
+  - H2-DMa
+  - H2-DMb1
+  - H2-DMb2
+  - Psmb8
+  - Psme2b
+  - Psme2
+  - Psme1
+  - Psmb9
+  - Tap1
+  - Tap2
+  - Tapbp
+  gene_source: Table S4
+  reported_stat: Wilcoxon, BH, LFC > 0.3, adj. P < 0.05
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: Wilcoxon rank sum
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Sentence begins 'The hallmark feature of Mac-3(Cxcl9), aside from an NF-kB signature, was'.
+- id: zakharov2020-C31
+  paper: zakharov2020
+  statement: 'Mac-3 (Cxcl9) macrophages contain a monocyte-derived subset (Mac-3(Cxcl9)-2: Ccr2, Ly6c1, Plac8 high; C1qa,
+    C1qb, C1qc, Apoe, Ms4a7 low) and a resident-derived subset (Mac-3(Cxcl9)-3).'
+  quote: 'Mac3(Cxcl9)-2 expressed a number of genes found in monocytes: Ccr2, Ly6c1, and Plac8'
+  location: Fig. S4B,F,G
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages; Monocytes
+  cell_state: Mac-3(Cxcl9)-2; Mac-3(Cxcl9)-3
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters (Mac-3(Cxcl9)-2 vs Mac-3(Cxcl9)-3)
+  genes:
+  - Ccr2
+  - Ly6c1
+  - Plac8
+  - C1qa
+  - C1qb
+  - C1qc
+  - Apoe
+  - Ms4a7
+  gene_source: Fig. S4G (volcano; Table S4)
+  reported_stat: Wilcoxon, BH
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: Wilcoxon rank sum
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Origin (monocyte-derived vs resident) is the authors' inference ('we surmised').
+- id: zakharov2020-C32
+  paper: zakharov2020
+  statement: Macrophage set Mac-2 (Atf3) is characterised by NF-kB signalling and inflammatory chemokines (Ccl3, Ccl4, Cxcl2,
+    Atf3, Ccrl2, Dusp1) and does not change markedly over the time course.
+  quote: The Mac-2(Atf3) set did not show major changes over the time course
+  location: Fig. 7C,D,F,G; Table S4
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages
+  cell_state: Mac-2(Atf3)
+  claim_type: composition
+  direction: NA
+  comparison: along NOD age (4, 8, 15 wk)
+  genes:
+  - Ccl3
+  - Ccl4
+  - Cxcl2
+  - Atf3
+  - Ccrl2
+  - Dusp1
+  gene_source: Table S4
+  reported_stat: fractions per time point
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: cluster fractions per library; hypergeometric hallmark
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: No-change claim (null pattern). Mac-1(Apoe) likewise showed limited changes in time (Apoe, Trem2 high, no inflammatory
+    signature).
+- id: zakharov2020-C33
+  paper: zakharov2020
+  statement: Macrophage set Mac-1 (Apoe) changes little in proportion over time and expresses Apoe and Trem2 without an inflammatory
+    signature.
+  quote: Mac-1(Apoe) showed limited changes in time
+  location: Fig. 7B-D; Fig. S4B-F; Table S4
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages
+  cell_state: Mac-1(Apoe)
+  claim_type: composition
+  direction: NA
+  comparison: along NOD age (4, 8, 15 wk)
+  genes:
+  - Apoe
+  - Trem2
+  gene_source: Table S4
+  reported_stat: fractions per time point
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: cluster fractions per library
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: No-change claim (null pattern).
+- id: zakharov2020-C34
+  paper: zakharov2020
+  statement: Macrophage set Mac-4 (Prdx1; annexins, Cd36, Lgals3, Il1rn, Lgals1) with an alternative-activation, efferocytosis-like
+    signature is the only macrophage set that decreases in proportion as NOD autoimmunity progresses.
+  quote: Mac-4(Prdx1) was the only set that further decreased in proportion as autoimmunity moved forward
+  location: Fig. 7B-E; Table S4
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages
+  cell_state: Mac-4(Prdx1)
+  claim_type: composition
+  direction: down
+  comparison: along NOD age (4, 8, 15 wk)
+  genes:
+  - Prdx1
+  - Anxa1
+  - Anxa2
+  - Anxa4
+  - Anxa5
+  - Cd36
+  - Lgals3
+  - Il1rn
+  - Lgals1
+  gene_source: Table S4
+  reported_stat: fractions per time point
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: cluster fractions per library; Wilcoxon markers
+  testable_with: rna
+  test_template: composition_donor
+  requires: NOD age or insulitis stage
+  notes: Quote begins 'Low in numbers from the beginning of inflammation,'.
+- id: zakharov2020-C35
+  paper: zakharov2020
+  statement: A cycling macrophage set (Mac-5, Stmn1, Mki67) is present throughout NOD disease progression.
+  quote: such a replicative capacity is present throughout diabetes progression
+  location: Fig. 7B,E
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages
+  cell_state: Mac-5(Stmn1)
+  claim_type: state_existence
+  direction: exists
+  comparison: along NOD age (4, 8, 15 wk)
+  genes:
+  - Stmn1
+  - Mki67
+  gene_source: Table S4
+  reported_stat: hypergeometric canonical pathways
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: Wilcoxon markers, hypergeometric
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Self-replication of islet macrophages.
+- id: zakharov2020-C36
+  paper: zakharov2020
+  statement: Islet macrophages and cDCs both upregulate IFN-gamma-inducible inflammatory transcripts (Stat1, Cxcl9, Cxcl10,
+    Cd40, Cd274) in NOD islets, with macrophages additionally upregulating cytokine, MHC-I and MHC-II genes.
+  quote: Both cells strongly up-regulated IFN-γ–inducible inflammatory transcripts
+  location: Fig. 7J
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages; Dendritic cells
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: activated vs non-activated macrophages and cDCs (within NOD islets)
+  genes:
+  - Stat1
+  - Cxcl9
+  - Cxcl10
+  - Cd40
+  - Cd274
+  gene_source: Fig. 7J (scatter; no supplementary table)
+  reported_stat: Wilcoxon, |log2FC| > 0.3, adj. P < 0.05
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: Wilcoxon rank sum
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: The comparison is activated (Mac-3 / inflamed cDC) versus other cells within each type, not a disease contrast.
+- id: zakharov2020-C37
+  paper: zakharov2020
+  statement: The IFN-gamma-dependent macrophage set Mac-3 (Cxcl9) is absent from islets of NOD.Rag1-/- mice lacking mature
+    lymphocytes.
+  quote: it was completely absent in the NOD.Rag1−/− sample
+  location: Fig. 8B; Fig. S5A,B
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages
+  cell_state: Mac-3(Cxcl9)
+  claim_type: composition
+  direction: depleted
+  comparison: NOD.Rag1-/- vs NOD
+  genes:
+  - Cxcl9
+  gene_source: Fig. S5B (markers)
+  reported_stat: one NOD.Rag1-/- library (8-16 wk) vs NOD time course
+  unit_of_analysis: cells; one pooled library per genotype
+  method: cluster fractions per library
+  testable_with: rna
+  test_template: composition_donor
+  requires: genotype (Rag1)
+  notes: Quote begins 'Mac-3(Cxcl9), the second proinflammatory set, resulted from autoimmunity, because'. Control is the
+    NOD time course, which is the comparator by age 8-16 wk; no matched wild-type run in the same batch (v3 chemistry for
+    Rag1-/- vs v2 for NOD).
+- id: zakharov2020-C38
+  paper: zakharov2020
+  statement: Mac-3 (Cxcl9) macrophages are not found in NOD.Ifngr1-/- islets, indicating dependence on IFN-gamma signalling.
+  quote: demonstrating its dependence on IFN-γ signaling
+  location: Fig. 8B; Fig. S5A
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages
+  cell_state: Mac-3(Cxcl9)
+  claim_type: composition
+  direction: depleted
+  comparison: NOD.Ifngr1-/- vs NOD
+  genes:
+  - Cxcl9
+  gene_source: Fig. S5B
+  reported_stat: one NOD.Ifngr1-/- library (8 wk)
+  unit_of_analysis: cells; one pooled library per genotype
+  method: cluster fractions per library
+  testable_with: rna
+  test_template: composition_donor
+  requires: genotype (Ifngr1)
+  notes: Quote is the end of the sentence 'this population was not found in NOD.Ifngr1-/- mice (Fig. 8 B), demonstrating...'.
+    Reduced disease incidence in this colony (Carrero 2018).
+- id: zakharov2020-C39
+  paper: zakharov2020
+  statement: The Mac-2 (Atf3) basal activation programme is present in NOD.Rag1-/- islets, so it is independent of the autoimmune
+    process.
+  quote: the basal activation program is independent of an autoimmune process
+  location: Fig. 8B
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages
+  cell_state: Mac-2(Atf3)
+  claim_type: composition
+  direction: NA
+  comparison: NOD.Rag1-/- vs NOD
+  genes:
+  - Atf3
+  gene_source: Table S4
+  reported_stat: one NOD.Rag1-/- library
+  unit_of_analysis: cells; one pooled library per genotype
+  method: cluster fractions per library
+  testable_with: rna
+  test_template: composition_donor
+  requires: genotype (Rag1)
+  notes: No-difference claim (Mac-2 not depleted in lymphocyte-free NOD islets; null pattern).
+- id: zakharov2020-C40
+  paper: zakharov2020
+  statement: 'Islet macrophages follow a two-step activation trajectory in NOD autoimmunity: stage 1 (Mac-2 Atf3, NF-kB signature,
+    independent of autoimmunity) and terminal stage 2 (Mac-3 Cxcl9, additional IFN-gamma-inducible genes), with 15-week macrophages
+    concentrated in stage 2.'
+  quote: Mac-3(Cxcl9) belongs to the terminal stage of activation
+  location: Fig. 8C-G
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Macrophages
+  cell_state: Mac-2(Atf3); Mac-3(Cxcl9)
+  claim_type: trajectory
+  direction: NA
+  comparison: 'along the authors'' macrophage activation pseudotime (root: Mac-5 Stmn1) and NOD age'
+  genes:
+  - Cxcl9
+  - Ly6a
+  - Cd40
+  - Ccl5
+  - Atf3
+  gene_source: Fig. 8F,G (no supplementary table); Table S4
+  reported_stat: Monocle3 pseudotime; Moran I FDR < 0.01; stage 1 vs 2 Wilcoxon |log2FC| > 0.3, adj. P < 0.05
+  unit_of_analysis: cells; one pooled library per time point (4-12 mice pooled per sample, 4 and 8 wk done in two independent
+    experiments), no sample-level replicate test
+  method: Monocle3 on NOD time course plus NOD.Rag1-/- and NOD.Ifngr1-/-
+  testable_with: rna
+  test_template: trajectory
+  requires: ''
+  notes: Root chosen by the authors (self-renewing Mac-5 as entry point). Direction NA because a trajectory has no case/control.

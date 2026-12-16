@@ -67,12 +67,12 @@
     "region": {
       "description": "region(s) or tissue(s) the claim is about",
       "type": "string",
-      "pattern": "^(multiple)(\\s*[;,]\\s*(multiple))*$"
+      "pattern": "^(islet|pancreas|pancreatic_lymph_node|blood|multiple)(\\s*[;,]\\s*(islet|pancreas|pancreatic_lymph_node|blood|multiple))*$"
     },
     "cell_type": {
       "description": "broad cell class(es)",
       "type": "string",
-      "pattern": "^(All)(\\s*[;,]\\s*(All))*$"
+      "pattern": "^(Beta|Alpha|Delta|PP|Epsilon|Endocrine\\ \\(other\\)|Acinar|Ductal|Stellate|Endothelial|Pericytes|Schwann|Macrophages|Monocytes|Dendritic\\ cells|Mast\\ cells|T\\ cells|NK\\ cells|B\\ cells|Plasma\\ cells|Immune\\ \\(other\\)|All)(\\s*[;,]\\s*(Beta|Alpha|Delta|PP|Epsilon|Endocrine\\ \\(other\\)|Acinar|Ductal|Stellate|Endothelial|Pericytes|Schwann|Macrophages|Monocytes|Dendritic\\ cells|Mast\\ cells|T\\ cells|NK\\ cells|B\\ cells|Plasma\\ cells|Immune\\ \\(other\\)|All))*$"
     },
     "cell_state": {
       "description": "named subpopulation or signature, or empty",

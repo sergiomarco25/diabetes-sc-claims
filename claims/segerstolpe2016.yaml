@@ -1,0 +1,782 @@
+- id: segerstolpe2016-C01
+  paper: segerstolpe2016
+  statement: INS mRNA is lower in beta cells of T2D donors than of non-diabetic donors.
+  quote: significantly lower INS mRNA levels in T2D β cells
+  location: Fig. 6B; Results "Gene Expression Alterations in T2D"
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - INS
+  gene_source: Table S6 (DE healthy vs T2D per cell type)
+  reported_stat: adjusted p <= 0.01 (Kruskal-Wallis); 6 healthy vs 4 T2D donors
+  unit_of_analysis: cells (donor not modelled); 6 non-diabetic and 4 T2D donors
+  method: Kruskal-Wallis on cells grouped by disease status and sex, Bonferroni/BH (alpha 0.01), sex-associated genes removed
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Authors link it to lower beta cell number and reduced INS production; cell-level test, donor effect not modelled. Healthy donors are labelled "healthy" in the paper (non-diabetic).
+- id: segerstolpe2016-C02
+  paper: segerstolpe2016
+  statement: FXYD2 is the most significantly downregulated gene in beta cells of T2D donors versus non-diabetic donors.
+  quote: The most significant difference in β cells was a downregulation of FXYD2
+  location: Fig. 6B; Results "Gene Expression Alterations in T2D"
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - FXYD2
+  gene_source: Table S6
+  reported_stat: adjusted p <= 0.01; most significant beta cell gene
+  unit_of_analysis: cells (donor not modelled); 6 non-diabetic and 4 T2D donors
+  method: Kruskal-Wallis on cells grouped by disease status and sex, Bonferroni/BH (alpha 0.01), sex-associated genes removed
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Cell-level statistics on 4 T2D donors.
+- id: segerstolpe2016-C03
+  paper: segerstolpe2016
+  statement: GPD2 and LEPROTL1 are upregulated in beta cells of T2D donors versus non-diabetic donors.
+  quote: several important genes that were upregulated in T2D β cells, e.g., GPD2 and LEPROTL1
+  location: Fig. 6B; Results "Gene Expression Alterations in T2D"
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes:
+  - GPD2
+  - LEPROTL1
+  gene_source: Table S6
+  reported_stat: adjusted p <= 0.01
+  unit_of_analysis: cells (donor not modelled); 6 non-diabetic and 4 T2D donors
+  method: Kruskal-Wallis on cells grouped by disease status and sex, Bonferroni/BH (alpha 0.01), sex-associated genes removed
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Two genes in one claim (same direction); "e.g." means more T2D-up beta genes are in Table S6.
+- id: segerstolpe2016-C04
+  paper: segerstolpe2016
+  statement: WFS1 expression is decreased in alpha cells of T2D donors versus non-diabetic donors.
+  quote: significantly decreased expression of WFS1 in T2D α cells
+  location: Fig. 6B; Table S6; Results "Gene Expression Alterations in T2D"
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: de_gene
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes:
+  - WFS1
+  gene_source: Table S6
+  reported_stat: adjusted p <= 0.01
+  unit_of_analysis: cells (donor not modelled); 6 non-diabetic and 4 T2D donors
+  method: Kruskal-Wallis on cells grouped by disease status and sex, Bonferroni/BH (alpha 0.01), sex-associated genes removed
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Authors say it agrees with Taneera et al. 2012 (bulk islets).
+- id: segerstolpe2016-C05
+  paper: segerstolpe2016
+  statement: Genes of mitochondrial energy metabolism and protein synthesis are downregulated in T2D donors compared with non-diabetic donors in most islet and exocrine cell types.
+  quote: energy metabolism in mitochondria and protein synthesis were significantly downregulated in most cell types
+  location: Fig. 6C; Table S7; Results "Gene Expression Alterations in T2D"
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: de_pathway
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Table S7 (GSEA, one sheet per cell type; gene sets and member genes from MSigDB-type collections)
+  reported_stat: GSEA pre-ranked on difference in median expression, FDR <= 1%
+  unit_of_analysis: cells (ranking from cell-level medians)
+  method: pre-ranked GSEA on healthy vs T2D median difference per cell type (alpha, beta, gamma, delta, acinar, ductal)
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Gene sets are named in Fig. 6C and Table S7, not in the text; member genes must be taken from the gene-set collection used.
+- id: segerstolpe2016-C06
+  paper: segerstolpe2016
+  statement: Genes in apoptosis, diabetic nephropathy and cytokine signalling gene sets are enriched among genes upregulated in cells of T2D donors versus non-diabetic donors.
+  quote: among the genes found upregulated in T2D, we observed, for example, enrichment for apoptosis
+  location: Fig. 6C; Table S7; Results "Gene Expression Alterations in T2D"
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Table S7
+  reported_stat: GSEA FDR <= 1%
+  unit_of_analysis: cells (ranking from cell-level medians)
+  method: pre-ranked GSEA
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Cell types in which each set is significant are in Fig. 6C; not all cell types.
+- id: segerstolpe2016-C07
+  paper: segerstolpe2016
+  statement: Beta cells make up a smaller share of profiled cells in T2D donors than in non-diabetic donors (three of four T2D donors had fewer beta cells).
+  quote: Three out of four T2D donors had lower numbers of β cells
+  location: Fig. S3A; Results "Gene Expression Alterations in T2D"
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: composition
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Table S1 (composition per donor)
+  reported_stat: 3 of 4 T2D donors lower; no test reported
+  unit_of_analysis: donors (descriptive)
+  method: descriptive per-donor counts
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Authors note single-cell dissociation and FACS bias proportions (alpha over-, beta under-represented versus tissue), so composition from this dataset is unreliable.
+- id: segerstolpe2016-C08
+  paper: segerstolpe2016
+  statement: Alpha cells are marked by GCG, LOXL4, DPP4, GC and FAP expression relative to other islet cell types.
+  quote: in α cells we detected known markers such as GCG, LOXL4, DPP4, GC, and FAP
+  location: Fig. 2E; Table S2 (alpha sheet)
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - GCG
+  - LOXL4
+  - DPP4
+  - GC
+  - FAP
+  gene_source: Table S2 (one sheet per cell type)
+  reported_stat: ANOVA, several hundred genes enriched across alpha, beta, gamma, delta, acinar, ductal
+  unit_of_analysis: cells (5 healthy male donors)
+  method: one-way ANOVA on log2 RPKM across cell types, five healthy male donors
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: FAP/GCG co-expression confirmed by RNAscope (Table S3).
+- id: segerstolpe2016-C09
+  paper: segerstolpe2016
+  statement: GPR119 is expressed primarily in alpha cells in human islets.
+  quote: assign the expression of GPR119 primarily to α cells in humans
+  location: Fig. 2E
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - GPR119
+  gene_source: Table S2
+  reported_stat: ''
+  unit_of_analysis: cells (5 healthy male donors)
+  method: one-way ANOVA on log2 RPKM across cell types, five healthy male donors
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Authors contrast with earlier reports placing it in beta cells.
+- id: segerstolpe2016-C10
+  paper: segerstolpe2016
+  statement: Beta cells are marked by INS, IAPP, ADCYAP1, PDX1, MAFA, NKX6-1 and MEG3 expression, with LINC01099 restricted mainly to beta cells.
+  quote: In β cells, we found elevated expression levels of, e.g., INS, IAPP, ADCYAP1, PDX1, MAFA
+  location: Fig. 2D-E, 3B; Table S2 (beta sheet)
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - INS
+  - IAPP
+  - ADCYAP1
+  - PDX1
+  - MAFA
+  - NKX6-1
+  - MEG3
+  - LINC01099
+  gene_source: Table S2 (one sheet per cell type)
+  reported_stat: ''
+  unit_of_analysis: cells (5 healthy male donors)
+  method: one-way ANOVA on log2 RPKM across cell types, five healthy male donors
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: PDX1 and NKX6-1 protein verified by FACS (Fig. S5A).
+- id: segerstolpe2016-C11
+  paper: segerstolpe2016
+  statement: Delta cells express receptors UNC5B, GABRB3, GABRG2, CASR, FFAR4 and KCNJ2 at the highest level or exclusively among islet cell types.
+  quote: many receptors were highest or exclusively expressed in δ cells
+  location: Fig. 2D; Table S2 (delta sheet)
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Delta
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - UNC5B
+  - GABRB3
+  - GABRG2
+  - CASR
+  - FFAR4
+  - KCNJ2
+  gene_source: Table S2 (one sheet per cell type)
+  reported_stat: ''
+  unit_of_analysis: cells (5 healthy male donors)
+  method: one-way ANOVA on log2 RPKM across cell types, five healthy male donors
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: ''
+- id: segerstolpe2016-C12
+  paper: segerstolpe2016
+  statement: The leptin receptor LEPR is expressed prominently in delta cells.
+  quote: pronounced expression of the leptin receptor (LEPR) in δ cells
+  location: Fig. 2E, 2G; Table S3
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Delta
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - LEPR
+  gene_source: Table S2 (one sheet per cell type)
+  reported_stat: ''
+  unit_of_analysis: cells (5 healthy male donors)
+  method: one-way ANOVA on log2 RPKM across cell types, five healthy male donors
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: 'Co-expression of LEPR and SST confirmed by RNAscope on 4 healthy donors (Table S3). Abstract: "delta cells expressed several important receptors".'
+- id: segerstolpe2016-C13
+  paper: segerstolpe2016
+  statement: The ghrelin receptor GHSR is specifically expressed in delta cells.
+  quote: the GHSR was specifically expressed in δ cells
+  location: Fig. 2E
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Delta
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - GHSR
+  gene_source: Table S2 (one sheet per cell type)
+  reported_stat: ''
+  unit_of_analysis: cells (5 healthy male donors)
+  method: one-way ANOVA on log2 RPKM across cell types, five healthy male donors
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: ''
+- id: segerstolpe2016-C14
+  paper: segerstolpe2016
+  statement: Gamma (PP) cells specifically express SERTM1, SPOCK1, ABCC9 and SLITRK6.
+  quote: genes specifically expressed in γ cells, e.g., SERTM1, SPOCK1, ABCC9, and SLITRK6
+  location: Fig. 2D; Table S2 (gamma sheet)
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: PP
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - SERTM1
+  - SPOCK1
+  - ABCC9
+  - SLITRK6
+  gene_source: Table S2 (one sheet per cell type)
+  reported_stat: ''
+  unit_of_analysis: cells (5 healthy male donors)
+  method: one-way ANOVA on log2 RPKM across cell types, five healthy male donors
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: ''
+- id: segerstolpe2016-C15
+  paper: segerstolpe2016
+  statement: Epsilon cells are marked by 39 enriched genes including GHRL, GHRLOS, the receptors NPY1R, OPRK1, PTGER4 and ASGR1, and the enzyme PCSK6.
+  quote: Analysis of these cells allowed us to identify elevated expression of 39 genes
+  location: Fig. 3A; Table S2 (epsilon sheet)
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Epsilon
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - GHRL
+  - GHRLOS
+  - NPY1R
+  - OPRK1
+  - PTGER4
+  - ASGR1
+  - PCSK6
+  - AFF3
+  gene_source: Table S2 (one sheet per cell type)
+  reported_stat: 7 epsilon cells in total
+  unit_of_analysis: cells (7 cells)
+  method: one-way ANOVA on log2 RPKM across cell types, five healthy male donors
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Only seven epsilon cells; AFF3 named elsewhere as specific to epsilon cells.
+- id: segerstolpe2016-C16
+  paper: segerstolpe2016
+  statement: IRX2 is restricted to alpha cells, and ARX is expressed in alpha and gamma (PP) cells.
+  quote: restricted expression of MAFA in β cells and IRX2 in α cells
+  location: Fig. 3B
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type:
+  - Alpha
+  - PP
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - IRX2
+  - ARX
+  gene_source: Fig. 3B (transcription factor heatmap)
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: one-way ANOVA on log2 RPKM across cell types, five healthy male donors
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: MAFA (beta) from the same sentence is covered in the beta marker claim.
+- id: segerstolpe2016-C17
+  paper: segerstolpe2016
+  statement: NKX6-3 is enriched in delta cells, and HHEX is expressed in delta and ductal cells.
+  quote: NKX6-3 was enriched in δ cells
+  location: Fig. 3B
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type:
+  - Delta
+  - Ductal
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - NKX6-3
+  - HHEX
+  gene_source: Fig. 3B
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: one-way ANOVA on log2 RPKM across cell types, five healthy male donors
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: ''
+- id: segerstolpe2016-C18
+  paper: segerstolpe2016
+  statement: MEIS2, ETV1 and ID4 are expressed at significantly higher levels in gamma (PP) cells than in other islet cell types.
+  quote: In γ cells, we observed significantly elevated expression of MEIS2, ETV1, and ID4
+  location: Fig. 3B
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: PP
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - MEIS2
+  - ETV1
+  - ID4
+  gene_source: Fig. 3B
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: one-way ANOVA on log2 RPKM across cell types, five healthy male donors
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: ''
+- id: segerstolpe2016-C19
+  paper: segerstolpe2016
+  statement: Acinar and ductal cells have 332 and 408 significantly enriched genes respectively, and stellate and endothelial cells also have many specific genes.
+  quote: 332 and 408 genes, respectively, for acinar and ductal cells
+  location: Fig. 2C, 3C-D; Table S2
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type:
+  - Acinar
+  - Ductal
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - PRSS1
+  - KRT19
+  gene_source: Table S2 (one sheet per cell type)
+  reported_stat: 332 acinar, 408 ductal enriched genes (ANOVA)
+  unit_of_analysis: cells
+  method: one-way ANOVA on log2 RPKM across cell types, five healthy male donors
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: PRSS1 and KRT19 are the cluster markers used in Fig. 1C.
+- id: segerstolpe2016-C20
+  paper: segerstolpe2016
+  statement: Pancreatic stellate cells form a distinct cluster with high expression of collagen genes, matrix metalloproteinases, TIMP1, FN1, POSTN and ACTA2.
+  quote: high expression of collagen genes, matrix metalloproteinases, TIMP1, FN1, POSTN, and ACTA2
+  location: Fig. 1B, 1D; Table S1
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Stellate
+  cell_state: ''
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between cell types
+  genes:
+  - TIMP1
+  - FN1
+  - POSTN
+  - ACTA2
+  - COL1A2
+  gene_source: Table S1; Table S2 (stellate sheet)
+  reported_stat: n = 54 cells
+  unit_of_analysis: cells
+  method: t-SNE clustering on high-variance genes
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: ''
+- id: segerstolpe2016-C21
+  paper: segerstolpe2016
+  statement: Endothelial cells form a distinct cluster expressing PLVAP, PECAM1, VWF and ANGPT2.
+  quote: endothelial cells (n = 16, expressing PLVAP, CD31/PECAM1, VWF, and ANGPT2)
+  location: Fig. 1B, 1D
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Endothelial
+  cell_state: ''
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between cell types
+  genes:
+  - PLVAP
+  - PECAM1
+  - VWF
+  - ANGPT2
+  gene_source: Table S1
+  reported_stat: n = 16 cells
+  unit_of_analysis: cells
+  method: t-SNE clustering
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: ''
+- id: segerstolpe2016-C22
+  paper: segerstolpe2016
+  statement: Mast cells and antigen-presenting MHC class II cells are present as small clusters, with mast cells expressing TPSB2, TPSD1, TPSAB1 and the MHC class II cells CD74, CD86 and HLA-DPA1, HLA-DPB1,
+    HLA-DRA.
+  quote: mast cells (n = 7, expressing tryptase genes TPSB2, TPSD1, and TPSAB1)
+  location: Fig. 1B, 1D
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type:
+  - Mast cells
+  - Immune (other)
+  cell_state: ''
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between cell types
+  genes:
+  - TPSB2
+  - TPSD1
+  - TPSAB1
+  - CD74
+  - CD86
+  - HLA-DPA1
+  - HLA-DPB1
+  - HLA-DRA
+  gene_source: Table S1
+  reported_stat: 7 mast cells, 5 MHC class II cells
+  unit_of_analysis: cells
+  method: t-SNE clustering
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Tiny clusters; mixed claim kept as one because from the same sentence.
+- id: segerstolpe2016-C23
+  paper: segerstolpe2016
+  statement: A rare subpopulation of proliferating alpha cells exists (12 cells, from healthy and T2D donors), with upregulated TOP2A, MKI67, CENPF, BIRC5 and CDK1.
+  quote: the rare α cells constituted proliferating α cells
+  location: Fig. 4A, S6A, Table S4 (alpha sheet); Results "Subpopulations and Cellular States"
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: proliferating alpha cells
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between cell types
+  genes:
+  - TOP2A
+  - MKI67
+  - CENPF
+  - BIRC5
+  - CDK1
+  gene_source: Table S4 (alpha sheet; 439 upregulated genes)
+  reported_stat: 12 of 886 alpha cells; 439 significantly upregulated genes
+  unit_of_analysis: cells
+  method: t-SNE after empirical-Bayes donor correction, DE between the two clusters
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Only detected after removing donor effects. The 12 cells come from multiple donors.
+- id: segerstolpe2016-C24
+  paper: segerstolpe2016
+  statement: Beta cells split into five clusters with combinatorial expression of RBP4, FFAR4, ID1, ID2 and ID3, with similar INS across clusters.
+  quote: Sub-clustering of β cells revealed five clusters of cells
+  location: Fig. 4B; Table S4 (beta sheet)
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: beta cell clusters 1-5 (RBP4+FFAR4+ clusters 1 and 5; ID1+ID3+ clusters 1-3)
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between cell types
+  genes:
+  - RBP4
+  - FFAR4
+  - ID1
+  - ID2
+  - ID3
+  gene_source: Table S4 (beta sheet)
+  reported_stat: 270 beta cells, 10 donors
+  unit_of_analysis: cells
+  method: t-SNE after donor correction on 50 most variable genes
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Cluster structure from 270 cells; authors give no validation.
+- id: segerstolpe2016-C25
+  paper: segerstolpe2016
+  statement: Acinar cells split into two clusters; cluster 1 expresses inflammatory genes including MHC class II (CD74, HLA-DMA, HLA-DRA, HLA-DRB1) and chemokines, cluster 2 high digestive enzymes (CEL,
+    CELA2A, PTF1A, RBPJL).
+  quote: Cells belonging to cluster 1 were characterized by elevated expression of inflammatory related genes
+  location: Fig. 4C; Table S4 (acinar sheet)
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Acinar
+  cell_state: MHC class II+ inflammatory acinar cluster 1
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between cell types
+  genes:
+  - CD74
+  - HLA-DMA
+  - HLA-DRA
+  - HLA-DRB1
+  - CXCL1
+  - CXCL6
+  - CCL2
+  - CCL20
+  - CX3CL1
+  - IL17C
+  - IL18
+  - STAT1
+  - NFKBIA
+  - CEL
+  - CELA2A
+  - PTF1A
+  - RBPJL
+  gene_source: Table S4 (acinar sheet)
+  reported_stat: 185 acinar cells
+  unit_of_analysis: cells
+  method: t-SNE after donor correction, DE between clusters
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: ''
+- id: segerstolpe2016-C26
+  paper: segerstolpe2016
+  statement: PCSK1N expression correlates positively with donor BMI in all endocrine cell types.
+  quote: showed a strong positive correlation with BMI in all endocrine cell types
+  location: Fig. 5A-B; Table S5
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type:
+  - Alpha
+  - Beta
+  - Delta
+  - PP
+  cell_state: ''
+  claim_type: clinical_association
+  direction: associated_pos
+  comparison: along BMI (healthy male donors)
+  genes:
+  - PCSK1N
+  gene_source: Table S5 (|rho| > 0.5 lists per cell type)
+  reported_stat: Spearman rho, BH FDR 0.01; 5 healthy male donors
+  unit_of_analysis: cells (5 donors)
+  method: per-gene Spearman correlation with donor BMI per cell type
+  testable_with: metadata
+  test_template: pathology_correlation
+  requires: donor BMI
+  notes: Only five donors; cells of a donor share one BMI, so cell-level correlations are donor-confounded.
+- id: segerstolpe2016-C27
+  paper: segerstolpe2016
+  statement: SCG5 expression correlates negatively with donor BMI in all cell types.
+  quote: SCG5 was negatively correlated with BMI in all cell types
+  location: Fig. 5B; Table S5
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: clinical_association
+  direction: associated_neg
+  comparison: along BMI (healthy male donors)
+  genes:
+  - SCG5
+  gene_source: Table S5
+  reported_stat: Spearman rho, BH FDR 0.01; 5 healthy male donors
+  unit_of_analysis: cells (5 donors)
+  method: per-gene Spearman correlation with donor BMI per cell type
+  testable_with: metadata
+  test_template: pathology_correlation
+  requires: donor BMI
+  notes: 'As above: five donors.'
+- id: segerstolpe2016-C28
+  paper: segerstolpe2016
+  statement: PPDPF expression correlates positively with donor BMI in alpha, beta, delta and ductal cells.
+  quote: PPDPF expression in α, β, δ, and ductal cells was positively correlated with BMI
+  location: Fig. 5A; Table S5
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type:
+  - Alpha
+  - Beta
+  - Delta
+  - Ductal
+  cell_state: ''
+  claim_type: clinical_association
+  direction: associated_pos
+  comparison: along BMI (healthy male donors)
+  genes:
+  - PPDPF
+  gene_source: Table S5
+  reported_stat: Spearman rho, BH FDR 0.01; 5 healthy male donors
+  unit_of_analysis: cells (5 donors)
+  method: per-gene Spearman correlation
+  testable_with: metadata
+  test_template: pathology_correlation
+  requires: donor BMI
+  notes: Five donors.
+- id: segerstolpe2016-C29
+  paper: segerstolpe2016
+  statement: CALM2 expression correlates negatively with donor BMI in alpha, beta, gamma, delta and ductal cells.
+  quote: CALM2 was negatively correlated with BMI in endocrine
+  location: Fig. 5A-B; Table S5
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type:
+  - Alpha
+  - Beta
+  - PP
+  - Delta
+  - Ductal
+  cell_state: ''
+  claim_type: clinical_association
+  direction: associated_neg
+  comparison: along BMI (healthy male donors)
+  genes:
+  - CALM2
+  gene_source: Table S5
+  reported_stat: Spearman rho, BH FDR 0.01; 5 healthy male donors
+  unit_of_analysis: cells (5 donors)
+  method: per-gene Spearman correlation
+  testable_with: metadata
+  test_template: pathology_correlation
+  requires: donor BMI
+  notes: Five donors.
+- id: segerstolpe2016-C30
+  paper: segerstolpe2016
+  statement: GLP1R is expressed in beta and delta cells.
+  quote: expressed in β and δ cells (Figure 7A)
+  location: Fig. 7A; FACS Fig. 7C
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type:
+  - Beta
+  - Delta
+  cell_state: ''
+  claim_type: state_existence
+  direction: enriched
+  comparison: within cells / between cell types
+  genes:
+  - GLP1R
+  gene_source: text
+  reported_stat: ''
+  unit_of_analysis: cells
+  method: expression across cell types; FACS and IHC confirmation
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: ''

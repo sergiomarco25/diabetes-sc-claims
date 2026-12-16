@@ -1,0 +1,563 @@
+- id: elgamal2023-C01
+  paper: elgamal2023
+  statement: The share of beta cells among endocrine cells is lower in T1D islets than in non-diabetic islets.
+  quote: decreased proportion of β-cells in islets from donors with type 1 diabetes compared with ND
+  location: Results, Reference Map; Fig. 1E
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: composition
+  direction: down
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: avg ND 0.40 vs T1D 0.18; Wilcoxon P = 6.57e-4; 10 T1D vs 29 ND
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: Wilcoxon rank sum on per-donor proportions of total endocrine cells
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Proportion is beta / (alpha + beta + delta + gamma+epsilon), not of all cells, because islet purity varies in PANC-DB. Beta share not associated with age of onset or disease duration (see separate claim). HPAP donors; ND n=29, T1D n=10, AAb+ n=9, T2D n=17 (as stated in Results); HPAP-019 excluded from proportion analysis (beta-enriched before scRNA-seq).
+- id: elgamal2023-C02
+  paper: elgamal2023
+  statement: The share of beta cells among endocrine cells does not differ significantly between T2D and non-diabetic islets (slight decrease only).
+  quote: slight decrease in β-cells in donors with type 2 diabetes
+  location: Results, Reference Map; Fig. 1E
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: avg ND 0.40 vs T2D 0.376; Wilcoxon P = 0.36; 17 T2D vs 29 ND
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: Wilcoxon rank sum on per-donor proportions of total endocrine cells
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'No-difference claim: authors call the decrease slight and non-significant; Discussion: minimal reduction, limited beta-cell loss in T2D. HPAP donors; ND n=29, T1D n=10, AAb+ n=9, T2D n=17 (as stated in Results); HPAP-019 excluded from proportion analysis (beta-enriched before scRNA-seq).'
+- id: elgamal2023-C03
+  paper: elgamal2023
+  statement: The share of beta cells among endocrine cells does not differ significantly between AAb+ and non-diabetic islets (slight increase only).
+  quote: an increase in type 1 diabetes Aab+
+  location: Results, Reference Map; Fig. 1E
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: AAb+ vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: avg ND 0.40 vs AAb+ 0.45; Wilcoxon P = 0.324; 9 AAb+ vs 29 ND
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: Wilcoxon rank sum on per-donor proportions of total endocrine cells
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: No-difference claim (estimates described as not significant). HPAP donors; ND n=29, T1D n=10, AAb+ n=9, T2D n=17 (as stated in Results); HPAP-019 excluded from proportion analysis (beta-enriched before scRNA-seq).
+- id: elgamal2023-C04
+  paper: elgamal2023
+  statement: The share of alpha cells among endocrine cells is higher in T1D islets than in non-diabetic islets.
+  quote: increased α-cell proportion in type 1 and type 2 diabetes
+  location: Results, Reference Map
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: avg T1D 0.77 vs ND 0.55; no test statistic reported
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: Wilcoxon rank sum on per-donor proportions of total endocrine cells
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Authors attribute it to the relative loss of beta cells; no P value given for alpha proportions (Wilcoxon stated in Methods for beta and alpha). HPAP donors; ND n=29, T1D n=10, AAb+ n=9, T2D n=17 (as stated in Results); HPAP-019 excluded from proportion analysis (beta-enriched before scRNA-seq).
+- id: elgamal2023-C05
+  paper: elgamal2023
+  statement: The share of alpha cells among endocrine cells is higher in T2D islets than in non-diabetic islets.
+  quote: increased α-cell proportion in type 1 and type 2 diabetes
+  location: Results, Reference Map
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: avg T2D 0.58 vs ND 0.55; no test statistic reported
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: Wilcoxon rank sum on per-donor proportions of total endocrine cells
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Difference is small and no P value is reported; authors attribute it to the relative decrease in beta cells. HPAP donors; ND n=29, T1D n=10, AAb+ n=9, T2D n=17 (as stated in Results); HPAP-019 excluded from proportion analysis (beta-enriched before scRNA-seq).
+- id: elgamal2023-C06
+  paper: elgamal2023
+  statement: Beta cells are defined by specific genes including INS, IAPP, MAFA, ADCYAP1, WSCD1, HHATL, SAMD11 and LRRTM3.
+  quote: In addition to canonical markers INS, IAPP, and MAFA
+  location: Results, Reference Map; Supplementary Table 4
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - INS
+  - IAPP
+  - MAFA
+  - ADCYAP1
+  - WSCD1
+  - HHATL
+  - SAMD11
+  - LRRTM3
+  gene_source: Supplementary Table 4 (top 10 markers per cell type); full results in Supplementary Data (isletgenomics.org)
+  reported_stat: one vs rest pseudobulk DESeq2 in ND donors; log2FC > 1, adj P < 0.05
+  unit_of_analysis: donors (pseudobulk of ND donors)
+  method: DESeq2 Wald test, cluster vs remaining clusters in ND donors
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Cell-type marker claim; the same table holds the markers of the other cell types (alpha GCG, delta SST, gamma PPY, acinar REG1A, ductal CFTR, endothelial PLVAP, stellate PDGFRA, macrophage C1QA/B/C, mast KIT/CD69 are only used for annotation in the text).
+- id: elgamal2023-C07
+  paper: elgamal2023
+  statement: Stellate cells split into quiescent and activated states.
+  quote: we identified quiescent and activated states of stellate cells
+  location: Results, Reference Map; Fig. 1A,C; Supplementary Table 5
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Stellate
+  cell_state: quiescent and activated stellate
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: Supplementary Table 5 (subtype markers)
+  reported_stat: clusters compared within ND donors
+  unit_of_analysis: donors (pseudobulk of ND donors)
+  method: DESeq2, cluster vs other clusters of the same cell type
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Markers not named in the text; they are in Supplementary Table 5.
+- id: elgamal2023-C08
+  paper: elgamal2023
+  statement: A MUC5B+ ductal subpopulation exists.
+  quote: a MUC5B+ subpopulation of ductal cells
+  location: Results, Reference Map; Fig. 1A,C; Supplementary Table 5
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: MUC5B+ ductal
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - MUC5B
+  gene_source: Supplementary Table 5 (subtype markers)
+  reported_stat: ''
+  unit_of_analysis: donors (pseudobulk of ND donors)
+  method: DESeq2, cluster vs other clusters of the same cell type
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: ''
+- id: elgamal2023-C09
+  paper: elgamal2023
+  statement: A cycling alpha-cell subpopulation exists.
+  quote: a subpopulation of “cycling” α-cells
+  location: Results, Reference Map; Fig. 1A,C; Supplementary Table 5
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: cycling alpha
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes: []
+  gene_source: Supplementary Table 5 (subtype markers)
+  reported_stat: ''
+  unit_of_analysis: donors (pseudobulk of ND donors)
+  method: DESeq2, cluster vs other clusters of the same cell type
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Cycling alpha cells also carry many T1D DEGs (see T1D claims).
+- id: elgamal2023-C10
+  paper: elgamal2023
+  statement: Epsilon cells are present as a small population within the gamma (PP) cell cluster.
+  quote: We also observed evidence for ε-cells (GHRL) within the γ-cell cluster
+  location: Results, Reference Map; Fig. 1C
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Epsilon
+  cell_state: ''
+  claim_type: state_existence
+  direction: exists
+  comparison: within cells / between clusters
+  genes:
+  - GHRL
+  gene_source: ''
+  reported_stat: no separate epsilon cluster; cluster labelled gamma+epsilon
+  unit_of_analysis: cells
+  method: marker expression (dot plot)
+  testable_with: rna
+  test_template: state_signature
+  requires: ''
+  notes: Epsilon cells could not be separated from PP cells; Discussion states the authors were unable to separate an epsilon population.
+- id: elgamal2023-C11
+  paper: elgamal2023
+  statement: Beta cells have the most DEGs in T1D compared with non-diabetic islets (1,305 of 1,808 DEGs across cell types).
+  quote: We observed the largest changes in β-cells (n = 1,305)
+  location: Results, Changes in Cell Type-Specific Gene Expression; Fig. 2A
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 6 (T1D vs ND DEGs per cell type)
+  reported_stat: 1,808 DEGs at FDR < 0.10; beta 1,305, cycling alpha 260, alpha 35, mast 22, acinar 14; 10 T1D vs 29 ND
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: DESeq2 Wald test on pseudobulk, covariates sex, age, BMI, chemistry, tissue source; BH FDR < 0.10
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Statement is about numbers of DEGs per cell type (depends on cell numbers and thresholds), not a gene-level direction, so it is not tested as such; direction NA is used for a count statement, not a no-difference claim. Counts per cell type are authors-pipeline-specific.
+- id: elgamal2023-C12
+  paper: elgamal2023
+  statement: MHC class I and related genes (HLA-A, HLA-B, B2M, CD74) are upregulated in beta cells in T1D.
+  quote: genes with the largest increases in expression included MHC class I
+  location: Results, Changes in Cell Type-Specific Gene Expression; Fig. 2B,D
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes:
+  - HLA-A
+  - HLA-B
+  - B2M
+  - CD74
+  gene_source: Supplementary Table 6 (T1D vs ND DEGs per cell type)
+  reported_stat: FDR < 0.10; 10 T1D vs 29 ND
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: DESeq2 Wald test on pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Fig. 2D also shows HLA class I genes in the AAb+ group (nominal increase only).
+- id: elgamal2023-C13
+  paper: elgamal2023
+  statement: Antigen processing and presentation, interferon signalling and immune response gene sets are upregulated in T1D beta cells.
+  quote: enriched (FDR <0.10) for antigen processing and presentation, interferon signaling, and immune response
+  location: Results, Changes in Cell Type-Specific Gene Expression; Fig. 2C
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 7 (GO/KEGG/Reactome fgsea results, T1D beta cells)
+  reported_stat: preranked fgsea FDR < 0.10; gene sets <= 500 genes
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: fgsea on genes ranked by -log10 P x effect size, ribosomal genes excluded
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Gene sets are named only as terms in the text; member genes are in the gene-set databases (GO, KEGG, Reactome).
+- id: elgamal2023-C14
+  paper: elgamal2023
+  statement: Metal ion response, tubulin and gap junction activity, oxidative phosphorylation and antioxidant gene sets are downregulated in T1D beta cells.
+  quote: downregulated genes were enriched for metal ion response, tubulin and gap junction activity
+  location: Results, Changes in Cell Type-Specific Gene Expression; Fig. 2C
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: down
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 7 (GO/KEGG/Reactome fgsea results, T1D beta cells)
+  reported_stat: preranked fgsea FDR < 0.10
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: fgsea on genes ranked by -log10 P x effect size
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Same caveat as the upregulated pathway claim.
+- id: elgamal2023-C15
+  paper: elgamal2023
+  statement: Cytokine-response factors (IRF1, IRF2, STAT1, STAT4, NFKB1), BCL6 and the autoantigen GAD1 are upregulated in T1D beta cells.
+  quote: upregulation of cytokine response factors, such as IRF1/2, STAT1/4, and NFKB1
+  location: Results, Changes in Cell Type-Specific Gene Expression; Fig. 2D
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes:
+  - IRF1
+  - IRF2
+  - STAT1
+  - STAT4
+  - NFKB1
+  - BCL6
+  - GAD1
+  gene_source: Supplementary Table 6 (T1D vs ND DEGs per cell type)
+  reported_stat: FDR < 0.10 (** in Fig. 2D); 10 T1D vs 29 ND
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: DESeq2 Wald test on pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: ''
+- id: elgamal2023-C16
+  paper: elgamal2023
+  statement: Few genes are differentially expressed in AAb+ donors compared with non-diabetic donors in any cell type.
+  quote: few genes had significant changes in expression in individuals with type 1 diabetes Aab
+  location: Results, Changes in Cell Type-Specific Gene Expression; Fig. 2A
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: AAb+ vs non-diabetic
+  genes: []
+  gene_source: Fig. 2A counts; per-gene results on isletgenomics.org (not located in a numbered supplementary table in the text)
+  reported_stat: FDR < 0.10; 9 AAb+ vs 29 ND
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: DESeq2 Wald test on pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: 'No-difference claim: few or no significant DEGs, mainly in beta cells; Discussion: no significant changes in AAb+ donors, in contrast to a previous report. Many AAb+ HPAP donors are single GAD+.'
+- id: elgamal2023-C17
+  paper: elgamal2023
+  statement: Cytokine-response factors show little change in beta cells of AAb+ donors, while MHC class I genes are only nominally upregulated.
+  quote: While MHC class I genes were nominally upregulated, we observed little change
+  location: Results, Changes in Cell Type-Specific Gene Expression; Fig. 2D
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: AAb+ vs non-diabetic
+  genes:
+  - HLA-A
+  - HLA-B
+  - IRF1
+  - IRF2
+  - STAT1
+  - STAT4
+  - NFKB1
+  gene_source: Fig. 2D (normalised TPM; * uncorrected P < 0.10)
+  reported_stat: uncorrected P < 0.10 for some HLA class I genes; no FDR-significant change; 9 AAb+ vs 29 ND
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: DESeq2 Wald test on pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: No-difference claim for the cytokine-response factors; MHC class I is described as nominally up only (not FDR-significant).
+- id: elgamal2023-C18
+  paper: elgamal2023
+  statement: T1D beta-cell DEGs map near T1D risk loci (98 DEGs within 1 Mb of a T1D risk locus, including INS, DLK1 and STAT4).
+  quote: 98 map within 1 Mb of a type 1 diabetes risk locus
+  location: Results, Changes in Cell Type-Specific Gene Expression
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: associated_pos
+  comparison: T1D vs non-diabetic
+  genes:
+  - INS
+  - DLK1
+  - STAT4
+  gene_source: Supplementary Table 8 (DEGs within 1 Mb of T1D and T2D fine-mapped credible sets)
+  reported_stat: 98 genes; no enrichment test reported
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: overlap of DEGs with 1 Mb windows around lead variants of fine-mapped credible sets
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Overlap count, not an enrichment statistic; no background comparison, so not testable as genetic enrichment.
+- id: elgamal2023-C19
+  paper: elgamal2023
+  statement: Beta cells carry nearly all T2D DEGs (79 of 84 genes across cell types), with a few in acinar, alpha and endothelial cells.
+  quote: Most of these genes were significant in β-cells (n = 79)
+  location: Results, Changes in Cell Type-Specific Gene Expression; Fig. 3A
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 9 (T2D vs ND DEGs per cell type)
+  reported_stat: 84 DEGs at FDR < 0.10 in any cell type, 79 in beta cells; 17 T2D vs 29 ND
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: DESeq2 Wald test on pseudobulk, covariates sex, age, BMI, chemistry, tissue source; BH FDR < 0.10
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Count statement (see T1D count claim); the abstract reports 1,701 genes with significant changes across all disease states and cell types.
+- id: elgamal2023-C20
+  paper: elgamal2023
+  statement: TSHR, SLC4A4 and TNFRSF11B are upregulated in beta cells in T2D.
+  quote: genes with the largest increase in expression in type 2 diabetes included TSHR
+  location: Results, Changes in Cell Type-Specific Gene Expression; Fig. 3B,D
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes:
+  - TSHR
+  - SLC4A4
+  - TNFRSF11B
+  gene_source: Supplementary Table 9 (T2D vs ND DEGs per cell type)
+  reported_stat: FDR < 0.10 (** in Fig. 3D); 17 T2D vs 29 ND
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: DESeq2 Wald test on pseudobulk
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: ''
+- id: elgamal2023-C21
+  paper: elgamal2023
+  statement: RNA processing, hormone receptor activity and cell growth / growth factor gene sets are upregulated in T2D beta cells.
+  quote: broadly enriched (FDR <0.10) for RNA processing, hormone receptor activity
+  location: Results, Changes in Cell Type-Specific Gene Expression; Fig. 3C
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 10 (GO/KEGG/Reactome fgsea results, T2D beta cells)
+  reported_stat: preranked fgsea FDR < 0.10
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: fgsea on genes ranked by -log10 P x effect size
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Gene sets named only as terms in the text.
+- id: elgamal2023-C22
+  paper: elgamal2023
+  statement: Mitochondrial function (oxidative phosphorylation), amino acid metabolism and antioxidant gene sets are downregulated in T2D beta cells.
+  quote: downregulated genes were enriched for processes related to mitochondrial functions
+  location: Results, Changes in Cell Type-Specific Gene Expression; Fig. 3C
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_pathway
+  direction: down
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 10 (GO/KEGG/Reactome fgsea results, T2D beta cells)
+  reported_stat: preranked fgsea FDR < 0.10
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: fgsea on genes ranked by -log10 P x effect size
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Gene sets named only as terms in the text.
+- id: elgamal2023-C23
+  paper: elgamal2023
+  statement: ASCL1 and other T2D beta-cell DEGs map within 1 Mb of known T2D risk loci, nominating candidate genes at these loci.
+  quote: Several genes altered in type 2 diabetes, such as ASCL1, also map within 1 Mb
+  location: Results, Changes in Cell Type-Specific Gene Expression
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: genetic_enrichment
+  direction: associated_pos
+  comparison: T2D vs non-diabetic
+  genes:
+  - ASCL1
+  gene_source: Supplementary Table 8 (DEGs within 1 Mb of T1D and T2D fine-mapped credible sets)
+  reported_stat: overlap only; no enrichment test
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: overlap of DEGs with 1 Mb windows around lead variants
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Overlap, not an enrichment test; direction of ASCL1 not given in the text.
+- id: elgamal2023-C24
+  paper: elgamal2023
+  statement: Differentially expressed genes in T2D alpha and beta cells show almost no overlap with previous bulk and single-cell studies.
+  quote: almost no overlap in differentially expressed genes in α- and β-cells with the results
+  location: Results, Changes in Cell Type-Specific Gene Expression; Suppl. Fig. 4
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: T2D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table 11 (overlap with previous studies)
+  reported_stat: ASCL1 and PPP1R1A named as consistent across studies
+  unit_of_analysis: donors (pseudobulk or per-donor proportions)
+  method: gene list overlap
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Statement about concordance with other studies; direction NA; ASCL1 and PPP1R1A are described as consistent but their direction is not given in the text.

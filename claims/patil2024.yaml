@@ -1,0 +1,521 @@
+- id: patil2024-C01
+  paper: patil2024
+  statement: Beta cells make up a smaller share of islet cells in T1D donors than in AAb+ or control donors.
+  quote: beta cells were significantly less abundant in T1D donors compared to other donor groups
+  location: Fig. 1D, S1D; Results 'scRNA-seq data in human pancreatic islets'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: composition
+  direction: down
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: '''significantly less abundant'' (test not named in text); 9 T1D, 10 AAb+, 31 control donors (~169,000 cells after QC)'
+  unit_of_analysis: cells (pooled across donors)
+  method: cell-type percentages per donor group (Fig. 1D, S1D)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: HPAP islets; groups pooled without donor-level test named in text. Non-diabetic = CTL (non-diabetic, AAb-negative). Per the quote the
+    AAb+ group is not lower. The same wording applies to T1D vs AAb+.
+- id: patil2024-C02
+  paper: patil2024
+  statement: Ductal cells make up a larger share of islet cells in T1D donors than in AAb+ or control donors.
+  quote: ductal cells were more abundant in tissues collected from T1D donors
+  location: Fig. 1D; Results 'scRNA-seq data in human pancreatic islets'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Ductal
+  cell_state: ''
+  claim_type: composition
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: no test named in text; 9 T1D, 10 AAb+, 31 control donors (~169,000 cells after QC)
+  unit_of_analysis: cells (pooled across donors)
+  method: cell-type percentages per donor group (Fig. 1D)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: Authors attribute this to the difficulty of isolating pure islets from T1D donors.
+- id: patil2024-C03
+  paper: patil2024
+  statement: Acinar cells are evenly distributed across T1D, AAb+ and control donor groups; their share does not differ between groups.
+  quote: The percentage of acinar and alpha cells was evenly distributed across different donor groups
+  location: Fig. 1D; Results 'scRNA-seq data in human pancreatic islets'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Acinar
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: no test named; 9 T1D, 10 AAb+, 31 control donors (~169,000 cells after QC)
+  unit_of_analysis: cells (pooled across donors)
+  method: stacked bar chart of percentages (Fig. 1D)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'No-difference claim: the share of acinar cells does not differ between T1D and non-diabetic donors. Same sentence as the alpha claim;
+    direction NA by design.'
+- id: patil2024-C04
+  paper: patil2024
+  statement: Alpha cells are evenly distributed across T1D, AAb+ and control donor groups; their share does not differ between groups.
+  quote: The percentage of acinar and alpha cells was evenly distributed across different donor groups
+  location: Fig. 1D; Results 'scRNA-seq data in human pancreatic islets'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha
+  cell_state: ''
+  claim_type: composition
+  direction: NA
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: ''
+  reported_stat: no test named; 9 T1D, 10 AAb+, 31 control donors (~169,000 cells after QC)
+  unit_of_analysis: cells (pooled across donors)
+  method: stacked bar chart of percentages (Fig. 1D)
+  testable_with: rna
+  test_template: composition_donor
+  requires: ''
+  notes: 'No-difference claim: the share of alpha cells does not differ between T1D and non-diabetic donors.'
+- id: patil2024-C05
+  paper: patil2024
+  statement: An XGBoost classifier separates single islet cells of T1D donors from those of control donors with about 99% accuracy.
+  quote: averaging ∼99% accuracy, ∼99% sensitivity, and ∼97% specificity
+  location: Fig. 2B; Table S1; Results 'Performance of the machine learning model'
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table S1 (performance), S2 (comparison with SVM and naive Bayes)
+  reported_stat: accuracy ~99%, sensitivity ~99%, specificity ~97% over 100 repetitions (T1D vs AAb+ and T1D vs CTL); SD < 1%
+  unit_of_analysis: cells (random train/test split; not donor-wise)
+  method: XGBoost, 5-fold CV hyperparameter search, 100 random train/test repetitions
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Model performance, not a biological difference. Train and test cells come from the same donors in the main split, so accuracy measures
+    cell-level separability including donor identity; the donor-wise LOOCV (Fig. S8-S11) gave 80-90% (about 72% for beta cells) per cell type.
+    Not re-testable without retraining the authors' classifier.
+- id: patil2024-C06
+  paper: patil2024
+  statement: An XGBoost classifier separates AAb+ single islet cells from control cells less well than T1D from control, about 96% accuracy and
+    88% specificity, reflecting similar transcriptomes.
+  quote: likely reflects the similarity in transcriptional landscapes of single cells from AAb+ and CTL donors
+  location: Fig. 2B; Table S1; Results 'Performance of the machine learning model'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: AAb+ vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table S1
+  reported_stat: accuracy ~96%, specificity ~88% (unannotated all-cell classifier)
+  unit_of_analysis: cells (random train/test split)
+  method: XGBoost, 100 repetitions
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Interpretation of classifier performance (AAb+ cells are close to control cells); not a gene-level statement and not testable without
+    the classifier.
+- id: patil2024-C07
+  paper: patil2024
+  statement: Across annotated cell types, 66 genes are common top-ranked features of the T1D vs control classifiers, a shared T1D signature independent
+    of cell type.
+  quote: 66 genes were common across classifiers of all annotated cell types
+  location: Fig. 3C; Table S21; Results 'Top-ranked genes selected from the machine learning model'
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table S21 (RRA_combined, T1D vs CTL, from Table S3); S3 per cell type
+  reported_stat: 66 shared genes by robust rank aggregation (RRA p < 0.05) across acinar, alpha, beta, ductal and other annotated classifiers;
+    more than 100 unique per cell type
+  unit_of_analysis: cells (classifier features), 100 repetitions
+  method: XGBoost gene selection ranked by RRA across 100 repetitions, then RRA across cell types
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: 'Signature test: the 66 genes (Table S21) can be tested as one gene set. The paper gives no direction of change for these genes, so direction
+    is NA; the gene list is a classifier feature set, not a DE list. Contrast with the paper''s own DE tables, which disagreed (see C09).'
+- id: patil2024-C08
+  paper: patil2024
+  statement: The 66 genes shared across cell-type-specific T1D vs control classifiers are enriched in neutrophil degranulation, the ER-phagosome
+    pathway and pancreatic secretion.
+  quote: were enriched within this set of 66 common genes associated with models
+  location: Fig. 3D; Results 'Top-ranked genes selected from the machine learning model'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: de_pathway
+  direction: NA
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Table S21
+  reported_stat: enrichment on the 66-gene RRA_combined list; no statistic in text
+  unit_of_analysis: genes
+  method: pathway enrichment of the shared gene list
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Pathway terms for a classifier feature set; direction not given. Evidence is the gene list (C07), not independent.
+- id: patil2024-C09
+  paper: patil2024
+  statement: Single-cell DE analysis calls about 11,000 genes different between donor groups whereas donor-level pseudobulk DE calls only about
+    10, so DE approaches do not reliably detect disease-associated genes.
+  quote: Single-cell-based DE analysis reports too many genes to be differentially expressed
+  location: Results 'Top-ranked genes selected from the machine learning model'; Tables S9-S14
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: T1D vs non-diabetic
+  genes: []
+  gene_source: Supplementary Tables S9-S11 (Wilcoxon, cells), S12-S14 (DESeq2 pseudobulk)
+  reported_stat: ~11,000 genes (Wilcoxon, adjusted p < 0.05) vs ~10 genes (DESeq2 pseudobulk); the text does not say which contrast
+  unit_of_analysis: cells (Wilcoxon) and donors (pseudobulk)
+  method: Wilcoxon rank-sum on cells; DESeq2 on per-donor pseudobulk
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: 'A statement about method disagreement. Useful as the paper''s own DEG counts: pseudobulk T1D vs CTL yields about 10 genes with 9 T1D
+    vs 31 control donors. The counts are not attributed to a specific contrast in the text.'
+- id: patil2024-C10
+  paper: patil2024
+  statement: The type 1 diabetes mellitus and antigen processing and presentation pathways, driven by HLA class I genes, are among the top features
+    of beta cell classifiers for T1D vs control and T1D vs AAb+.
+  quote: were found among the highly frequent features of T1D vs. CTL and T1D vs. AAb+
+  location: Fig. 4A-B; Tables S15, S16; Results 'Expression of HLA class I genes in beta cells'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: HLA class I
+  claim_type: de_pathway
+  direction: enriched
+  comparison: T1D vs non-diabetic
+  genes:
+  - HLA-A
+  - HLA-B
+  - HLA-C
+  - HLA-E
+  gene_source: 'Supplementary Tables S15 (T1D vs CTL), S16 (T1D vs AAb+): KEGG on features with selection frequency > 50%'
+  reported_stat: KEGG FDR < 0.05; genes selected in all 100 repetitions
+  unit_of_analysis: cells (classifier features)
+  method: XGBoost selection frequency > 50% over 100 repetitions, KEGG enrichment
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Pathway enrichment of classifier features; the directional version of this finding is the next claim.
+- id: patil2024-C11
+  paper: patil2024
+  statement: HLA class I genes (HLA-A, HLA-B, HLA-C, HLA-E) are upregulated in the few remaining beta cells of T1D donors compared with control
+    donors.
+  quote: HLA class I genes were upregulated within the few remaining beta cells from T1D donors
+  location: Fig. 4F; Results 'Expression of HLA class I genes in beta cells'
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: Beta
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes:
+  - HLA-A
+  - HLA-B
+  - HLA-C
+  - HLA-E
+  gene_source: Fig. 4F (donor-level pseudobulk); Supplementary Tables S9, S12 (DE T1D vs CTL, by cells and pseudobulk)
+  reported_stat: violin plots of donor pseudobulk (each dot a donor); test not named in text; 9 T1D vs 31 control donors
+  unit_of_analysis: donors (pseudobulk counts)
+  method: pseudobulk comparison of HLA class I expression (Fig. 4F)
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Beta cells are very rare in T1D donors (for example HPAP021 and HPAP022 had two beta cells each), so pseudobulk values rest on few cells.
+    Matches prior antibody staining.
+- id: patil2024-C12
+  paper: patil2024
+  statement: HLA class I genes and other top classifier features are higher in T1D than in control donors in an independent confirmatory cohort
+    of 2 T1D and 2 control donors.
+  quote: demonstrated increased expression levels in T1D, but not CTL, organ donors
+  location: Fig. S6A-B; Results 'Expression of HLA class I genes in beta cells'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Alpha; Immune (other); Ductal
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes:
+  - HLA-A
+  - HLA-B
+  - HLA-C
+  - HLA-E
+  gene_source: Supplementary Fig. S6A-B (GSEA of model top features in confirmatory donors)
+  reported_stat: top predicted genes enriched in up-genes of alpha, immune and ductal cells (GSEA); n = 2 T1D vs 2 control donors (clinical details
+    in Table S17)
+  unit_of_analysis: cells / donors (n = 2 per group)
+  method: GSEA of classifier top features in DE of confirmatory cohort
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Confirmatory cohort with two donors per group; very small.
+- id: patil2024-C13
+  paper: patil2024
+  statement: About 10% of cells from AAb+ donors are classified as T1D-like by the T1D vs control classifier, concentrated in specific donors
+    (HPAP092, HPAP107) rather than spread evenly.
+  quote: around 10% of cells were classified as T1D across different cell types
+  location: Fig. 5A; Results 'Prediction of AAb+ cells using classification models'
+  centrality: headline
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: state_enrichment
+  direction: enriched
+  comparison: AAb+ vs non-diabetic
+  genes: []
+  gene_source: Supplementary Tables S3-S8 (classifier gene lists); Fig. 5A
+  reported_stat: ~10% of AAb+ cells with probability > 0.5; 90% predicted non-diabetic; ten AAb+ donors, enrichment in HPAP092 and HPAP107
+  unit_of_analysis: cells; donor-level distribution shown in Fig. 5A
+  method: XGBoost T1D vs CTL annotated classifier applied to AAb+ cells (probability > 0.5)
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Defined by the authors' trained classifier on their own T1D and control donors; cannot be re-run in another dataset without the model.
+    A non-trivial fraction of control cells is also expected to be called T1D-like; the false-positive rate on control cells is not given in the
+    text here (accuracy ~96%).
+- id: patil2024-C14
+  paper: patil2024
+  statement: The HLA class I module score is higher in AAb+ donors than in control donors, similar to T1D donors.
+  quote: similar enrichment of this pathway in AAb+ and T1D donor groups compared to CTL donors
+  location: Fig. S7C; Results 'Prediction of AAb+ cells using classification models'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: AAb+ vs non-diabetic
+  genes:
+  - HLA-A
+  - HLA-B
+  - HLA-C
+  - HLA-E
+  gene_source: Supplementary Fig. S7C (module gene score for HLA class I)
+  reported_stat: no statistic in text; 10 AAb+ vs 31 control donors
+  unit_of_analysis: cells
+  method: module gene score
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Module score over HLA class I genes; expected to be driven by a few AAb+ donors (HPAP092, HPAP107). Same sentence reports T1D vs control;
+    split by group (next claim).
+- id: patil2024-C15
+  paper: patil2024
+  statement: The HLA class I module score is higher in T1D donors than in control donors.
+  quote: similar enrichment of this pathway in AAb+ and T1D donor groups compared to CTL donors
+  location: Fig. S7C; Results 'Prediction of AAb+ cells using classification models'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: de_pathway
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes:
+  - HLA-A
+  - HLA-B
+  - HLA-C
+  - HLA-E
+  gene_source: Supplementary Fig. S7C
+  reported_stat: no statistic in text; 9 T1D vs 31 control donors
+  unit_of_analysis: cells
+  method: module gene score
+  testable_with: rna
+  test_template: geneset_shift
+  requires: ''
+  notes: Split from the AAb+ claim.
+- id: patil2024-C16
+  paper: patil2024
+  statement: AAb+ cells classified as T1D-like (beta and alpha cells, and cells of HPAP092 and HPAP107) express HLA class I genes at levels similar
+    to T1D donors.
+  quote: HLA class I genes were upregulated in those AAb+ cells that were predicted as T1D
+  location: Fig. 5B-D; Results 'Prediction of AAb+ cells using classification models'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Beta; Alpha
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: within AAb+ donors (cells classified T1D-like vs others)
+  genes:
+  - HLA-A
+  - HLA-B
+  - HLA-C
+  - HLA-E
+  gene_source: Fig. 5B-D (average expression)
+  reported_stat: no statistic in text
+  unit_of_analysis: cells
+  method: average expression in classified subsets
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: The subset is defined by the same HLA-heavy classifier, so the result is partly circular. Not re-testable without the classifier.
+- id: patil2024-C17
+  paper: patil2024
+  statement: 'AAb+ donor HPAP092 has cells with T1D-like profiles in every cell type: INS is down and IL32, TNFAIP3 and LMO7 and HLA class II
+    genes are up, like T1D donors.'
+  quote: also observed a down-regulation of the INS gene in AAb+ cells (HPAP092)
+  location: Fig. 6D-F; Results 'Prediction of AAb+ cells using classification models from unannotated cells'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: within AAb+ donors (HPAP092 vs other AAb+ donors)
+  genes:
+  - INS
+  - IL32
+  - TNFAIP3
+  - LMO7
+  - HLA-DPB1
+  gene_source: Fig. 6B-F (selection frequency, average expression)
+  reported_stat: HPAP092, a single-GAD AAb+ donor; no statistic in text
+  unit_of_analysis: cells of one donor
+  method: average expression in classifier-defined subset
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: A single-donor observation; direction NA because it names several genes with opposite signs. Donor HPAP107 has GAD and IA-2 antibodies.
+- id: patil2024-C18
+  paper: patil2024
+  statement: The AAb+ donor HPAP092 is classified as T1D in all annotated cell types in donor-wise leave-one-out cross-validation.
+  quote: the AAb+ donor HPAP092 was classified as T1D across all the annotated cell-type comparisons
+  location: Fig. S8-S11; Results 'Donor-wise classification using the LOOCV strategy'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: other
+  direction: NA
+  comparison: within AAb+ donors (HPAP092 vs other AAb+ donors)
+  genes: []
+  gene_source: Supplementary Fig. S8-S11
+  reported_stat: LOOCV mean accuracy 80-90% per cell type, about 72% for beta cells
+  unit_of_analysis: donors (leave-one-donor-out)
+  method: leave-one-out cross-validation of annotated XGBoost classifiers
+  testable_with: not_testable
+  test_template: not_testable
+  requires: ''
+  notes: Donor-specific classifier output; not testable outside the authors' model.
+- id: patil2024-C19
+  paper: patil2024
+  statement: CXCL8 is selected as a top T1D vs control feature in every training run; apart from IL32 it is the only cytokine so selected.
+  quote: CXCL8 was the only cytokine other than IL32 that was selected across all training instances
+  location: Fig. S12A; Results 'Expression of CXCL8 gene in cell types'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: All
+  cell_state: ''
+  claim_type: de_gene
+  direction: NA
+  comparison: T1D vs non-diabetic
+  genes:
+  - CXCL8
+  - IL32
+  gene_source: Supplementary Fig. S12A
+  reported_stat: selected in all 100 repetitions of the unannotated T1D vs CTL classifier
+  unit_of_analysis: cells (classifier features)
+  method: XGBoost feature selection frequency
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Direction is not given in this sentence; the direction claims for CXCL8 are the next two.
+- id: patil2024-C20
+  paper: patil2024
+  statement: CXCL8 is expressed in a higher percentage of ductal, immune and stellate cells in T1D donors than in control donors (about 55% vs
+    22%), and higher in ductal cells in the confirmatory cohort.
+  quote: the percentage of cells expressing CXCL8 being the highest in T1D
+  location: Fig. S12C-F, S6C; Results 'Expression of CXCL8 gene in cell types'
+  centrality: main
+  modality: scRNA
+  region: islet
+  cell_type: Ductal; Immune (other); Stellate
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: T1D vs non-diabetic
+  genes:
+  - CXCL8
+  gene_source: Supplementary Fig. S12D-E, S6C
+  reported_stat: 'cells expressing CXCL8: ~55% T1D vs ~22% CTL (about 42% AAb+); confirmatory cohort 2 T1D vs 2 control'
+  unit_of_analysis: cells (percent expressing); donor-level expression in S12C,F
+  method: percentage of expressing cells per group; donor-level expression
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: Highlights text says CXCL8 and the Discussion calls it a candidate biomarker. Percentages from Fig. S12D-E. The percentage is cell-level.
+- id: patil2024-C21
+  paper: patil2024
+  statement: CXCL8 is expressed in a higher percentage of ductal, immune and stellate cells in AAb+ donors than in control donors (about 42% vs
+    22%), driven by one donor (HPAP092).
+  quote: CXCL8 was highly expressed only in one AAb+ donor (HPAP092)
+  location: Fig. S12C-F; Results 'Expression of CXCL8 gene in cell types'
+  centrality: secondary
+  modality: scRNA
+  region: islet
+  cell_type: Ductal; Immune (other); Stellate
+  cell_state: ''
+  claim_type: de_gene
+  direction: up
+  comparison: AAb+ vs non-diabetic
+  genes:
+  - CXCL8
+  gene_source: Supplementary Fig. S12C-F
+  reported_stat: 'cells expressing CXCL8: ~42% AAb+ vs ~22% CTL; high in a single donor (HPAP092)'
+  unit_of_analysis: cells (percent expressing); donor-level in S12C,F
+  method: percentage of expressing cells per group
+  testable_with: rna
+  test_template: de_pseudobulk
+  requires: ''
+  notes: The authors state high CXCL8 in only one AAb+ donor, which they classify as T1D-like; a donor-level test is unlikely to support a general
+    AAb+ effect.

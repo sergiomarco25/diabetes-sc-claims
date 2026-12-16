@@ -5,8 +5,8 @@
 [project]
 name = "diabetes-sc-claims"
 title = "Diabetes islet single-cell claims"
-description = "Diabetes islet single-cell claims"
-keywords = []
+description = "Claims of single-cell studies of pancreatic islets in type 1 and type 2 diabetes (human donors; mouse NOD, STZ, db/db and diet models, each apart), each re-tested donor-level across harmonised datasets and rated for certainty."
+keywords = ["type 1 diabetes", "type 2 diabetes", "pancreatic islets", "beta cells", "single-cell", "replication"]
 server_name = "diabetes-sc-claims"
 licence = "CC BY 4.0 (data and text); code Apache-2.0"
 env_prefix = "DIABETES_SC_CLAIMS"
@@ -16,22 +16,29 @@ oktopy = "0.7.0"
 [server]
 # The MCP server's instructions (a file next to this one) and the ids quoted in its tool descriptions
 instructions = "server_instructions.md"
-examples = { claim = "example2024-C01", finding = "F-example", statement = "CS01", gene = "GENE1", cell = "All", region = "multiple", dataset = "example2024", background = "BG-example", paper = "example2024", cell_types = "All", regions = "multiple" }
+examples = { claim = "segerstolpe2016-C01", finding = "F-example", statement = "S-T2D01", gene = "INS", cell = "Beta", region = "islet", dataset = "segerstolpe2016", background = "BG-example", paper = "segerstolpe2016", cell_types = "Beta, Alpha", regions = "islet" }
 
 [claims]
 # Papers whose claims were made on another paper's cohort: paper id -> dataset id
 paper_to_dataset = {}
 # How the store describes samples and claims of this field (oktopy.build_store)
-sample_type = "post-mortem tissue"
+sample_type = "isolated islets or pancreas of organ donors (human); islets of mice"
 heritability_label = "genetic risk"
 stage_available_column = "stage_available"
 staging_field = "staging"
 
 [rating]
+# Verdicts from the support score and its leave-one-dataset-out range (as lung since 2026-12-11; oktopy 0.7)
+scheme = "score"
 # Test templates of each rating family (claims/RATING.md section 2)
 effect_templates = ["composition_clr", "composition_labels", "composition_clr_sex", "sex_pathology_shift", "de_genes",
-                    "geneset_shift", "state_genes_shift", "trajectory_genes", "communication_genes"]
-pattern_templates = ["state_existence", "gwas_magma_specificity", "gwas_magma", "familial_overlap"]
+                    "geneset_shift", "state_genes_shift", "trajectory_genes", "communication_genes",
+                    "design_share", "design_composition_distance", "design_neighbours", "design_measure_association",
+                    "design_pseudotime_trend", "design_pseudotime_order", "design_path_order", "design_path_trend",
+                    "design_path_gene_order", "design_donor_gene_correlation", "design_cell_gene_correlation",
+                    "design_class_ranking", "design_coexpression", "design_state_versus", "design_majority"]
+pattern_templates = ["state_existence", "gwas_magma_specificity", "gwas_magma", "familial_overlap",
+                     "design_existence_in_group", "design_classifier"]
 # Datasets of sorted nuclei or cells, whose composition is not tissue composition
 enriched_sort = []
 # Datasets that may share donors: dataset -> other datasets (a caveat on the rating, not merged)
@@ -58,21 +65,46 @@ min_score_genes = 2
 # sex = { column = "sex", contrast = "case_vs_control" }
 # Fields mixing species: test a claim only in datasets of its species (claims/claim_species.tsv claim_id/species, else
 # the paper's species in inventory/papers.tsv; datasets: species column of inventory/datasets.tsv). Default false.
-# match_species = true
+match_species = true
 # Claims about subpopulations (states under the broad classes): tested on state labels (config/states.toml, author
 # labels or labels transferred from other datasets; claims/state_claims.tsv). Default false.
 # states = true
 # With match_species: test each claim also in the other species' datasets, on a counterpart comparison. Context only:
 # never in the rating (results/tests/species/, store table claim_dataset_species; docs/groups.md).
-# [tests.cross_species]
-# contrasts = { case_vs_control = "model_vs_control", model_vs_control = "case_vs_control" }
+[tests.cross_species]
+# Context only, never in the rating (as lung, oktopy 0.6.0): each human claim is also tested in every mouse model the
+# data hold, each kept apart, and each mouse model's claims in the human disease it models. Genes by one-to-one
+# orthologue (MGI HOM_MouseHumanSequence.rpt). T1D maps to NOD (autoimmune) and STZ (beta-cell loss); T2D to db/db,
+# ob/ob, HFD and STZ (decision 2026-12-16, default for review).
+orthology = "raw/orthology/mgi/HOM_MouseHumanSequence.rpt"
+contrasts = { T1D_vs_control = ["NOD_vs_control", "STZ_vs_control"], AAb_vs_control = ["NOD_vs_control"], T2D_vs_control = ["dbdb_vs_control", "obob_vs_control", "HFD_vs_control", "STZ_vs_control"], NOD_vs_control = "T1D_vs_control", STZ_vs_control = ["T1D_vs_control", "T2D_vs_control"], dbdb_vs_control = "T2D_vs_control", obob_vs_control = "T2D_vs_control", HFD_vs_control = "T2D_vs_control" }
 
 # Each claim's result per group of datasets and whether the groups differ (oktopy.groups, docs/groups.md); off when
 # absent. name = column of inventory/datasets.tsv; "region" = the regions each test used.
-# [groups]
-# by = { species = "species", tissue = "region", assay = "modality" }
-# [groups.labels.assay]
-# "Xenium|CosMx" = "imaging panel"
+[groups]
+# Each claim's result per group of datasets (context only). Diseases and mouse models are kept apart (2026-12-16):
+# "model" is the dataset's disease group or mouse model, "comparison" the comparison of each test.
+by = { species = "species", model = "model", comparison = "contrast", assay = "modality" }
+
+[groups.labels.comparison]
+"T2D_vs_preT2D" = "human: T2D versus prediabetes"
+"preT2D" = "human: prediabetes"
+"T1D" = "human: type 1 diabetes"
+"AAb" = "human: autoantibody-positive"
+"T2D" = "human: type 2 diabetes"
+"hba1c" = "human: HbA1c gradient"
+"NOD" = "mouse: NOD"
+"STZ" = "mouse: streptozotocin"
+"dbdb" = "mouse: db/db"
+"obob" = "mouse: ob/ob"
+"HFD" = "mouse: high-fat diet"
+"within" = "within cases"
+
+[groups.labels.assay]
+"Smart|C1|Fluidigm|CEL" = "scRNA, full length"
+"multiome" = "multiome"
+"snRNA" = "snRNA"
+"sc" = "scRNA"
 
 [atlas]
 # The atlas page (oktopy atlas -> reports/atlas.html); every key is optional (oktopy.atlas):
@@ -85,18 +117,20 @@ disease = ""
 [paths]
 # Large files (raw/, harmonised/, results/) live under work; keep them out of git (.gitignore)
 data_root = "data"
-work = "{data_root}"
+work = "{data_root}/diabetes_sc_claims"  # data: a link to the group data area (as lung and AD); the home quota is too small for data
 
 [envs]
 # A separate Python for steps run by another interpreter (release re-rating), and an R environment folder whose
 # bin/Rscript has edgeR and data.table (empty: Rscript on PATH)
 python = ""
-r_env = ""
+r_env = "~/.local/share/mamba/envs/mast_rev"
 
 [pipeline]
 # Datasets the pipeline builds and tests, one loader each: src/dbclaims/build/<dataset>.py
 loaders = "dbclaims.build"
-datasets = []
+datasets = ["bandesh2026", "segerstolpe2016", "lawlor2017", "camunassoler2020", "wang2023", "fang2019", "fasolino2022", "melton2025",
+            "mia_nod", "mia_stz", "mia_dbdb", "hfd2026", "chen2020stz"]
+# Mouse Islet Atlas (hrovatin2023) split into one dataset per model (mia_*): never pooled
 # Memory of per-dataset jobs on a cluster (workflow/Snakefile): default and per dataset
 default_mem_gb = 64
 mem_gb = {}
