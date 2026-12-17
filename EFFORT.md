@@ -53,6 +53,16 @@
   added. Still untestable: single-gene cell-type specificity claims (oktopy 0.7.0 has no class-specificity test;
   ~15 claims) and pooled-model contrasts; listed in claims/signatures/*_unresolved.tsv.
 
+- Drug candidates (2026-12-17, step 10): the T2D ranking is not usable as it stands. 21 drugs tie at score 1.00 and
+  SCN3A alone carries 41 of the top 60 (sodium-channel blockers: phenytoin, procaine, quinidine...), because a single
+  supported, high-certainty survey gene already reaches the maximum item weight. This is oktopy's known score
+  saturation, left open at the 0.10.0 release. The T1D list, which has no survey findings behind it, spreads out
+  normally (top score 0.41) and is led by DPP4 inhibitors, a real diabetes drug class. Read `targets.tsv` (genes that
+  hold, with directions) rather than `candidates.tsv` until the score is reworked.
+- Europe PMC rate-limits the repurpose lookups: a run makes a few hundred requests and the service drops out after
+  three failures in a row, so the paper counts fill over several runs (three passes here; everything fetched is
+  cached). Without a count a drug keeps the highest novelty factor, which flatters well-studied drugs.
+
 ## Steps
 | Date | Step | Wall time | Code | What changed |
 |---|---|---|---|---|
@@ -63,3 +73,4 @@
 | 2026-12-16 | 7 Pipeline: pseudobulk to atlas (`scripts/run_pipeline.sh`, jobs dsc_pipe1, dsc_pipe2) | 2 h 25 min, then 47 min from contexts-data | 0 | The store step failed: camunassoler2020, wang2023, lawlor2017 and segerstolpe2016 wrote modality/region/cell_type as YAML lists; flattened to the house form "A; B" (contexts changed in spacing only) and re-run from contexts-data. 364 claims, 12 datasets, 4082 claim x dataset tests, reports/atlas.html. No claims/vocab/ yet (as in AD and lung): every claim logs "not in vocabulary" and the store has no ontology ids |
 | 2026-12-16 | 8 Signatures for Fasolino, Hrovatin, Lawlor, Segerstolpe; re-run from contexts-data (dsc_pipe3) | ~1 h curation + 50 min run | ~330 lines (4 scripts, _common.py) | Untested 235 -> 207; 28 claims gained a verdict (6 Supported, 9 Likely supported, 7 Inconclusive, 2 Likely not, 1 Partly supported, ...); no other verdict changed |
 | 2026-12-17 | 9 oktopy 0.10.0: pin, rating, celltypes, survey, timeline, translation, manuscripts; story (claims/synthesis.yaml, claims/narrative.md); cell-class review of wang2023, hfd2026, fang2019 and re-run from pseudobulk (jobs dsc_010, dsc_relA, dsc_relB) | ~2 h | ~520 lines (story), 7 + 5 review rows | Ratings under 0.10 identical to 0.7 (only the untested_category column added). Relabel: 14 claims changed (7 Inconclusive -> Likely supported, lawlor2017-C23 -> Likely not, segerstolpe2016-C15 -> Untested, 5 certainty changes); Untested 208. 52 statements, 0 synthesis errors. `oktopy manuscripts --fetch` crashes in 0.10.0 when a full text fails after the first paper (index.tsv columns from the first row): run through scripts/fetch_manuscripts.py; to fix in oktopy. Not run: repurpose (needs the disease ids: T1D and T2D are separate), multiverse |
+| 2026-12-17 | 10 Drug candidates, type 1 and type 2 apart (`scripts/repurpose_by_disease.py`) | ~1 h 30 min (three passes: Europe PMC kept cutting out) | ~110 lines | `oktopy repurpose` filters its targets by organism only, so one run would pool T1D and T2D evidence. The script copies the store, deletes the other disease's human claims and synthesis statements (contrasts `within` and `not_available` stay in both), filters the survey findings and runs the step per disease. T2D: 303 claims, 76 findings, 219 targets, 380 candidates, 46/582 of the disease's own drugs recovered. T1D: 258 claims, no usable findings, 81 targets, 232 candidates. Atlas built with OKTOPY_REPURPOSE_DIR pointed at results/repurpose_t2d; both lists stay owner-only |
