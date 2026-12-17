@@ -1,0 +1,4 @@
+claim_id	term	reason
+fasolino2022-C07	Hybrid population	a population defined by co-expressed hormones (doublet-like); no marker table, and a hormone co-expression test is not one of the re-test templates
+fasolino2022-C20	fewer DEGs in AAb+ than T1D ductal-2	a comparison of DEG counts between two contrasts; a direction re-test of the genes would not test it
+fasolino2022-C29	MHC class II in immune, endothelial and ductal cells	a cell-type specificity claim; oktopy 0.7.0 has no class-specificity test

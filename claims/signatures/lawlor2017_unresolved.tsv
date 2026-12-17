@@ -1,0 +1,7 @@
+claim_id	term	reason
+lawlor2017-C08	KEGG pathways enriched in beta cells	pathway specificity to one cell type; no KEGG library here and oktopy 0.7.0 has no class-specificity test
+lawlor2017-C10	single-gene cell-type expression	a single-gene cell-type specificity claim; oktopy 0.7.0 has no class-specificity test
+lawlor2017-C11	single-gene cell-type expression	a single-gene cell-type specificity claim; oktopy 0.7.0 has no class-specificity test
+lawlor2017-C12	single-gene cell-type expression	a single-gene cell-type specificity claim; oktopy 0.7.0 has no class-specificity test
+lawlor2017-C13	single-gene cell-type expression	a single-gene cell-type specificity claim; oktopy 0.7.0 has no class-specificity test
+lawlor2017-C16	no ST8SIA1/CD9 or Fltp beta subtypes	absence of previously reported subtypes; the reported genes are short lists from other studies

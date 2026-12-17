@@ -1,0 +1,8 @@
+claim_id	term	reason
+segerstolpe2016-C09	single-gene cell-type expression	a single-gene cell-type specificity claim; oktopy 0.7.0 has no class-specificity test
+segerstolpe2016-C12	single-gene cell-type expression	a single-gene cell-type specificity claim; oktopy 0.7.0 has no class-specificity test
+segerstolpe2016-C13	single-gene cell-type expression	a single-gene cell-type specificity claim; oktopy 0.7.0 has no class-specificity test
+segerstolpe2016-C16	single-gene cell-type expression	a single-gene cell-type specificity claim; oktopy 0.7.0 has no class-specificity test
+segerstolpe2016-C17	single-gene cell-type expression	a single-gene cell-type specificity claim; oktopy 0.7.0 has no class-specificity test
+segerstolpe2016-C30	single-gene cell-type expression	a single-gene cell-type specificity claim; oktopy 0.7.0 has no class-specificity test
+segerstolpe2016-C19	acinar and ductal enriched genes	two cell types in one claim; a state test over both classes together would mix their lineage genes

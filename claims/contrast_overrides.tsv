@@ -1,2 +1,6 @@
 claim_id	contrast	note
 hrovatin2023-C56	not_available	pools T1D and T2D models; no pooled contrast in the data (2026-12-16)
+hrovatin2023-C17	dbdb_vs_control	comparison names db/db vs db/+ control only; the contexts rule missed the spelling (2026-12-16)
+hrovatin2023-C18	STZ_vs_control	comparison names mSTZ vs control only (2026-12-16)
+hrovatin2023-C19	NOD_vs_control	comparison names NOD vs control only; null claim (2026-12-16)
+hrovatin2023-C20	STZ_vs_control	comparison names mSTZ vs control only (2026-12-16)

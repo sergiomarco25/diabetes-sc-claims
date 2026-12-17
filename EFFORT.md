@@ -31,8 +31,22 @@
 - PMC refused scripted supplement downloads (segerstolpe2016 hung at 0 bytes); not worked around. Springer-hosted
   supplements (Bandesh 2026, Hrovatin 2023) were downloaded from the publisher.
 - hrovatin2023-C56 pools T1D and T2D models: not_available (claims/contrast_overrides.tsv).
+- Untested after the first full run (235 of 364, checked 2026-12-16): 90 have no signature genes (DE, pathway and
+  module claims that name no genes; only Bandesh 2026 has curated lists); 42 lack units in the class/contrast (27
+  Zakharov 2020 immune claims: mia_nod is CD45-depleted and labels all immune cells "immune"; Zakharov's own data are
+  pooled libraries with no control strain; mia_stz has 1 vs 1 and mia_dbdb 2 vs 2 samples); 33 state claims have too
+  few marker genes detected (mostly the genes named in Lawlor and Segerstolpe claims); ~70 are untestable by design
+  (chromatin without ATAC tests, no genetic test configured, not_testable/not_available). Elgamal 2023 and Patil 2024
+  (HPAP, registration) and Wang 2016 / Xin 2016 (CPM/RPKM only, no counts) have no loaded dataset.
 - Signatures: Bandesh 2026 Dataset EV7 beta cells, FDR<0.05 and FC>=1.5 (316 up, 195 down, as the paper reports);
   other papers' gene claims use the genes named in the claims for now.
+- Signatures curated 2026-12-16 (step 8): Fasolino 2022 (Springer; per-cell DE lists cut at FDR<0.05 and |logFC|>=1,
+  because per-cell tests make 2,000-10,000 genes significant), Hrovatin 2023 (S3, S4, S5, S7, S10), Lawlor 2017 S7 and
+  Segerstolpe 2016 S2 (Europe PMC supplementaryFiles; PMC itself still refuses). Pathways the papers name without a
+  gene table use MSigDB Hallmark v2024.1 (copied from the PD field to raw/genesets/). Human T1D/T2D sets scored in
+  mouse models match by symbol, case-insensitively. hrovatin2023-C17..C20 name one model each: contrast overrides
+  added. Still untestable: single-gene cell-type specificity claims (oktopy 0.7.0 has no class-specificity test;
+  ~15 claims) and pooled-model contrasts; listed in claims/signatures/*_unresolved.tsv.
 
 ## Steps
 | Date | Step | Wall time | Code | What changed |
@@ -42,3 +56,4 @@
 | 2026-12-16 | 5 Loaders and harmonisation (batch jobs) | ~3 h | ~900 lines (12 loaders) | src/dbclaims/build/; 12 harmonised datasets |
 | 2026-12-16 | 6 Signatures: Bandesh 2026 EV7 | 15 min | 45 lines | claims/signatures/bandesh2026.tsv (511 genes) |
 | 2026-12-16 | 7 Pipeline: pseudobulk to atlas (`scripts/run_pipeline.sh`, jobs dsc_pipe1, dsc_pipe2) | 2 h 25 min, then 47 min from contexts-data | 0 | The store step failed: camunassoler2020, wang2023, lawlor2017 and segerstolpe2016 wrote modality/region/cell_type as YAML lists; flattened to the house form "A; B" (contexts changed in spacing only) and re-run from contexts-data. 364 claims, 12 datasets, 4082 claim x dataset tests, reports/atlas.html. No claims/vocab/ yet (as in AD and lung): every claim logs "not in vocabulary" and the store has no ontology ids |
+| 2026-12-16 | 8 Signatures for Fasolino, Hrovatin, Lawlor, Segerstolpe; re-run from contexts-data (dsc_pipe3) | ~1 h curation + 50 min run | ~330 lines (4 scripts, _common.py) | Untested 235 -> 207; 28 claims gained a verdict (6 Supported, 9 Likely supported, 7 Inconclusive, 2 Likely not, 1 Partly supported, ...); no other verdict changed |

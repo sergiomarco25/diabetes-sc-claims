@@ -1,0 +1,24 @@
+claim_id	term	reason
+hrovatin2023-C07	Spock3 in delta cells	a single-gene cell-type specificity claim; oktopy 0.7.0 has no class-specificity test
+hrovatin2023-C16	stronger in NOD than in db/db and mSTZ	a comparison between models; a direction re-test in each model would not test it
+hrovatin2023-C21	stronger in NOD than in db/db and mSTZ	a comparison between models; a direction re-test in each model would not test it
+hrovatin2023-C24	cross-dataset translation, state structure, co-localisation or DEG overlap	not a gene-direction or state-existence claim, or the contrast is not available
+hrovatin2023-C25	cross-dataset translation, state structure, co-localisation or DEG overlap	not a gene-direction or state-existence claim, or the contrast is not available
+hrovatin2023-C28	cross-dataset translation, state structure, co-localisation or DEG overlap	not a gene-direction or state-existence claim, or the contrast is not available
+hrovatin2023-C30	cross-dataset translation, state structure, co-localisation or DEG overlap	not a gene-direction or state-existence claim, or the contrast is not available
+hrovatin2023-C32	cross-dataset translation, state structure, co-localisation or DEG overlap	not a gene-direction or state-existence claim, or the contrast is not available
+hrovatin2023-C34	cross-dataset translation, state structure, co-localisation or DEG overlap	not a gene-direction or state-existence claim, or the contrast is not available
+hrovatin2023-C35	cross-dataset translation, state structure, co-localisation or DEG overlap	not a gene-direction or state-existence claim, or the contrast is not available
+hrovatin2023-C36	cross-dataset translation, state structure, co-localisation or DEG overlap	not a gene-direction or state-existence claim, or the contrast is not available
+hrovatin2023-C55	cross-dataset translation, state structure, co-localisation or DEG overlap	not a gene-direction or state-existence claim, or the contrast is not available
+hrovatin2023-C56	cross-dataset translation, state structure, co-localisation or DEG overlap	not a gene-direction or state-existence claim, or the contrast is not available
+hrovatin2023-C57	cross-dataset translation, state structure, co-localisation or DEG overlap	not a gene-direction or state-existence claim, or the contrast is not available
+hrovatin2023-C29	pooled-model or sex DE groups	the claim's contrast is not available (pooled db/db + mSTZ, NOD and T2D models pooled, or aged sex); a gene list would not be tested
+hrovatin2023-C33	pooled-model or sex DE groups	the claim's contrast is not available (pooled db/db + mSTZ, NOD and T2D models pooled, or aged sex); a gene list would not be tested
+hrovatin2023-C37	pooled-model or sex DE groups	the claim's contrast is not available (pooled db/db + mSTZ, NOD and T2D models pooled, or aged sex); a gene list would not be tested
+hrovatin2023-C38	pooled-model or sex DE groups	the claim's contrast is not available (pooled db/db + mSTZ, NOD and T2D models pooled, or aged sex); a gene list would not be tested
+hrovatin2023-C46	pooled-model or sex DE groups	the claim's contrast is not available (pooled db/db + mSTZ, NOD and T2D models pooled, or aged sex); a gene list would not be tested
+hrovatin2023-C58	pooled-model or sex DE groups	the claim's contrast is not available (pooled db/db + mSTZ, NOD and T2D models pooled, or aged sex); a gene list would not be tested
+hrovatin2023-C60	pooled-model or sex DE groups	the claim's contrast is not available (pooled db/db + mSTZ, NOD and T2D models pooled, or aged sex); a gene list would not be tested
+hrovatin2023-C61	pooled-model or sex DE groups	the claim's contrast is not available (pooled db/db + mSTZ, NOD and T2D models pooled, or aged sex); a gene list would not be tested
+hrovatin2023-C62	pooled-model or sex DE groups	the claim's contrast is not available (pooled db/db + mSTZ, NOD and T2D models pooled, or aged sex); a gene list would not be tested

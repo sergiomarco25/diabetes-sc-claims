@@ -147,10 +147,10 @@ hrovatin2023-C13	hrovatin2023	hrovatin2023		Beta		STZ_vs_control	down	de_gene	de
 hrovatin2023-C14	hrovatin2023	hrovatin2023		Beta		dbdb_vs_control	down	de_gene	de_pseudobulk	no dataset	db/db vs control (db/+)	False
 hrovatin2023-C15	hrovatin2023	hrovatin2023		Beta		NOD_vs_control	up	de_gene	de_pseudobulk	no dataset	NOD vs control (diabetic 14-16 wk vs healthy 8 wk NOD)	False
 hrovatin2023-C16	hrovatin2023	hrovatin2023		Beta		not_available	up	de_pathway	geneset_shift	no dataset	NOD vs control (human T1D gene sets scored in mouse beta cells)	False
-hrovatin2023-C17	hrovatin2023	hrovatin2023		Beta		not_available	up	de_pathway	geneset_shift	no dataset	db/db vs control (db/+) (human T2D gene sets scored in mouse beta cells)	False
-hrovatin2023-C18	hrovatin2023	hrovatin2023		Beta		not_available	up	de_pathway	geneset_shift	no dataset	STZ vs control (human T2D gene sets scored in mouse beta cells)	False
-hrovatin2023-C19	hrovatin2023	hrovatin2023		Beta		not_available	NA	de_pathway	geneset_shift	no dataset	NOD vs control (human T2D gene sets scored in mouse beta cells)	False
-hrovatin2023-C20	hrovatin2023	hrovatin2023		Beta		not_available	NA	de_pathway	geneset_shift	no dataset	STZ vs control (human T1D gene sets scored in mouse beta cells)	False
+hrovatin2023-C17	hrovatin2023	hrovatin2023		Beta		dbdb_vs_control	up	de_pathway	geneset_shift	no dataset	db/db vs control (db/+) (human T2D gene sets scored in mouse beta cells)	False
+hrovatin2023-C18	hrovatin2023	hrovatin2023		Beta		STZ_vs_control	up	de_pathway	geneset_shift	no dataset	STZ vs control (human T2D gene sets scored in mouse beta cells)	False
+hrovatin2023-C19	hrovatin2023	hrovatin2023		Beta		NOD_vs_control	NA	de_pathway	geneset_shift	no dataset	NOD vs control (human T2D gene sets scored in mouse beta cells)	False
+hrovatin2023-C20	hrovatin2023	hrovatin2023		Beta		STZ_vs_control	NA	de_pathway	geneset_shift	no dataset	STZ vs control (human T1D gene sets scored in mouse beta cells)	False
 hrovatin2023-C21	hrovatin2023	hrovatin2023		Beta		NOD_vs_control	associated_pos	de_pathway	geneset_shift	no dataset	STZ vs control, concordance with db/db vs control and human T2D vs non-diabetic (versus NOD vs control and human T1D vs non-diabetic)	False
 hrovatin2023-C22	hrovatin2023	hrovatin2023		Beta		T1D_vs_control	up	de_gene	de_pseudobulk	no dataset	T1D vs non-diabetic (human beta cells, one-vs-rest)	False
 hrovatin2023-C23	hrovatin2023	hrovatin2023		Beta		not_available	up	de_gene	de_pseudobulk	no dataset	immature (age 18 y or younger) vs adult non-diabetic (human beta cells)	False
