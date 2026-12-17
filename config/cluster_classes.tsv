@@ -1,0 +1,20 @@
+# Reviewed cell classes of marker-clustered datasets (Leiden clusters from `oktopy harmonise`, author_cell_type = leiden_*),
+# applied by scripts/apply_cluster_classes.py over the class oktopy.harmonise.label_clusters gave (marker_class).
+# Reviewed 2026-12-17 from the share of each cluster's cells detecting the class markers and transcription factors
+# (Ins1/2, Mafa, Gcg, Arx, Sst, Hhex, Ppy, Ghrl, Cpa1, Prss2, Ptf1a, Krt19, Sox9, Pecam1, Plvap, Col1a1, Pdgfrb, Ptprc,
+# Cd74, C1qa, Cd3e, Cd79a; human forms for fang2019; script data/.../jobs/cluster_markers.py). Hormone transcripts are
+# detected in nearly every cell of these islet preparations (ambient RNA), so the class follows the transcription
+# factors and non-hormone markers.
+dataset	cluster	class	evidence	n_cells	marker_class
+hfd2026	leiden_0	Beta	Ins1/Ins2/Iapp in all cells; Ptf1a 0.00 and Cpa1 0.27 (true acinar leiden_1: Ptf1a 0.19, Cpa1 0.96); acinar transcripts ambient	8544	Acinar
+hfd2026	leiden_8	Beta	Ptf1a 0.01; Cpa1 0.62 and Prss2 0.87 ambient or doublets; Mafa 0.29 as other beta clusters	9131	Acinar
+hfd2026	leiden_25	Beta	Ptf1a 0.00, Cpa1 0.09; Mafa 0.19	1787	Acinar
+hfd2026	leiden_10	Beta	Hhex 0.01 (true delta leiden_19: 0.43), Arx 0.01; every hormone detected in all cells; Mafa 0.30	5325	Delta
+hfd2026	leiden_12	Beta	Hhex 0.02, Arx 0.02; every hormone detected in all cells; Mafa 0.28	5275	Delta
+hfd2026	leiden_20	Beta	Hhex 0.02, Arx 0.02; every hormone detected in all cells; Mafa 0.30	5969	Delta
+fang2019	leiden_5	Endocrine (other)	GHRL in 6% of cells (not epsilon); GCG 0.84, ARX 0.08, INS 0.63: low-quality endocrine cells of no clear class; 2% of cells is far above the epsilon share	354	Epsilon
+wang2023	leiden_20	Unknown	INS 0.98, GCG 0.98 and SST 0.92 in the same nuclei, PRSS1 0.36, PTF1A 0.01: multiplets, not acinar	3068	Acinar
+wang2023	leiden_7	Unknown	INS 0.98 with IAPP/MAFA as beta clusters, and GCG 0.93 with ARX 0.18 as alpha clusters: beta-alpha multiplets; PPY 0.03	3220	PP
+wang2023	leiden_1	Endocrine (other)	PPY 0.04 (true PP leiden_16: 0.77); no transcription factor of any endocrine class above background	3191	PP
+wang2023	leiden_14	Endocrine (other)	PPY 0.03; no transcription factor of any endocrine class above background	1988	PP
+wang2023	leiden_19	Alpha	GCG 0.88 and ARX 0.15 as the alpha clusters; PPY 0.06	673	PP

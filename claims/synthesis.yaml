@@ -1,0 +1,317 @@
+# Synthesis statements (oktopy docs/synthesis.md): each groups published claims that assert one biological conclusion;
+# the engine rates it from its members' verdicts (synthesis rules 1.0) and fills every number. Strata are set in
+# config/project.toml [synthesis]: human T1D and human T2D are kept apart, and each mouse model (NOD, STZ, db/db, HFD)
+# is its own stratum, never pooled with another or with human. Claims with other contrasts (cell identity, subtypes,
+# cross-model comparisons) fall into the across section. No curated verdicts. Drafted 2026-12-17.
+statements:
+# ------------------------------------------------------------------ human type 1 diabetes
+- id: S-T1D01
+  statement: In human T1D, beta cells make up a smaller share of islet or endocrine cells than in non-diabetic donors
+  short: beta-cell loss (T1D)
+  supporting: [elgamal2023-C01, fasolino2022-C01, patil2024-C01]
+  note: Beta-cell destruction in T1D is known from histology; the single-cell shares reproduce it in donor-level tests.
+- id: S-T1D02
+  statement: Ductal cells make up a larger share of islet preparations from T1D donors
+  short: more ductal cells (T1D)
+  supporting: [camunassoler2020-C18, camunassoler2020-C17, fasolino2022-C03, patil2024-C02]
+  note: Part of the rise may be relative, as beta cells are lost, and islet preparations differ in exocrine contamination.
+- id: S-T1D03
+  statement: The shares of alpha and acinar cells are higher in T1D islet preparations than in non-diabetic ones
+  short: alpha and acinar shares (T1D)
+  supporting: [elgamal2023-C04, fasolino2022-C02]
+  opposing: [patil2024-C03, patil2024-C04]
+  note: Two studies report higher alpha or acinar shares and one reports even distributions across donor groups.
+- id: S-T1D04
+  statement: Remaining beta cells in T1D upregulate HLA class I, antigen-presentation and interferon/cytokine-response genes
+    (HLA-A, HLA-B, B2M, IRF1, STAT1)
+  short: HLA class I and interferon response in beta cells (T1D)
+  supporting: [elgamal2023-C12, elgamal2023-C13, elgamal2023-C15, patil2024-C10, patil2024-C11, patil2024-C12,
+    patil2024-C15, hrovatin2023-C22, camunassoler2020-C21]
+  note: HLA class I hyperexpression in T1D islets is a long-standing histological finding; here it is tested in the few
+    beta cells left in T1D donors.
+- id: S-T1D05
+  statement: Beta cells of T1D donors downregulate many genes, including RBP4, FFAR4 and metabolic and gap-junction genes
+  short: broad gene loss in beta cells (T1D)
+  supporting: [fasolino2022-C10, camunassoler2020-C20, elgamal2023-C11, elgamal2023-C14]
+  note: Few beta cells remain in T1D donors, so these per-donor contrasts rest on small cell numbers.
+- id: S-T1D06
+  statement: Immune, stress-response and apoptosis pathways, including the TP53 pathway, are downregulated in Beta-1 cells of
+    T1D and AAb+ donors
+  short: stress pathways down in Beta-1 cells (T1D)
+  supporting: [fasolino2022-C12, fasolino2022-C13]
+  note: A pathway-level claim of one study on its own Beta-1 subcluster.
+- id: S-T1D07
+  statement: The TNF-alpha/NF-kappa B pathway is downregulated in Beta-2 cells of T1D and AAb+ donors
+  short: TNF/NF-kB down in Beta-2 cells (T1D)
+  supporting: [fasolino2022-C15, fasolino2022-C16]
+  note: The same pathway is claimed for two disease stages, which are rated separately.
+- id: S-T1D08
+  statement: Ductal cells of T1D donors upregulate stress, apoptosis, immune and interferon-alpha/beta response programmes
+    (ICAM1, ISG20, IRF7, VSIR)
+  short: stress and interferon programmes in ductal cells (T1D)
+  supporting: [fasolino2022-C17, fasolino2022-C19, fasolino2022-C21, fasolino2022-C25, fasolino2022-C33,
+    fasolino2022-C34]
+  note: All members come from one study, which lowers the certainty.
+- id: S-T1D09
+  statement: MHC class II-expressing (HLA-DR+) ductal cells with a dendritic-cell-like profile expand in T1D
+  short: MHC class II ductal cells (T1D)
+  supporting: [fasolino2022-C30, fasolino2022-C35, fasolino2022-C36, fasolino2022-C31, fasolino2022-C32]
+  note: The protein-level evidence (CyTOF, imaging mass cytometry) cannot be re-tested in the RNA datasets here.
+- id: S-T1D10
+  statement: CXCL8 is a T1D marker, expressed in more ductal, immune and stellate cells of T1D donors
+  short: CXCL8 up (T1D)
+  supporting: [patil2024-C19, patil2024-C20]
+  note: Both members come from one study.
+- id: S-T1D11
+  statement: Islets of autoantibody-positive (AAb+) donors already show T1D-like changes in beta and ductal cells
+  short: T1D-like changes at the AAb+ stage
+  supporting: [fasolino2022-C11, fasolino2022-C14, fasolino2022-C18, fasolino2022-C22, fasolino2022-C20, patil2024-C13,
+    patil2024-C14, patil2024-C21]
+  opposing: [elgamal2023-C03, elgamal2023-C16, elgamal2023-C17]
+  note: AAb+ donors are few and heterogeneous; one study traces most of its AAb+ signal to single donors.
+- id: S-T1D12
+  statement: Alpha cells of T1D donors shift towards beta-cell or ductal-like expression (NKX6-1 up, NKX2-2 down, mucin genes)
+  short: alpha-cell identity shift (T1D)
+  supporting: [camunassoler2020-C22, camunassoler2020-C23]
+  note: Both members come from one Patch-seq study with few T1D donors.
+- id: S-T1D13
+  statement: A T1D signature shared across islet cell types separates single cells of T1D donors from controls
+  short: shared T1D classifier signature
+  supporting: [patil2024-C05, patil2024-C06, patil2024-C07, patil2024-C08]
+  note: Machine-learning claims on single cells; they need a classifier re-run at donor level, which is not done here.
+# ------------------------------------------------------------------ human type 2 diabetes
+- id: S-T2D01
+  statement: In human T2D, beta cells make up a smaller share of islet or endocrine cells than in non-diabetic donors
+  short: beta-cell loss (T2D)
+  supporting: [bandesh2026-C01, bandesh2026-C02, bandesh2026-C07, segerstolpe2016-C07, wang2023-C01]
+  opposing: [elgamal2023-C02, lawlor2017-C17]
+  note: Two studies reported no significant difference; their no-difference claims are not borne out, as the pooled tests
+    find a lower share.
+- id: S-T2D02
+  statement: Alpha cells make up a larger share of islet or endocrine cells in T2D
+  short: more alpha cells (T2D)
+  supporting: [bandesh2026-C03, bandesh2026-C04, bandesh2026-C08, elgamal2023-C05, wang2023-C02]
+  note: A relative rise would follow from beta-cell loss alone.
+- id: S-T2D03
+  statement: Delta and gamma (PP) cell shares do not differ between T2D, prediabetic and non-diabetic islets
+  short: delta and PP shares unchanged (T2D)
+  supporting: [bandesh2026-C05, bandesh2026-C06, wang2023-C03]
+  note: Null claims need precise estimates to be supported, and these rare cell types give wide intervals.
+- id: S-T2D04
+  statement: T2D beta cells express less INS and lower beta-cell identity and function genes (HNF1A, HNF4A, SLC2A2, FXYD2,
+    STX1A)
+  short: insulin and identity genes down (T2D)
+  supporting: [lawlor2017-C20, segerstolpe2016-C01, segerstolpe2016-C02, bandesh2026-C23, bandesh2026-C31]
+  note: Lower identity-gene expression is compatible with beta-cell dysfunction, whether or not cells dedifferentiate.
+- id: S-T2D05
+  statement: Many further genes are downregulated in T2D beta cells, among them vitamin A metabolism genes, ARG2, NEDD9,
+    GLUL, SGK2 and KCNH6
+  short: other genes down in beta cells (T2D)
+  supporting: [bandesh2026-C22, bandesh2026-C25, bandesh2026-C27, bandesh2026-C29, bandesh2026-C32, bandesh2026-C33,
+    bandesh2026-C34, bandesh2026-C35, bandesh2026-C36, bandesh2026-C37]
+  note: The members all come from one study, though they were tested in independent datasets.
+- id: S-T2D06
+  statement: Genes reported as upregulated in T2D beta cells, including neuroactive receptors (CHRNA3, GRIN1), TSHR, ETV1,
+    GPD2, PDE4B and ABCC9, are higher in T2D beta cells
+  short: reported genes up in beta cells (T2D)
+  supporting: [bandesh2026-C21, bandesh2026-C26, bandesh2026-C28, elgamal2023-C20, camunassoler2020-C11,
+    segerstolpe2016-C03, wang2023-C31, wang2023-C32, lawlor2017-C21]
+  note: Members from five studies; DLK1 is the one gene whose rise is not settled.
+- id: S-T2D07
+  statement: A senescence programme (CDKN2A, CDKN2B) rises in T2D beta cells, with a senescent beta-cell subpopulation
+    making up a larger share
+  short: beta-cell senescence (T2D)
+  supporting: [bandesh2026-C10, bandesh2026-C11, wang2016-C07]
+  note: Senescence is inferred from transcripts, not from functional assays.
+- id: S-T2D08
+  statement: Apoptosis, cell-death and inflammatory signalling genes are upregulated in T2D islet cells
+  short: stress and cell-death genes up (T2D)
+  supporting: [segerstolpe2016-C06, bandesh2026-C30, camunassoler2020-C12]
+  note: Members combine gene-set and single-gene claims.
+- id: S-T2D09
+  statement: Mitochondrial energy metabolism, oxidative phosphorylation and translation genes are downregulated in T2D beta
+    and islet cells
+  short: mitochondrial genes down (T2D)
+  supporting: [segerstolpe2016-C05, wang2023-C30, elgamal2023-C22]
+  note: Mitochondrial and ribosomal transcripts are sensitive to sample quality, which may differ between donor groups.
+- id: S-T2D10
+  statement: T2D endocrine cells partially dedifferentiate towards an immature, child-like state
+  short: dedifferentiation (T2D)
+  supporting: [wang2016-C03, wang2016-C04, wang2016-C05, wang2016-C06]
+  opposing: [lawlor2017-C18, lawlor2017-C19]
+  note: Dedifferentiation in human T2D is debated; one study's signature claims face another's null on marker genes.
+- id: S-T2D11
+  statement: In T2D the beta-cell pool shifts away from a high-function subtype (beta-1, insulin-secretion cluster) towards a
+    beta-2 subtype
+  short: beta-cell subtype shift (T2D)
+  supporting: [bandesh2026-C09, wang2023-C12, wang2023-C13, wang2023-C14, wang2023-C15]
+  note: Subtypes defined by chromatin accessibility need label transfer to be tested in RNA data.
+- id: S-T2D12
+  statement: Alpha and delta cells change expression of specific genes in T2D (WFS1, CD36, GDA, LAPTM4B, RCOR1)
+  short: alpha and delta gene changes (T2D)
+  supporting: [segerstolpe2016-C04, lawlor2017-C22, lawlor2017-C23, lawlor2017-C24, lawlor2017-C25]
+  note: Delta cells are rare, so per-donor contrasts in them are imprecise.
+- id: S-T2D13
+  statement: T2D gene-expression and chromatin changes are concentrated in beta cells; alpha, delta and PP cells change little
+  short: changes concentrated in beta cells (T2D)
+  supporting: [elgamal2023-C19, bandesh2026-C41, bandesh2026-C42, bandesh2026-C43, wang2023-C09, wang2023-C11]
+  note: Counts of differentially expressed genes depend on cell numbers, which are largest for beta cells.
+- id: S-T2D14
+  statement: Expression of secretory-pathway genes (PCSK1N, SCG5, PPDPF, CALM2) tracks donor BMI across islet cell types
+  short: BMI-related genes
+  supporting: [segerstolpe2016-C26, segerstolpe2016-C27, segerstolpe2016-C28, segerstolpe2016-C29]
+  note: Correlations with BMI are tested across donors regardless of diabetes status.
+- id: S-T2D15
+  statement: Beta cells of prediabetic donors are close to non-diabetic ones in expression, chromatin and exocytosis
+  short: prediabetes close to normal
+  supporting: [bandesh2026-C40, wang2023-C07, wang2023-C27]
+  note: Prediabetes is defined by HbA1c, not by a clinical diagnosis.
+- id: S-T2D16
+  statement: Chromatin accessibility of beta cells changes at thousands of sites in T2D, reproducibly across cohorts
+  short: beta-cell chromatin changes (T2D)
+  supporting: [wang2023-C04, wang2023-C05, wang2023-C06]
+  note: These are snATAC claims; the RNA datasets here cannot test them.
+- id: S-T2D17
+  statement: T2D beta cells have impaired exocytosis and islets lower insulin content and secretion
+  short: impaired exocytosis (T2D)
+  supporting: [camunassoler2020-C06, camunassoler2020-C07, camunassoler2020-C08, camunassoler2020-C09, wang2023-C26]
+  note: Functional measurements (Patch-seq electrophysiology, secretion assays) need data this project does not hold.
+# ------------------------------------------------------------------ mouse: NOD
+- id: S-NOD01
+  statement: Beta cells of diabetic NOD mice upregulate antigen-processing and innate-immune genes (B2m, Tap2, MHC class II,
+    Stat1, immunoproteasome)
+  short: immune genes up in beta cells (NOD)
+  supporting: [hrovatin2023-C15, hrovatin2023-C42, hrovatin2023-C43]
+  note: All members come from one atlas study.
+- id: S-NOD02
+  statement: Beta cells of diabetic NOD mice upregulate senescence-related genes
+  short: senescence genes up (NOD)
+  supporting: [hrovatin2023-C44]
+  note: The same gene group is high in aged female beta cells.
+- id: S-NOD03
+  statement: Beta cells of diabetic NOD mice downregulate immediate-early and CREB-target genes (Atf3, Fos, Jun, Egr1)
+  short: immediate-early genes down (NOD)
+  supporting: [hrovatin2023-C48]
+  note: Immediate-early genes also respond to islet isolation and dissociation.
+- id: S-NOD04
+  statement: Beta cells of diabetic NOD mice do not take on the gene programmes of human T2D
+  short: no T2D programme (NOD)
+  supporting: [hrovatin2023-C19, hrovatin2023-C21]
+  note: The NOD model is autoimmune, so the absence of a metabolic-stress programme is expected.
+- id: S-NOD05
+  statement: Immune cells progressively infiltrate NOD islets, with T cells, B cells and dendritic cells expanding from four to
+    fifteen weeks
+  short: immune infiltration grows (NOD)
+  stratum: mouse_nod
+  supporting: [zakharov2020-C01, zakharov2020-C02, zakharov2020-C03, zakharov2020-C04, zakharov2020-C05, zakharov2020-C17,
+    zakharov2020-C23, zakharov2020-C24, zakharov2020-C25]
+  note: The claims are a time course within NOD mice and need sorted-immune datasets with several ages.
+- id: S-NOD06
+  statement: Regulatory, anergic, effector-memory, cytotoxic and exhausted T cell states coexist in NOD islets from early on
+  short: T cell states (NOD)
+  supporting: [zakharov2020-C08, zakharov2020-C09, zakharov2020-C10, zakharov2020-C11, zakharov2020-C12, zakharov2020-C13,
+    zakharov2020-C15, zakharov2020-C16, zakharov2020-C18, zakharov2020-C19, zakharov2020-C20, zakharov2020-C21]
+  note: Descriptive claims about immune subsets of one study.
+- id: S-NOD07
+  statement: Islet macrophages in NOD mice shift towards an interferon-gamma-driven, antigen-presenting Cxcl9+ state, while an
+    efferocytosis-like subset declines
+  short: inflammatory macrophage shift (NOD)
+  stratum: mouse_nod
+  supporting: [zakharov2020-C29, zakharov2020-C30, zakharov2020-C31, zakharov2020-C32, zakharov2020-C33, zakharov2020-C34,
+    zakharov2020-C35, zakharov2020-C36, zakharov2020-C26, zakharov2020-C27, zakharov2020-C40]
+  note: Only the marker claims of the macrophage subsets could be tested so far.
+# ------------------------------------------------------------------ mouse: streptozotocin
+- id: S-STZ01
+  statement: After multiple low-dose streptozotocin, beta cells lose maturity and insulin-related genes and take on an
+    immature-like state
+  short: beta-cell immaturity (STZ)
+  supporting: [hrovatin2023-C13, hrovatin2023-C28]
+  note: The STZ beta cells that remain have survived a toxin, which is a different insult from human diabetes.
+- id: S-STZ02
+  statement: STZ beta cells upregulate human T2D gene sets but not human T1D immune gene sets
+  short: T2D-like, not T1D-like (STZ)
+  supporting: [hrovatin2023-C18, hrovatin2023-C20]
+  note: Cross-species gene-set claims, tested within mouse data only.
+# ------------------------------------------------------------------ mouse: db/db
+- id: S-DBDB01
+  statement: db/db beta cells lose maturity and insulin genes and upregulate T2D-associated stress genes, including Nucb2,
+    Fkbp11 and Mt3
+  short: beta-cell immaturity and stress (db/db)
+  supporting: [hrovatin2023-C14, hrovatin2023-C17, hrovatin2023-C53, hrovatin2023-C54]
+  note: No db/db dataset with controls is harmonised yet, so none of these claims is tested.
+# ------------------------------------------------------------------ across: cell identity and other claims
+- id: S-X01
+  statement: Human beta cells are marked by INS, IAPP, MAFA, ADCYAP1, PDX1, NKX6-1, MEG3 and glucose-sensing genes (SLC2A2,
+    G6PC2)
+  short: beta-cell markers (human)
+  supporting: [elgamal2023-C06, lawlor2017-C01, lawlor2017-C09, segerstolpe2016-C10, wang2016-C08]
+  note: Marker claims are tested within healthy and diseased donors alike.
+- id: S-X02
+  statement: Human alpha, delta, gamma (PP) and epsilon cells each have reproducible marker genes (e.g. IRX2, LOXL4; HHEX,
+    LEPR; FEV, SPOCK1; GHRL)
+  short: other endocrine markers (human)
+  supporting: [lawlor2017-C02, lawlor2017-C03, lawlor2017-C04, segerstolpe2016-C08, segerstolpe2016-C11,
+    segerstolpe2016-C12, segerstolpe2016-C13, segerstolpe2016-C14, segerstolpe2016-C15, segerstolpe2016-C16,
+    segerstolpe2016-C17, segerstolpe2016-C18, elgamal2023-C10]
+  note: Epsilon cells are very rare, and their marker set reproduces only in part.
+- id: S-X03
+  statement: Non-endocrine islet cells (stellate, acinar, ductal, endothelial, mast and antigen-presenting cells) have
+    distinct marker signatures
+  short: non-endocrine markers (human)
+  supporting: [lawlor2017-C05, lawlor2017-C06, lawlor2017-C07, segerstolpe2016-C20, segerstolpe2016-C21,
+    segerstolpe2016-C22, segerstolpe2016-C19]
+  note: Exocrine cells in islet preparations are contaminants of variable amount.
+- id: S-X04
+  statement: Some non-immune cells of human islet preparations express MHC class II genes, an inflammatory acinar subset
+    among them
+  short: MHC class II outside immune cells (human)
+  supporting: [segerstolpe2016-C25, fasolino2022-C29]
+  note: Related to the T1D ductal MHC class II claim, but stated for all donors.
+- id: S-X05
+  statement: Human beta cells are heterogeneous, with reproducible subpopulations (RBP4/FFAR4/ID clusters, a stress-high
+    Beta-2 cluster with NPTX2 and GDF15, senescence and secretion-high subsets)
+  short: beta-cell heterogeneity (human)
+  supporting: [segerstolpe2016-C24, fasolino2022-C04, bandesh2026-C15, bandesh2026-C16, bandesh2026-C17, bandesh2026-C18,
+    bandesh2026-C19]
+  opposing: [lawlor2017-C16]
+  note: Subclusters are defined differently in each study, so each is tested on its own markers.
+- id: S-X06
+  statement: Human ductal cells form subclusters, one enriched for endocrine-fate factors (PDX1, NKX6-1) and one expressing
+    acinar factors (PTF1A, GATA4)
+  short: ductal subclusters (human)
+  supporting: [fasolino2022-C05, fasolino2022-C06, elgamal2023-C08]
+  note: The tested members come from one study.
+- id: S-X07
+  statement: Beta-1 and beta-2 subtypes differ in transcription factor programmes, HNF1A/HNF4A higher in beta-1 and
+    NEUROD1/TCF4/NFIA higher in beta-2
+  short: beta-1 and beta-2 programmes (human)
+  supporting: [wang2023-C10, wang2023-C18, wang2023-C19, wang2023-C20, wang2023-C21, wang2023-C24, wang2023-C25]
+  note: The subtypes were defined from chromatin; the claim that beta-2 cells express more INS is rated on its own.
+- id: S-X08
+  statement: Rare proliferating alpha cells exist in adult human islets
+  short: proliferating alpha cells (human)
+  supporting: [segerstolpe2016-C23, elgamal2023-C09, wang2016-C09]
+  note: Very few cells are involved.
+- id: S-X09
+  statement: RBP4-positive human beta cells express lower levels of KCNJ8, ABCC9 and SCN3A and have lower exocytosis
+  short: RBP4+ beta cells (human)
+  supporting: [camunassoler2020-C04, camunassoler2020-C05]
+  note: Only the expression part is testable without Patch-seq data.
+- id: S-X10
+  statement: Mouse islet cell types have new postnatal marker genes and rare populations (Schwann cells, activated stellate
+    cells) resolved in an integrated atlas
+  short: mouse islet markers
+  supporting: [hrovatin2023-C01, hrovatin2023-C02, hrovatin2023-C03, hrovatin2023-C04, hrovatin2023-C05,
+    hrovatin2023-C06]
+  note: Marker claims of one atlas, tested in mouse datasets only.
+- id: S-X11
+  statement: Beta cells of db/db and multiple-low-dose STZ mice share a dedifferentiated, stressed state distinct from the
+    NOD diabetic state
+  short: shared db/db and STZ beta-cell state (mouse)
+  supporting: [hrovatin2023-C11, hrovatin2023-C25, hrovatin2023-C27, hrovatin2023-C29, hrovatin2023-C33]
+  note: The study defined this state jointly from both models; it is kept out of the per-model strata.
+- id: S-X12
+  statement: Most mouse beta-cell state markers and diabetes gene groups do not translate to human beta cells
+  short: mouse markers in human
+  supporting: [hrovatin2023-C23, hrovatin2023-C24, hrovatin2023-C56]
+  note: Testing it needs ortholog-matched comparisons across species, which this project does not run.

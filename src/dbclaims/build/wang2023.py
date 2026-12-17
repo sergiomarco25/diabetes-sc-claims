@@ -9,7 +9,9 @@ expected 6 control, 8 preT2D, 6 T2D. The paper's other donors (snATAC only, GSE1
 Only the Gene Expression rows are read; nuclei are the cell-ranger-arc filtered barcodes.
 Covariates: age, sex, BMI, HbA1c per donor; stage = HbA1c (hba1c_stage). Labels: the release labels only the beta
 nuclei (subtype beta_1 / beta_2); those nuclei get author_cell_type "Beta" and author_state "beta_1"/"beta_2", every
-other nucleus "unknown", so harmonise labels them by marker clustering (and is checked against the beta labels).
+other nucleus "unknown". AUTHOR_TO_CLASS stays empty, so harmonise labels every nucleus by marker clustering (Leiden,
+author_cell_type = leiden_*); the beta subtypes stay in author_state. (Until 2026-12-17 the loader filled the map from
+these labels, which left 99,194 of 130,265 nuclei Unknown and every non-beta class untested.)
 Region `islet`, modality multiome-RNA, model T2D.
 """
 import gzip
@@ -80,6 +82,5 @@ def load():
             obs_parts.append(obs)
             genes.append(f[1].astype(str).values[rna])
     a = C.finish(parts, obs_parts, genes, "wang2023")
-    C.author_map(a.obs["author_cell_type"], AUTHOR_TO_CLASS)
     C.summary(a)
     return a

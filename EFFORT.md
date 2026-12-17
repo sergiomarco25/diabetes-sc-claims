@@ -22,10 +22,15 @@
   droplets, so marker-called endocrine clusters need a non-hormone marker detected (config/harmonise.toml).
 - Camunas-Soler 2020 donors labelled "elevated HbA1c" (no diagnosis) and "T2Dreversed" are `other`, kept out of every
   contrast; only its labelled prediabetic donors enter prediabetes contrasts.
-- Wang 2023 (multiome): only the authors' beta-cell nuclei carry a label (beta_1/beta_2); the other ~99,000 nuclei are
-  Unknown and drop out, so this dataset tests beta-cell claims only. Marker agreement on its beta nuclei is low (0.28):
-  the islet marker set was chosen for whole cells, and the nuclear transcripts differ. To review: marker-clustered
-  classes for the unlabelled nuclei.
+- Wang 2023 (multiome): the authors label only beta nuclei (beta_1/beta_2, kept in author_state). Until 2026-12-17 the
+  loader mapped those labels, leaving 99,194 of 130,265 nuclei Unknown; now every nucleus is labelled by marker
+  clustering (step 9) and the clusters reviewed in config/cluster_classes.tsv.
+- Marker-clustered datasets reviewed 2026-12-17 (config/cluster_classes.tsv, scripts/apply_cluster_classes.py, as the
+  lung field): hormone transcripts are detected in nearly every cell, so z-scored cluster labelling gave beta clusters
+  to rarer classes. hfd2026: 36,031 beta cells had been called Delta or Acinar (no Hhex or Ptf1a). fang2019: a
+  354-cell "Epsilon" cluster detects GHRL in 6% of cells, now Endocrine (other). wang2023: two multiplet clusters
+  Unknown, two PP clusters without PPY Endocrine (other), one PP cluster Alpha. Rerun the script after any
+  `oktopy harmonise` or `relabel` of these datasets.
 - melton2025 (HPAP-based T1D atlas) is left out until its donor-to-disease table (Table S1) is obtained by hand; T1D
   evidence is therefore Fasolino 2022 (5 T1D, 8 AAb+, 11 controls) and 3 cryopreserved T1D donors of Camunas-Soler.
 - PMC refused scripted supplement downloads (segerstolpe2016 hung at 0 bytes); not worked around. Springer-hosted
@@ -57,3 +62,4 @@
 | 2026-12-16 | 6 Signatures: Bandesh 2026 EV7 | 15 min | 45 lines | claims/signatures/bandesh2026.tsv (511 genes) |
 | 2026-12-16 | 7 Pipeline: pseudobulk to atlas (`scripts/run_pipeline.sh`, jobs dsc_pipe1, dsc_pipe2) | 2 h 25 min, then 47 min from contexts-data | 0 | The store step failed: camunassoler2020, wang2023, lawlor2017 and segerstolpe2016 wrote modality/region/cell_type as YAML lists; flattened to the house form "A; B" (contexts changed in spacing only) and re-run from contexts-data. 364 claims, 12 datasets, 4082 claim x dataset tests, reports/atlas.html. No claims/vocab/ yet (as in AD and lung): every claim logs "not in vocabulary" and the store has no ontology ids |
 | 2026-12-16 | 8 Signatures for Fasolino, Hrovatin, Lawlor, Segerstolpe; re-run from contexts-data (dsc_pipe3) | ~1 h curation + 50 min run | ~330 lines (4 scripts, _common.py) | Untested 235 -> 207; 28 claims gained a verdict (6 Supported, 9 Likely supported, 7 Inconclusive, 2 Likely not, 1 Partly supported, ...); no other verdict changed |
+| 2026-12-17 | 9 oktopy 0.10.0: pin, rating, celltypes, survey, timeline, translation, manuscripts; story (claims/synthesis.yaml, claims/narrative.md); cell-class review of wang2023, hfd2026, fang2019 and re-run from pseudobulk (jobs dsc_010, dsc_relA, dsc_relB) | ~2 h | ~520 lines (story), 7 + 5 review rows | Ratings under 0.10 identical to 0.7 (only the untested_category column added). Relabel: 14 claims changed (7 Inconclusive -> Likely supported, lawlor2017-C23 -> Likely not, segerstolpe2016-C15 -> Untested, 5 certainty changes); Untested 208. 52 statements, 0 synthesis errors. `oktopy manuscripts --fetch` crashes in 0.10.0 when a full text fails after the first paper (index.tsv columns from the first row): run through scripts/fetch_manuscripts.py; to fix in oktopy. Not run: repurpose (needs the disease ids: T1D and T2D are separate), multiverse |
