@@ -1,11 +1,51 @@
 # Diabetes islet single-cell claims
 
-Diabetes islet single-cell claims
+Claims of single-cell and single-nucleus studies of pancreatic islets in type 1 and type 2 diabetes (human organ
+donors; mouse NOD, streptozotocin, db/db and high-fat-diet models, each kept apart), each re-tested at donor level
+across harmonised public datasets and rated for certainty.
+
+**This is a first pass.** The claims, contexts and curated signatures were extracted and checked once; the choices
+still to review are listed in `EFFORT.md` ("Analysis choices to review"). Verdicts may move as these are fixed.
 
 A claim store for one field: published conclusions extracted as structured claims (`claims/<paper>.yaml`), re-tested
-at donor level in every harmonised dataset, rated for certainty (`claims/RATING.md`) and served to people and AI tools.
-Made with `oktopy new` on 2026-12-16, for oktopy 0.7.0 (`requirements.txt`, `[project] oktopy` in
-`config/project.toml`).
+in every harmonised dataset of their species, rated for certainty (`claims/RATING.md`) and served to people and AI
+tools. Made with `oktopy new` on 2026-12-16; the engine is the `oktopy` package
+(https://github.com/sergiomarco25/oktopy), pinned in `requirements.txt` and `[project] oktopy` (0.11.0). Sister
+fields: Parkinson's disease (https://github.com/sergiomarco25/pd-sc-claims), Alzheimer's disease
+(https://github.com/sergiomarco25/ad-sc-claims) and lung fibrosis
+(https://github.com/sergiomarco25/lung-fibrosis-sc-claims).
+
+- Browse: the atlas at https://sergiomarco25.github.io/diabetes-sc-claims/ (`docs/index.html`). It opens on a story
+  of what the literature adds up to, built on 52 consensus statements over the claims, then every claim with its
+  rating and re-tests, the papers, cell types, datasets, a timeline of the studies and a knowledge graph.
+- Type 1 and type 2 are never pooled, and neither are the mouse models: a claim is tested only in datasets of its
+  own species, and each disease and each model is its own contrast and its own section of the story.
+- Context, never rating: human claims are also tested in the mouse models and mouse claims in the human diseases, on
+  counterpart comparisons (`[tests.cross_species]`), and each claim's result is reported per species, model, assay
+  and comparison (`[groups]`). These never change a claim's rating.
+- Drug candidates (`oktopy repurpose`) are computational hypotheses for research, not treatment advice: targets are
+  the genes that hold up, and type 1 and type 2 are run separately (`scripts/repurpose_by_disease.py`).
+- Ask: open an issue with the question form.
+- Results, the effort it took and the choices made: `EFFORT.md`.
+
+## Use it in Claude
+The atlas (https://sergiomarco25.github.io/diabetes-sc-claims/) is for reading; the MCP server lets Claude (or any
+MCP client) answer questions from the same claim store and cite claim and statement ids. The server needs no data
+download: the store is in this repository (`claims/store/claim_store.sqlite`), and the server uses only the Python
+standard library (3.9 or later).
+
+```bash
+git clone https://github.com/sergiomarco25/diabetes-sc-claims
+cd diabetes-sc-claims
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt   # oktopy at the pinned version (needs git)
+```
+
+To add the server to Claude Code, run in this folder:
+
+```bash
+claude mcp add diabetes-sc-claims -e DIABETES_SC_CLAIMS_STORE_DB="$PWD/claims/store/claim_store.sqlite" -- "$PWD/.venv/bin/oktopy" --project "$PWD" serve
+```
 
 ## Layout
 | Path | What |
@@ -40,23 +80,13 @@ Run `oktopy COMMAND` in this folder (`oktopy --help` lists them all), in the ord
 Steps from `contexts` on need pandas; `harmonise` and `pseudobulk` also anndata and scanpy (`oktopy[analysis]`);
 `de-cache` needs R with edgeR and data.table (`[envs] r_env` in `config/project.toml`, or Rscript on the PATH).
 
-## First steps
-In Claude Code, the `claim-replication` skill walks through every step below and on to a public release, and says
-which decisions are yours (papers, datasets, downloads, case and control groups, what stays private).
-
-1. Set `region` and `cell_type` in `config/schema.toml`, then `oktopy schema`; give each region a row in
-   `claims/REGIONS.md` (what the code means, the names papers use; checked by `pytest tests`).
-2. Add papers to `inventory/papers.tsv` and their claims to `claims/<paper>.yaml`; `pytest tests` validates them.
-3. Define contrasts in `config/contrasts.toml`, cell classes and markers in `config/harmonise.toml`, and write one
-   loader per dataset in `src/dbclaims/build/` (list them in `[pipeline] datasets`). Large h5ad files:
-   `oktopy.h5io.read_csr` / `read_csr_many` stream counts into one matrix without a second copy.
-4. Set paths in `config/project.toml` (or `DIABETES_SC_CLAIMS_DATA_ROOT` and friends) and the release rules.
-
-Gene-based claims are tested on the genes each claim names (`signatures`); signatures curated from the papers'
-supplementary tables (`supplements --list`, then `supplements`) go in `claims/signatures/<paper>.tsv` and replace
-them (`claims/SIGNATURES.md`). A claim whose own data are not harmonised here is still tested in every other dataset.
-Claims stay 'Untested' until a dataset re-tests them. The test of single claims can be set where the rules cannot (a
-contrast override, a state's share from the authors' own labels, claims about one sex): `claims/CURATED_TESTS.md`.
+## Reproduce it
+The claims, the store and the atlas page in this repository are built from public data only; the harmonised matrices
+themselves are not in the repository (they are rebuilt from the accessions in `inventory/datasets.tsv`). With the
+data downloaded and `[paths] data_root` set, `oktopy run` rebuilds everything from the claim files to the atlas, and
+on a cluster `snakemake --profile workflow/profiles/slurm` does the same with one job per dataset and step.
+Datasets whose cell labels were reviewed by hand are recorded in `config/cluster_classes.tsv` and reapplied by
+`scripts/apply_cluster_classes.py`; the drug candidates are built per disease by `scripts/repurpose_by_disease.py`.
 
 ## Licence
 Code: Apache-2.0 (`LICENSE`). Claims and other data and text created here: CC BY 4.0 (`LICENSE-DATA.md`).

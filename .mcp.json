@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "diabetes-sc-claims": {
+      "type": "stdio",
+      "command": "oktopy",
+      "args": ["serve"],
+      "env": {
+        "DIABETES_SC_CLAIMS_STORE_DB": "claims/store/claim_store.sqlite"
+      }
+    }
+  }
+}

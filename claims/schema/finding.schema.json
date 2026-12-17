@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "finding.schema.json",
+  "$id": "https://github.com/sergiomarco25/diabetes-sc-claims/blob/main/claims/schema/finding.schema.json",
   "title": "Finding of this study",
   "description": "A result of this study's own analyses, in the claim format (schema 1.0.0).",
   "version": "1.0.0",

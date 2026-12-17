@@ -154,7 +154,7 @@ default_mem_gb = 64
 mem_gb = {}
 
 [release]
-public_repository = ""
+public_repository = "https://github.com/sergiomarco25/diabetes-sc-claims"
 # Datasets and papers kept out of every public export, and findings re-derived without them
 private_datasets = []
 private_papers = []
@@ -162,6 +162,12 @@ separable_findings = []
 private_modules = []
 
 [release.rederived_findings]
+
+[repurpose]
+# Drug candidates (oktopy repurpose). The disease ids and search terms are not here: type 1 and type 2 must never be
+# pooled, and the step takes one disease, so scripts/repurpose_by_disease.py holds one set per disease and runs it on
+# a store filtered to that disease. The atlas tab reads one folder ($OKTOPY_REPURPOSE_DIR, set to results/repurpose_t2d).
+public = true   # shown on the public page too (the user reviewed the lists on 2026-12-17)
 
 [synthesis]
 # Statements over groups of claims, divided by stratum (oktopy docs/synthesis.md). Type 1 and type 2 diabetes and each

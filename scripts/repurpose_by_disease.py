@@ -97,8 +97,14 @@ def main(argv=None):
     db = filtered_store(disease, cfg.RESULTS / "store" / "claim_store.sqlite", work / "claims.sqlite")
     findings = filtered_findings(disease, cfg.RESULTS / "survey" / "findings.tsv", work / "findings.tsv")
 
+    def rel(path):
+        """Relative to the working folder where it stays inside it: the run's settings are written into meta.json and
+        from there into the public atlas page, which must carry no absolute path of this machine."""
+        r = os.path.relpath(path, os.getcwd())
+        return path if r.startswith("..") else r
+
     from oktopy import repurpose as R
-    args = ["--db", str(db), "--survey", str(findings), "--out", str(work),
+    args = ["--db", str(rel(db)), "--survey", str(rel(findings)), "--out", str(rel(work)),
             "--efo", d["efo"], "--related-efo", *d["related_efo"],
             "--disease-terms", *d["disease_terms"], "--model-terms", *d["model_terms"], *extra]
     print(f"{disease}: oktopy repurpose {' '.join(args)}", flush=True)

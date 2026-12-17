@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "claim.schema.json",
+  "$id": "https://github.com/sergiomarco25/diabetes-sc-claims/blob/main/claims/schema/claim.schema.json",
   "title": "Published claim",
   "description": "One conclusion of a published study, as extracted for re-testing (schema 1.0.0). Field meanings: claims/SCHEMA.md.",
   "version": "1.0.0",
